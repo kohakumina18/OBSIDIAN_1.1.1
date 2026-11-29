@@ -22,7 +22,7 @@ type: study-guide
 
 *Khám phá cơ học lượng tử, bản chất của thực tại và nguồn gốc khả dĩ của không gian, thời gian.*
 
-**Video gốc:** [Is The Entire Universe Quantumly Entangled?](https://www.youtube.com/watch?v=cqGhCCDC_Sw) — The Entire History of the Universe (57 phút).
+
 
 > [!abstract] Câu hỏi trung tâm
 > Nếu mọi hệ vật lý đều tuân theo cơ học lượng tử, liệu toàn bộ vũ trụ có thể được mô tả bằng một trạng thái lượng tử duy nhất? Và liệu chính không gian, thời gian có thể xuất hiện từ cấu trúc các tương quan lượng tử ấy?
