@@ -1,6 +1,7 @@
 {
 	"nodes":[
-		{"id":"a910bd6408d38f1d","type":"file","file":"Quantum_Entanglement_Complete_Video_Guide.md","x":-840,"y":6560,"width":780,"height":29194}
+		{"id":"a910bd6408d38f1d","type":"file","file":"Quantum_Entanglement_Complete_Video_Guide.md","x":-840,"y":6560,"width":780,"height":29194},
+		{"id":"efae0ae16529aa92","type":"file","file":"Missing_Baryons_and_the_Intergalactic_Universe_Complete_Video_Guide.md","x":480,"y":6300,"width":1020,"height":29086}
 	],
 	"edges":[],
 	"metadata":{
