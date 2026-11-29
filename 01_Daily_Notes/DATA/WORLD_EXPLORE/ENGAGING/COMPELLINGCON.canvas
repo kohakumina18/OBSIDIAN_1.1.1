@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"b62c9819acc01e7c","type":"file","file":"COMPELLING-CONVERSATIONS.pdf","x":460,"y":-300,"width":580,"height":560},
+		{"id":"51805e890e1f44d4","type":"file","file":"The_Art_of_Compelling_Conversation.md","x":-500,"y":320,"width":760,"height":40624,"color":"3"}
+	],
+	"edges":[
+		{
+			"id":"a00bde97bc795f26",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"b62c9819acc01e7c",
+			"fromSide":"left",
+			"toNode":"51805e890e1f44d4",
+			"toSide":"top"
+		}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}

@@ -1,0 +1,72 @@
+{
+	"nodes":[
+		{"id":"870af893cf80648f","type":"file","file":"01_Giao_trinh.md","x":-440,"y":-240,"width":840,"height":18721},
+		{"id":"b367dfc30b89a03d","type":"file","file":"00_README.md","x":960,"y":-1360,"width":680,"height":393},
+		{"id":"15b29aa2c41f5f32","type":"file","file":"03_Strategy_Playbook_va_Formula_Book.md","x":2240,"y":-240,"width":719,"height":8474},
+		{"id":"55f34d9ff52a240d","type":"file","file":"02_Dap_an_va_Workbook.md","x":940,"y":-240,"width":720,"height":6479},
+		{"id":"a19d72f4c7ccf7ae","type":"file","file":"03_Strategy_Playbook_va_Formula_Book 1.md","x":7280,"y":-640,"width":1120,"height":400},
+		{"id":"ae11262c147dc816","type":"file","file":"01_Giao_trinh 1.md","x":4720,"y":-640,"width":1000,"height":29856},
+		{"id":"4cbb89ebcf87324d","type":"file","file":"00_README 1.md","x":6160,"y":-1440,"width":720,"height":400},
+		{"id":"cc05e371bb6349e8","type":"file","file":"02_Dap_an_va_Workbook 1.md","x":6000,"y":-640,"width":1040,"height":7915}
+	],
+	"edges":[
+		{
+			"id":"7af7024f6b36938e",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"b367dfc30b89a03d",
+			"fromSide":"bottom",
+			"toNode":"870af893cf80648f",
+			"toSide":"top"
+		},
+		{
+			"id":"fd5632246fa72587",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"b367dfc30b89a03d",
+			"fromSide":"bottom",
+			"toNode":"55f34d9ff52a240d",
+			"toSide":"top"
+		},
+		{
+			"id":"5a2bdb31f6410757",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"b367dfc30b89a03d",
+			"fromSide":"bottom",
+			"toNode":"15b29aa2c41f5f32",
+			"toSide":"top"
+		},
+		{
+			"id":"0acf6f043eaa138a",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"4cbb89ebcf87324d",
+			"fromSide":"bottom",
+			"toNode":"ae11262c147dc816",
+			"toSide":"top"
+		},
+		{
+			"id":"9a5ad5728bf31155",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"4cbb89ebcf87324d",
+			"fromSide":"bottom",
+			"toNode":"cc05e371bb6349e8",
+			"toSide":"top"
+		},
+		{
+			"id":"74e2489e5e64e86f",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"4cbb89ebcf87324d",
+			"fromSide":"bottom",
+			"toNode":"a19d72f4c7ccf7ae",
+			"toSide":"top"
+		}
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
+}
