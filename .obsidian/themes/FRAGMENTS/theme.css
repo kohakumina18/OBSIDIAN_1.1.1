@@ -10,9 +10,9 @@ body.theme-light {
   --background-primary: var(--fragments-bg);
   --background-primary-alt: var(--fragments-surface);
   --background-secondary: var(--fragments-sidebar);
-  --background-secondary-alt: #e8e4da;
+  --background-secondary-alt: #ded5c7;
   --background-modifier-border: var(--fragments-border);
-  --background-modifier-hover: #eae5dc;
+  --background-modifier-hover: #ded6c8;
   --text-normal: var(--fragments-text);
   --text-muted: var(--fragments-muted);
   --text-faint: #75716a;
@@ -501,8 +501,8 @@ body.theme-dark {
 
 /* Markdown presentation blocks for reports and Canvas text cards. */
 body.theme-light {
-  --ppj-panel: #fbf9f4;
-  --ppj-inset: #eeebe4;
+  --ppj-panel: #f1ebe1;
+  --ppj-inset: #e8dfd1;
   --ppj-discovery: #a56519;
   --ppj-mapping: #377d70;
   --ppj-validation: #416fa6;
@@ -686,31 +686,37 @@ body.theme-dark {
 }
 
 body.theme-light {
-  --fragments-bg-primary: #f8f6f1;
-  --fragments-bg-secondary: #efece5;
-  --fragments-bg-elevated: #fff;
-  --fragments-border: #d8d2c7;
-  --fragments-text-primary: #292b2d;
-  --fragments-text-secondary: #50534f;
-  --fragments-text-muted: #676963;
+  --fragments-bg-primary: #efeae1;
+  --fragments-bg-secondary: #e6e0d5;
+  --fragments-bg-elevated: #f4efe6;
+  --fragments-border: #d0c7b8;
+  --fragments-text-primary: #302d2a;
+  --fragments-text-secondary: #514c45;
+  --fragments-text-muted: #605a51;
   --fragments-ivory: #f0e6d5;
-  --fragments-champagne: #86613b;
+  --fragments-champagne: #765333;
   --fragments-sage: #3d5a4d;
   --fragments-blue: #3e546c;
   --fragments-mauve: #685369;
   --fragments-subtitle-yellow: #e8d477;
-  --fragments-accent-base: #86613b;
-  --fragments-action: #86613b;
+  --fragments-accent-base: #765333;
+  --fragments-action: #765333;
   --fragments-action-hover: #744f2c;
-  --fragments-rule: #b9a98e;
-  --fragments-canvas-surface: #fbfaf7;
-  --fragments-canvas-border: #cbc6bb;
+  --fragments-rule: #b5a38b;
+  --fragments-canvas-surface: #f3eee5;
+  --fragments-canvas-border: #c5b9a9;
   --fragments-heading-1: #332c25;
   --fragments-heading-2: var(--fragments-champagne);
   --fragments-heading-3: var(--fragments-text-primary);
   --fragments-heading-4: var(--fragments-sage);
   --fragments-heading-5: var(--fragments-blue);
   --fragments-heading-6: var(--fragments-mauve);
+  --fragments-canvas-field: #e2dacd;
+  --fragments-canvas-grid: rgba(100, 86, 66, .13);
+  --fragments-canvas-header: #e6ddce;
+  --fragments-canvas-row: rgb(105 83 53 / .035);
+  --fragments-canvas-shadow: rgb(65 48 29 / .10);
+  --canvas-dot-pattern: var(--fragments-canvas-grid);
 }
 
 /* Each rendered/editor surface resolves its own aliases, including embedded notes. */
@@ -964,6 +970,57 @@ body.fragments-preset-compact { --fragments-cell-padding: 5px; --fragments-canva
   padding: var(--fragments-cell-padding, 6px) .65em;
 }
 .fragments-compact-canvas { --fragments-canvas-default-padding: 10px; --fragments-canvas-density: .92; }
+
+/* Light reading boards. The Canvas field is darker than paper so exposed
+   viewport area does not compete with the linked document. */
+body.theme-light .canvas-wrapper {
+  background-color: var(--fragments-canvas-field);
+}
+body.theme-light .canvas-node:not(.canvas-node-group, .is-selected, .is-focused, [data-shape]) > .canvas-node-container {
+  box-shadow: 0 3px 14px var(--fragments-canvas-shadow);
+}
+body.theme-light .canvas-node.is-themed:not(.canvas-node-group, [data-shape]) > .canvas-node-container {
+  background-color: var(--fragments-canvas-surface);
+}
+body.theme-light .canvas-node.is-themed:not(.canvas-node-group, .is-selected, .is-focused, [data-shape]) > .canvas-node-container {
+  border-color: color-mix(in oklch, var(--canvas-color) 42%, #8b7e6c);
+}
+body.theme-light .canvas-node.is-themed:not(.canvas-node-group, [data-shape]) .canvas-node-content {
+  background-color: color-mix(in oklch, var(--canvas-color) 3%, transparent);
+}
+
+body.theme-light .canvas-node.is-themed:not(.canvas-node-group, [data-shape]) .canvas-node-content.markdown-embed.is-loaded {
+  background-color: transparent;
+}
+
+/* Obsidian adds is-loaded to linked Markdown embeds. Scale by the stored
+   node width, keeping narrow cards and PPJ Canvas Focus geometry usable. */
+body.theme-light :where(.canvas-wrapper:not(.ppj-focus-canvas) .canvas-node:not([data-shape])) .canvas-node-content.markdown-embed.is-loaded > .markdown-embed-content > .markdown-preview-view {
+  --fragments-canvas-reading-width: var(--canvas-node-width, 430px);
+  --fragments-canvas-reading-scale: calc(var(--fragments-canvas-scale, 1) * var(--fragments-canvas-density, 1));
+  --font-text-size: calc(clamp(14.5px, 12px + var(--fragments-canvas-reading-width) * .00485, 17.5px) * var(--fragments-canvas-reading-scale));
+  --fragments-canvas-table-size: calc(clamp(13px, 11px + var(--fragments-canvas-reading-width) * .004, 15.5px) * var(--fragments-canvas-reading-scale));
+  --h1-size: calc(clamp(26px, 23px + var(--fragments-canvas-reading-width) * .0062, 30px) * var(--fragments-canvas-reading-scale));
+  --h2-size: calc(clamp(22px, 20px + var(--fragments-canvas-reading-width) * .0045, 25px) * var(--fragments-canvas-reading-scale));
+  --h3-size: calc(clamp(18px, 16px + var(--fragments-canvas-reading-width) * .0036, 20px) * var(--fragments-canvas-reading-scale));
+  --line-height-normal: 1.59;
+  --table-border-color: var(--fragments-border);
+  padding-inline: calc(var(--fragments-canvas-padding, var(--fragments-canvas-default-padding, clamp(16px, var(--fragments-canvas-reading-width) * .026, 28px))) * var(--fragments-canvas-padding-factor, 1));
+}
+body.theme-light :where(.canvas-node-content.markdown-embed.is-loaded) .markdown-rendered :is(td, th) {
+  font-size: var(--fragments-canvas-table-size, calc(13px * var(--fragments-canvas-scale, 1) * var(--fragments-canvas-density, 1)));
+  line-height: 1.42;
+}
+body.theme-light :where(.canvas-node-content.markdown-embed.is-loaded) .markdown-rendered thead th {
+  background-color: var(--fragments-canvas-header);
+}
+:where(body.theme-light .canvas-node-content.markdown-embed.is-loaded) .markdown-rendered tbody > tr:nth-child(even) {
+  background-color: var(--fragments-canvas-row);
+}
+body.theme-light :where(.canvas-wrapper:not(.ppj-focus-canvas) .canvas-node:not([data-shape]) .canvas-node-content.markdown-embed.is-loaded) .markdown-preview-sizer > .el-p > p {
+  max-inline-size: 84ch;
+}
+
 
 .callout:is([data-callout="note"], [data-callout="abstract"], [data-callout="summary"], [data-callout="tldr"], [data-callout="info"], [data-callout="todo"], [data-callout="tip"], [data-callout="hint"], [data-callout="important"], [data-callout="success"], [data-callout="check"], [data-callout="done"], [data-callout="question"], [data-callout="help"], [data-callout="faq"], [data-callout="warning"], [data-callout="caution"], [data-callout="attention"], [data-callout="failure"], [data-callout="fail"], [data-callout="missing"], [data-callout="danger"], [data-callout="error"], [data-callout="bug"], [data-callout="example"], [data-callout="quote"], [data-callout="cite"]) {
   --callout-radius: 4px;
