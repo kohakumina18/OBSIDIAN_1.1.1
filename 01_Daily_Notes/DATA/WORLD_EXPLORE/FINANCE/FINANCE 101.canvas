@@ -1,6 +1,6 @@
 {
 	"nodes":[
-		{"id":"870af893cf80648f","type":"file","file":"01_Giao_trinh.md","x":-440,"y":-240,"width":840,"height":18721},
+		{"id":"870af893cf80648f","type":"file","file":"01_Giao_trinh.md","x":-440,"y":-240,"width":940,"height":18721,"color":"5"},
 		{"id":"b367dfc30b89a03d","type":"file","file":"00_README.md","x":960,"y":-1360,"width":680,"height":393},
 		{"id":"55f34d9ff52a240d","type":"file","file":"02_Dap_an_va_Workbook.md","x":940,"y":-240,"width":720,"height":6479},
 		{"id":"a19d72f4c7ccf7ae","type":"file","file":"03_Strategy_Playbook_va_Formula_Book 1.md","x":7280,"y":-640,"width":1120,"height":7507},

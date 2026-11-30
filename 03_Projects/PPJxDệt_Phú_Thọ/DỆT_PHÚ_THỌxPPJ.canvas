@@ -457,14 +457,24 @@
 			"color":"1"
 		},
 		{
+			"id":"793fe553c4d32bec",
+			"type":"text",
+			"text":"https://docs-ppj.ginjs.click/books/huong-dan-su-dung\nKEYCLOAK_ADMIN_PASSWORD=8d465da8b2cb440e27cd9454\nDEMO_USER_PASSWORD=70e853e228fc3eae\nKAFKA_UI_PASSWORD=d1e0090291505834d5fb4f85\n\nmanager\nadmin",
+			"styleAttributes":{},
+			"x":8200,
+			"y":-4657,
+			"width":600,
+			"height":180
+		},
+		{
 			"id":"b485018df091b814",
 			"type":"text",
 			"text":"\n| STT    | Phân hệ nghiệp vụ                         | Phần mềm tham chiếu         | TECHSTACK          | SYS     | PRIORITY | Phạm vi chức năng dự kiến                                                              |\n| ------ | ----------------------------------------- | --------------------------- | ------------------ | ------- | -------- | -------------------------------------------------------------------------------------- |\n| **01** | **Quản lý mã dùng chung** (Coding System) | Import Tool                 | REACT              | CLOUD - | **P0**   | Quản lý mã khách hàng, nhà cung cấp, nguyên liệu, mã sợi, mã máy và các danh mục chung |\n| **02** | **Nhân sự và tiền lương**                 | CMS + (Gtas Salary)         | REACT              | CLOUD   | P1       | Hồ sơ nhân viên, chấm công, ca kíp, tính lương, dữ liệu bảo hiểm và thuế               |\n| 03     | **Kinh doanh và đơn hàng**                | Rosy                        | WIN.FORM           | CLOUD   | **P0**   | Tiếp nhận hợp đồng, đơn hàng, loại sợi, số lượng, thời hạn giao                        |\n| 04     | **Kỹ thuật sản phẩm và định mức**         | Gtas-IED                    | REACT              | CLOUD   |          | Quy trình công nghệ, cấu trúc sản phẩm, định mức nguyên liệu và tiêu hao               |\n| 05     | **Phối bông**                             | Gtas-Mixable                | REACT              | CLOUD   |          | Phương án phối, tỷ lệ sử dụng, nhu cầu bông và chi phí phối dự kiến                    |\n| 06     | **Kế hoạch + Ghi nhận sản xuất**          | Gtas Production + FastReact | REACT              | CLOUD   |          | Sản lượng thực tế, tiêu hao, WIP, thành phẩm, phế và thời gian sản xuất                |\n| 07     | **Kiểm tra chất lượng**                   | Gtas QC                     | REACT              | CLOUD   |          | Chất lượng nguyên liệu, bán thành phẩm và sợi thành phẩm                               |\n| 08     | **Kho và tồn kho**                        | Gtas Inventory / Rosy       | .NET               | CLOUD   | **P0**   | Nhập xuất nguyên liệu, cấp phát cho sản xuất, nhập thành phẩm và quản lý tồn           |\n| 09     | **Giá thành và tài chính**                | Gtas IED / Rosy             | REACT              | CLOUD   | **P0**   | Tập hợp chi phí, phân bổ nguyên liệu, nhân công, điện, khấu hao và tính giá thành      |\n| 10     | **Báo cáo quản trị**                      | Rosy -> DWH -> Power BI     | REPORTING SERVICES | CLOUD   |          | Doanh thu, sản lượng, tiến độ, tiêu hao, tồn kho, công nợ và hiệu quả                  |\n| 11     | **SYS_ADMIN**                             |                             |                    | CLOUD   |          | QUẢN LÝ ACCOUNTS - PHÂN QUYỀN SỬ DỤNG HỆ THỐNG                                         |\n\n### **Phân tích theo nhóm giải pháp**",
 			"styleAttributes":{},
-			"x":7600,
-			"y":-3500,
+			"x":6400,
+			"y":-4854,
 			"width":1340,
-			"height":780
+			"height":575
 		}
 	],
 	"edges":[
@@ -1043,6 +1053,15 @@
 			"toNode":"a57e948ce599f539",
 			"toSide":"top",
 			"color":"1"
+		},
+		{
+			"id":"5824153e61c16bde",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"b485018df091b814",
+			"fromSide":"right",
+			"toNode":"793fe553c4d32bec",
+			"toSide":"left"
 		}
 	],
 	"metadata":{
