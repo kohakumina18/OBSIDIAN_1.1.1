@@ -152,13 +152,13 @@ Answer + why: ____________________________________________________________
 
 You should spend about 20 minutes on Questions 1–13, based on Reading Passage A (pages 5–6). The gallery project described here is fictional and designed for language practice.
 
-**A**   **Visitors to an art gallery often disagree about the same painting**. One person may admire its careful arrangement of colour, while another sees little beyond a collection of shapes. Such disagreements are sometimes taken as proof that beauty is entirely a matter of taste. Yet a different possibility is that people respond to certain shared visual properties while also bringing different memories and expectations to what they see. Rather than treating these explanations as rivals, a small fictional gallery project was designed to examine how they might operate together. Its aim was not to establish a universal definition of beauty, but to explore the sources of disagreement.
+**A**   **Visitors to an art gallery often disagree about the same painting**. One person may admire its careful arrangement of colour, while another sees little beyond a collection of shapes. Such disagreements are sometimes taken as proof that beauty is entirely a matter of taste. Yet a different possibility is that people respond to **certain shared visual properties** while also bringing different memories and expectations to what they see. Rather than treating these explanations as rivals, a small fictional gallery project was designed to examine how they might operate together. **Its aim was not to establish** a universal definition of beauty, but to explore the sources of disagreement.
 
-**B**   The project took place in a temporary exhibition in which 120 adult volunteers looked at twelve paintings. All the paintings were newly commissioned for the project; none belonged to the gallery’s permanent collection. The organisers selected works that differed in their arrangement of shapes, colour contrasts and subject matter. Participants first looked at each image without seeing its title or the artist’s name. They rated how visually appealing they found it on a seven-point scale. The organisers deliberately separated visual appeal from emotional intensity, asking for a second rating of how strongly the painting made each visitor feel. The two ratings were recorded independently.
+**B**   The project took place in a temporary exhibition in which 120 adult volunteers looked at twelve paintings. All the paintings were **newly commissioned for the project**; none belonged to the gallery’s permanent collection. The organisers selected works that differed in their arrangement of shapes, colour contrasts and subject matter. Participants first looked at each image without seeing its title or the artist’s name. They rated how visually appealing they found it on a seven-point scale. The organisers deliberately separated visual appeal from emotional intensity, asking for a second rating of how strongly the painting made each visitor feel. **The two ratings were recorded independently.**
 
 **C**   Several images with a relatively clear visual structure received similar appeal ratings from many participants. This agreement was particularly noticeable when a repeated pattern gave the eye a recognisable path through the image. However, it would be misleading to conclude that order was always preferred. One highly irregular painting received strong ratings from a substantial group of volunteers, while others disliked it. The organisers suggested that the same feature could be experienced as exciting by some viewers and confusing by others. Their observations therefore offered limited support for common preferences without demonstrating that a single compositional rule could explain every response.
 
-**D**   In the second stage, visitors returned to four of the paintings. This time they were given a short account of each artist’s intention. For example, a picture that appeared to depict an empty room was described as an attempt to represent the experience of leaving one's childhood home. Some viewers subsequently reported that the image felt more meaningful, even though its visible features had not changed. Nevertheless, the additional information did not increase everyone’s appeal rating. A number of participants maintained their original scores. The accounts had been written by the artists themselves, rather than by gallery staff, so the descriptions reflected the artists' intended messages.
+**D**   In the second stage, visitors returned to four of the paintings. This time they were given a short account of each artist’s intention. For example, a picture that appeared to depict an empty room was described as an attempt to represent the experience of leaving one's childhood home. Some viewers subsequently reported that the image felt more meaningful, even though its visible features had not changed. ***Nevertheless, the additional information did not increase everyone’s appeal rating***. A number of participants maintained their original scores. The accounts had been written by the artists themselves, rather than by gallery staff, so the descriptions reflected the artists' intended messages.
 
 ## Margin notes / Ghi chú khi đọc
 
@@ -166,11 +166,11 @@ You should spend about 20 minutes on Questions 1–13, based on Reading Passage 
 
 **READ FOR MEANING  |  Nhận diện luận điểm, ví dụ và giới hạn của nghiên cứu**
 
-**E**   The project also examined the difference between liking an image and finding it memorable. At the end of the visit, participants were invited to describe one painting without looking at it again. Some selected works they had rated relatively low for appeal. They were able to recall unusual shapes or unsettling combinations of colour. The organisers noted that an artwork could command attention without providing pleasure. This distinction matters when galleries assess an exhibition: a visitor’s immediate enjoyment is only one possible measure of the experience. An image may be valuable to a viewer because it raises a question rather than because it looks attractive.
+**E**   The project also examined the difference between liking an image and finding it memorable. At the end of the visit, participants were invited to describe one painting without looking at it again. Some selected works they had rated relatively low for appeal. They were able to recall unusual shapes or unsettling combinations of colour. The organisers noted that an artwork could command attention without providing pleasure. This distinction matters when galleries assess an exhibition: a visitor’s immediate enjoyment is only one possible measure of the experience. ***An image may be valuable to a viewer because it raises a question rather than because it looks attractive.***
 
-**F**   There were important limitations. The volunteers had chosen to attend an exhibition, and the sample could not be treated as representative of the wider population. The organisers did not compare the responses of people from different countries, nor did they repeat the rating exercise several months later. Consequently, the project could not establish whether the observed preferences would remain stable across cultures or over time. Nor did it identify which specific memories might account for each individual’s response. These questions would require a broader research design and repeated observations.
+**F**   There were important ***limitations***. The volunteers had chosen to attend an exhibition, and the **sample** could not be treated as representative of the wider population. The organisers did not compare the responses of people from different countries, nor did they repeat the rating exercise several months later. Consequently, the project could not establish whether the observed preferences would remain stable across cultures or over time. Nor did it identify which specific memories might account for each individual’s response. ***These questions would require a broader research design and repeated observations.***
 
-**G**   The project’s practical implication was modest. Gallery staff could offer viewers opportunities to examine composition before introducing contextual information, rather than telling them immediately how an artwork should be understood. Such an approach would leave room for independent reactions while making interpretation more accessible. It would also avoid suggesting that personal taste is beyond discussion. Viewers can explain what they noticed, compare their interpretations and reconsider their judgments without being required to agree. The ability to discuss beauty, in this sense, does not depend on the existence of a single correct answer.
+**G**   The project’s practical implication was modest. Gallery staff could offer viewers opportunities to examine composition before introducing contextual information, rather than telling them immediately how an artwork should be understood. Such an approach would leave room for independent reactions while making interpretation more accessible. It would also avoid suggesting that personal taste is beyond discussion. Viewers can explain what they noticed, compare their interpretations and reconsider their judgments without being required to agree. **The ability to discuss beauty, in this sense, does not depend on the existence of a single correct answer.**
 
 ## Gist map – Sau khi làm xong câu hỏi
 
@@ -214,39 +214,45 @@ Choose the correct letter, A, B, C or D. Chọn một đáp án đúng nhất.
 
 **08. What does paragraph A mainly suggest?   ____**
 
-A. People should learn to avoid personal judgments.   |   B. Shared visual preferences and individual experience may coexist.
-
-C. Art galleries should display only familiar images.   |   D. Disagreement proves that visual properties are irrelevant.
+A. People should learn to avoid personal judgments.   
+B. Shared visual preferences and individual experience may coexist./
+C. Art galleries should display **only** familiar images.    
+D. Disagreement proves that visual properties are **irrelevant**.
 
 **09. Why did the organisers conceal titles and names at first?   ____**
 
-A. To make paintings easier to remember.   |   B. To protect the artists from criticism.
-
-C. To assess responses before visitors received identifying context.   |   D. To make the works seem older.
+A. To make paintings easier to remember.   |   
+B. To protect the artists from criticism.
+C. To assess responses before visitors received identifying context.   |   
+D. To make the works seem older.
 
 **10. What does paragraph C indicate about visual order?   ____**
 
-A. It may contribute to agreement but cannot explain all preferences.   |   B. It was disliked by most volunteers.
-
-C. It is necessary for every attractive painting.   |   D. It mattered only to professional artists.
+A. It may contribute to agreement but cannot explain all preferences.     /
+B. It was disliked by most volunteers.
+C. It is necessary for every attractive painting.   
+D. It mattered only to professional artists.
 
 **11. What happened after visitors read the artists’ accounts?   ____**
 
-A. Every visitor rated the paintings higher.   |   B. The paintings were physically altered.
-
-C. Visitors were asked to stop judging visual appeal.   |   D. Some found greater meaning, but not all changed their appeal ratings.
+A. Every visitor rated the paintings higher.   |   
+B. The paintings were physically altered.
+C. Visitors were asked to stop judging visual appeal.   |   
+D. Some found greater meaning, but not all changed their appeal ratings./
 
 **12. What does the recall exercise suggest?   ____**
 
-A. Only pleasant works remain memorable.   |   B. A painting can be memorable without being particularly appealing.
-
-C. Emotional ratings were more reliable than appeal ratings.   |   D. Visitors forgot all irregular paintings.
+A. Only pleasant works remain memorable.   
+B. A painting can be memorable without being particularly appealing.
+C. Emotional ratings were more reliable than appeal ratings.     
+D. Visitors forgot all irregular paintings.
 
 **13. Which conclusion is best supported by the passage?   ____**
 
-A. Galleries should provide a fixed interpretation of each work.   |   B. Beauty cannot be discussed unless everyone agrees.
-
-C. Contextual information may enrich interpretation without dictating taste.   |   D. The project established preferences that apply across cultures.
+A. Galleries should provide a fixed interpretation of each work.   
+B. Beauty cannot be discussed unless everyone agrees.
+C. Contextual information may **enrich interpretation** without dictating taste.   
+D. The project established preferences that apply across cultures.
 
 **Score: ______ / 13     Time: ______ min     Confidence (1–5): ______**
 
