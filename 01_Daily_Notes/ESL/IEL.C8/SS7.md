@@ -261,6 +261,8 @@ D. The project established preferences that apply across cultures.
 **AFTER THE RESTORATION: WHAT MAKES A BUILDING WORK?  |  20 minutes total**
 
 You should spend about 20 minutes on Questions 14–26, based on Reading Passage B (pages 8–9). Eastbank is a fictional case study for classroom practice.
+![[SS7 - READING - ART + ARCHITECTURE - Recording 20261130211532.m4a]]
+
 
 **A**   When an old industrial building loses its original function, a city faces a difficult choice. Demolition can create space for new development, whereas restoration can preserve a visible connection with the past. Neither option automatically produces a useful public place. The fictional case of the Eastbank depot illustrates why architectural decisions must be evaluated through more than photographs of completed buildings. Once a railway repair workshop, the depot had stood empty for nine years before the municipal council approved a conversion into a public library and community centre. The purpose of the project was to provide everyday services while retaining elements of the industrial structure.
 
