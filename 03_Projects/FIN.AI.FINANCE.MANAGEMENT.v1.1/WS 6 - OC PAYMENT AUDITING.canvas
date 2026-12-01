@@ -158,15 +158,6 @@
 		{"id":"8d42d41d72afb7e3","type":"file","file":"Pasted image 20261125145154.png","x":13400,"y":-2840,"width":880,"height":901},
 		{"id":"bb8690dbb750c6c4","type":"file","file":"Pasted image 20261125145133.png","x":12160,"y":-2840,"width":1171,"height":901},
 		{"id":"c6a5126571acd4b0","type":"file","file":"Pasted image 20261125145255.png","x":12720,"y":-1880,"width":1360,"height":1283},
-		{"id":"fcd2b1af2d1207bd","type":"file","file":"Pasted image 20261127134426.png","x":16960,"y":400,"width":844,"height":501},
-		{"id":"58dc5bc0925d7b36","type":"file","file":"Pasted image 20261127134438.png","x":18058,"y":400,"width":845,"height":501},
-		{"id":"977ee87ca39bffbe","type":"file","file":"Pasted image 20261127134448.png","x":19157,"y":406,"width":845,"height":488},
-		{"id":"1293e72dd31d2345","type":"file","file":"Pasted image 20261127134508.png","x":16960,"y":1160,"width":843,"height":492},
-		{"id":"fd3179a4fc3277e5","type":"file","file":"Pasted image 20261127134532.png","x":19157,"y":1198,"width":844,"height":454},
-		{"id":"8481efd99a9b4284","type":"file","file":"Pasted image 20261127134540.png","x":20255,"y":1198,"width":845,"height":472},
-		{"id":"8861ab86c01b8a79","type":"file","file":"Pasted image 20261127134551.png","x":21438,"y":1228,"width":844,"height":444},
-		{"id":"ca8cb86a6db5ec7d","type":"file","file":"Pasted image 20261127134600.png","x":22536,"y":1220,"width":844,"height":460},
-		{"id":"5c99696bf0e19982","type":"file","file":"Pasted image 20261127134522.png","x":18058,"y":1188,"width":844,"height":465},
 		{
 			"id":"ed35ca5a20450011",
 			"type":"text",
@@ -178,7 +169,27 @@
 			"height":29511
 		},
 		{"id":"6df0ddfac9b2712b","type":"file","file":"API.md","x":17460,"y":2000,"width":1020,"height":18160,"color":"4"},
-		{"id":"b19b165f51da94cb","type":"file","file":"WS6_Inventory_Health_v2_DEV_Handover.md","x":18980,"y":2080,"width":1020,"height":10288,"color":"4"}
+		{
+			"id":"3e7e7d2a59dc8a8f",
+			"type":"text",
+			"text":"Yes, a new session keeps the optimization config, with two caveats below. All of it lives in files that every session loads, not in this conversation:\n\n- **RTK guarded hook:** it's registered in your user-level `~\\.claude\\settings.json` as a PreToolUse hook on Bash, so each new session picks it up. The `RELAUDE_RTK=0` setting is in the same file.\n- **Relaude:** it's enabled in the same file (`relaude@relaude: true`). The session-history and context-percentage lines I saw at the start of this session came from it.\n- **Token policy:** it's in `~\\.claude\\CLAUDE.md`, which loads for every project.\n- **Permissions and model:** they're also in `settings.json`, so they persist too.\n- **Codex:** it has its own `config.toml` and `AGENTS.md`, and the health check confirmed both.\n\nThis session is evidence for that. It started with the Relaude hook output and the policy block already in context, and I didn't set anything up by hand.\n\n**Caveats**\n1. **Relaude works per project.** The history I saw is for `d:\\PPJ\\syncing`, and `Enable-RelaudeProject.ps1` exists for this. I haven't checked whether other folders such as `D:\\2026` need it run first, so confirm that before relying on it elsewhere.\n2. **Caveman is not automatic.** The default profile is BALANCED. Terse mode only turns on if you type `/caveman`, and it lasts for that session.\n3. **A VS Code update can break things.** The Claude Code extension lives in a versioned folder, and an update can change the binary path or plugin cache. A past VS Code update already deleted your git copy. After any Claude Code, RTK or Relaude update, rerun `Invoke-AITokenHealthCheck.ps1` and `Test-ClaudePermissionIntegrity.ps1`.\n4. **Context Mode (Codex) can undo itself.** Its setup, repair and upgrade commands re-add auto-approval to the Codex config. The health check catches that.",
+			"styleAttributes":{},
+			"x":15550,
+			"y":-330,
+			"width":660,
+			"height":651,
+			"color":"3"
+		},
+		{"id":"8861ab86c01b8a79","type":"file","file":"Pasted image 20261127134551.png","x":21515,"y":1028,"width":844,"height":444},
+		{"id":"fd3179a4fc3277e5","type":"file","file":"Pasted image 20261127134532.png","x":19234,"y":998,"width":844,"height":454},
+		{"id":"ca8cb86a6db5ec7d","type":"file","file":"Pasted image 20261127134600.png","x":22613,"y":1020,"width":844,"height":460},
+		{"id":"5c99696bf0e19982","type":"file","file":"Pasted image 20261127134522.png","x":18135,"y":988,"width":844,"height":465},
+		{"id":"8481efd99a9b4284","type":"file","file":"Pasted image 20261127134540.png","x":20332,"y":998,"width":845,"height":472},
+		{"id":"977ee87ca39bffbe","type":"file","file":"Pasted image 20261127134448.png","x":19234,"y":206,"width":845,"height":488},
+		{"id":"58dc5bc0925d7b36","type":"file","file":"Pasted image 20261127134438.png","x":18135,"y":200,"width":845,"height":501},
+		{"id":"fcd2b1af2d1207bd","type":"file","file":"Pasted image 20261127134426.png","x":17037,"y":200,"width":844,"height":501},
+		{"id":"1293e72dd31d2345","type":"file","file":"Pasted image 20261127134508.png","x":17037,"y":960,"width":843,"height":492},
+		{"id":"b19b165f51da94cb","type":"file","file":"WS6_Inventory_Health_v2_DEV_Handover.md","x":19400,"y":2000,"width":1020,"height":10240,"color":"4"}
 	],
 	"edges":[
 		{
@@ -362,6 +373,24 @@
 			"fromNode":"5c99696bf0e19982",
 			"fromSide":"bottom",
 			"toNode":"6df0ddfac9b2712b",
+			"toSide":"top"
+		},
+		{
+			"id":"f93c056032868e98",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"3e7e7d2a59dc8a8f",
+			"fromSide":"bottom",
+			"toNode":"ed35ca5a20450011",
+			"toSide":"top"
+		},
+		{
+			"id":"ab24dcc76f4a5e6c",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"6df0ddfac9b2712b",
+			"fromSide":"top",
+			"toNode":"b19b165f51da94cb",
 			"toSide":"top"
 		}
 	],
