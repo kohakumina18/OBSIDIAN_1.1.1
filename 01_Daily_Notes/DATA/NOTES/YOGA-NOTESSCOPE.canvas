@@ -601,7 +601,17 @@
 			"width":260,
 			"height":60
 		},
-		{"id":"1089b6488454683d","type":"file","file":"SDTC BAN AI (update 14-10-2026) 2 (1).pdf","x":2980,"y":60440,"width":580,"height":420}
+		{"id":"1089b6488454683d","type":"file","file":"SDTC BAN AI (update 14-10-2026) 2 (1).pdf","x":2980,"y":60440,"width":580,"height":420},
+		{
+			"id":"81cc0e1c45744a58",
+			"type":"text",
+			"text":"01.12.2026\n\n- ~~FOLLOW UP GDI~~\n- ~~FOLLOW UP MATERIAL ALLOC~~\n- ~~FOLLOW UP EXPENSE INVOICE~~\n- ~~FOLLOW UP GRN-SI~~\n- FOLLOW UP WS2 FIN AI \n- FOLLOW UP ADMIN_TRAVEL_EXPENSE\n- FOLLOW UP WASH AGENT\n- FOLLOW UP ERP DET PHU THO\n\t- update\n- FOLLOW UP LABEL-MANU\n- FOLLOW UP AISC.UIT\n- \n\t\n",
+			"styleAttributes":{},
+			"x":2280,
+			"y":61160,
+			"width":400,
+			"height":540
+		}
 	],
 	"edges":[
 		{
@@ -1075,6 +1085,15 @@
 			"fromNode":"a6a227af2d9b6866",
 			"fromSide":"bottom",
 			"toNode":"dbcbfe57bde77b3a",
+			"toSide":"top"
+		},
+		{
+			"id":"c87f371480ac464a",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"dbcbfe57bde77b3a",
+			"fromSide":"bottom",
+			"toNode":"81cc0e1c45744a58",
 			"toSide":"top"
 		}
 	],

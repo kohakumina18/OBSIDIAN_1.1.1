@@ -206,7 +206,41 @@
 			"height":14405,
 			"color":"4"
 		},
-		{"id":"62cb8f2d9b1746ea","type":"file","file":"WS2_Master_Rule_Catalogue_v4.0_DRAFT_2026-11-30.md","x":11520,"y":0,"width":1060,"height":24962,"color":"4"}
+		{"id":"62cb8f2d9b1746ea","type":"file","file":"WS2_Master_Rule_Catalogue_v4.0_DRAFT_2026-11-30.md","x":11520,"y":0,"width":1060,"height":24962,"color":"4"},
+		{"id":"90c0c38d472dcbf7","type":"file","file":"Pasted image 20261201144228.png","x":12880,"y":160,"width":140,"height":400},
+		{"id":"9c4e848283699d86","type":"file","file":"Pasted image 20261201144037.png","x":13440,"y":160,"width":400,"height":124},
+		{
+			"id":"1dd68f1a46a6ac14",
+			"type":"text",
+			"text":"add thêm 1 bảng của costing ",
+			"styleAttributes":{},
+			"x":13710,
+			"y":40,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"b13a5fc27f4d1598",
+			"type":"text",
+			"text":"lũy kế các tháng",
+			"styleAttributes":{},
+			"x":13080,
+			"y":40,
+			"width":180,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"4d88bbdffe5f9a00",
+			"type":"text",
+			"text":"thêm loại costing:\n-  NPL\n- GIA CÔNG / CẮT MAY\n- OVH",
+			"styleAttributes":{},
+			"x":15140,
+			"y":-280,
+			"width":260,
+			"height":260
+		},
+		{"id":"61298fb776404a1e","type":"file","file":"Pasted image 20261201150546.png","x":14200,"y":40,"width":760,"height":469}
 	],
 	"edges":[
 		{
@@ -299,6 +333,33 @@
 			"fromNode":"1c9999b59645aaff",
 			"fromSide":"bottom",
 			"toNode":"2069545b054b0f8e",
+			"toSide":"top"
+		},
+		{
+			"id":"022b5f63b0beb33c",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"1dd68f1a46a6ac14",
+			"fromSide":"left",
+			"toNode":"9c4e848283699d86",
+			"toSide":"top"
+		},
+		{
+			"id":"3b5d1e6f3c9cb78b",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"b13a5fc27f4d1598",
+			"fromSide":"left",
+			"toNode":"90c0c38d472dcbf7",
+			"toSide":"top"
+		},
+		{
+			"id":"347cbe9f2fe59c56",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"4d88bbdffe5f9a00",
+			"fromSide":"left",
+			"toNode":"61298fb776404a1e",
 			"toSide":"top"
 		}
 	],
