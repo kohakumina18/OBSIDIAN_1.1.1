@@ -178,7 +178,7 @@
 			"height":29511
 		},
 		{"id":"6df0ddfac9b2712b","type":"file","file":"API.md","x":17460,"y":2000,"width":1020,"height":18160,"color":"4"},
-		{"id":"b19b165f51da94cb","type":"file","file":"WS6_Inventory_Health_v2_DEV_Handover.md","x":18980,"y":2080,"width":1000,"height":10288,"color":"4"}
+		{"id":"b19b165f51da94cb","type":"file","file":"WS6_Inventory_Health_v2_DEV_Handover.md","x":18980,"y":2080,"width":1020,"height":10288,"color":"4"}
 	],
 	"edges":[
 		{
