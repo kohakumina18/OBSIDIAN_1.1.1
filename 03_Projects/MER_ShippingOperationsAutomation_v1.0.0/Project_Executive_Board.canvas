@@ -1,0 +1,22 @@
+{
+	"nodes":[
+		{"id":"ppj-lane-f3e573404df4","type":"group","x":0,"y":560,"width":300,"height":670,"color":"1","label":"BACKLOG"},
+		{"id":"ppj-lane-8d767178b3a7","type":"group","x":350,"y":560,"width":300,"height":500,"color":"2","label":"THIS WEEK"},
+		{"id":"ppj-lane-bf81443bfcae","type":"group","x":700,"y":560,"width":300,"height":500,"color":"3","label":"IN PROGRESS"},
+		{"id":"ppj-lane-276d6ca3922f","type":"group","x":1050,"y":560,"width":300,"height":500,"color":"4","label":"BLOCKED / WAITING"},
+		{"id":"ppj-lane-a82db70f445e","type":"group","x":1400,"y":560,"width":300,"height":500,"color":"5","label":"REVIEW / UAT"},
+		{"id":"ppj-lane-e782e7728e49","type":"group","x":1750,"y":560,"width":300,"height":500,"color":"6","label":"DONE"},
+		{"id":"ppj-board-metadata","type":"text","text":"MER_ShippingOperationsAutomation_v1.0.0 — Executive Project Board\nBoard schema: PPJ_PROJECT_BOARD_V1","x":0,"y":-220,"width":760,"height":100,"color":"6"},
+		{"id":"ppj-exec-summary","type":"text","text":"MER_ShippingOperationsAutomation_v1.0.0\n\nDomain:\nMerchandising\n\nLifecycle:\nBACKLOG\n\nProgress:\nNot Started\n\nGate:\nRegistration / Business Discovery\n\nOutcome:\nAutomate actual Packing List distribution, shipment deadline reminders, material readiness alerts and monthly Shipping Plan distribution via n8n; business rules and data readiness still to be validated\n\nTop Blocker:\nNeeds Confirmation\n\nNext Milestone:\nStakeholder workshop, collect source files, confirm material readiness and shipment date definitions\n\nLast Verified:\n2026-12-02","x":0,"y":-90,"width":760,"height":560,"color":"4"},
+		{"id":"ppj-management-attention","type":"text","text":"KEY MANAGEMENT ATTENTION\n\nTop Risks\n- Scope, rules, data ownership and acceptance require confirmation.\n\nDecisions Needed\n- Confirm business rules, source of truth and delivery ownership.\n\nExternal Dependencies\n- Merchandise Order Tracking Excel; Packing List shared folder","x":810,"y":-90,"width":500,"height":560,"color":"1"},
+		{"id":"ppj-task-b35f482b9cf6","type":"text","text":"[[Tasks/MER_ShippingOperationsAutomation_v1.0.0-TASK-003_Confirm-business-owner-technical-owner-priority-and-approval]]\n\nConfirm business owner, technical owner, priority and approval to proceed\n\nPriority: TBD\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Owners and priority recorded in the registry and an approval decision recorded before any build starts","x":20,"y":630,"width":260,"height":155},
+		{"id":"ppj-task-eb9ee4961663","type":"text","text":"[[Tasks/MER_ShippingOperationsAutomation_v1.0.0-TASK-002_Confirm-shipment-date-material-sync-date-and-material-readin]]\n\nConfirm shipment date, material sync date and material readiness definitions\n\nPriority: TBD\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Written definitions for shipment date, synchronization date, calendar vs working days and materials-ready level (L1-L4) recorded in the Decision Log","x":20,"y":820,"width":260,"height":155},
+		{"id":"ppj-task-537cf1eff07e","type":"text","text":"[[Tasks/MER_ShippingOperationsAutomation_v1.0.0-TASK-001_Hold-stakeholder-workshop-and-collect-source-files]]\n\nHold stakeholder workshop and collect source files\n\nPriority: TBD\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Workshop held using the 19-question priority guide; order-tracking Excel, Packing List samples, recipient matrix and templates received","x":20,"y":1010,"width":260,"height":155},
+		{"id":"da7a76fd8c180004","type":"file","file":"MER_Shipping_Operations_Automation_v1.0.md","x":3000,"y":640,"width":960,"height":21183}
+	],
+	"edges":[],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{"project":"MER_ShippingOperationsAutomation_v1.0.0","board_type":"project_executive_kanban","last_verified":"2026-12-02"}
+	}
+}

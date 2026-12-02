@@ -1,6 +1,6 @@
 {
-  "source_event": "PPJ-PROJECT-REGISTRATION-PPJxDệt_Phú_Thọ-20261112",
-  "last_verified": "2026-11-12",
+  "source_event": "PPJ-PROJECT-REGISTRATION-MER_ShippingOperationsAutomation_v1.0.0-20261202",
+  "last_verified": "2026-12-02",
   "portfolio_maturity": "Stage 3 - Controlled Delivery / Early Scale",
   "naming_standard": "<DEPARTMENT>_<APPLICATION>_v<MAJOR>.<MINOR>.<PATCH>",
   "strategic_direction": [
@@ -1497,6 +1497,54 @@
       "legacy": [],
       "link_target": "03_Projects/_Registry/Project_Update_Proposals/CPD_IN_HOUSE_PATTERN_GENERATION_CURRENT_INITIATIVE",
       "last_verified": "2026-11-06"
+    },
+    {
+      "code": "MER_ShippingOperationsAutomation_v1.0.0",
+      "domain": "Merchandising",
+      "lifecycle": "Backlog",
+      "gate": "Business discovery: stakeholder workshop, source files and business definitions (shipment date, material readiness) pending",
+      "priority": "TBD",
+      "outcome": "Automate actual Packing List distribution to XNK, shipment deadline reminders, material readiness alerts and monthly Shipping Plan distribution with n8n, starting from Excel and shared-folder sources; AI optional.",
+      "latest": "Registered 2 December 2026 from the MER_Shipping_Operations_Automation_v1.0 proposal (Business Discovery - Proposed). Four use cases, 70 discovery questions, 18 business rules, 20 UAT scenarios and an n8n design are documented as proposals only. No stakeholder approval, source file, mapping, development or production evidence exists; no n8n workflow has been built or tested.",
+      "next_actions": [
+        "Hold the stakeholder workshop and collect order-tracking Excel, Packing List samples, recipient matrix and templates",
+        "Confirm shipment date, material synchronization date and material readiness definitions",
+        "Confirm business owner, technical owner, priority and approval to proceed"
+      ],
+      "risks": [
+        "Business owner and technical owner not confirmed",
+        "Source file structure, folder access and recipient routing unvalidated",
+        "Business definitions (actual Packing List, material readiness, shipment date) unconfirmed"
+      ],
+      "decisions": [
+        "Confirm business owner and priority",
+        "Confirm MVP scope and material readiness definition"
+      ],
+      "dependencies": [
+        "Merchandise Order Tracking Excel and Packing List folder access",
+        "Email and n8n deployment environment confirmation by IT"
+      ],
+      "capability": "Merchandise shipping-operations workflow automation and operational risk monitoring",
+      "progress": "TBD",
+      "confidence": "Needs Confirmation",
+      "owner": "Needs Confirmation",
+      "root_file": "MER_ShippingOperationsAutomation_v1.0.0.md",
+      "memory_file": "MER_ShippingOperationsAutomation_v1.0.0.memory.md",
+      "workspace": "MER_ShippingOperationsAutomation_v1.0.0",
+      "lane": "BACKLOG",
+      "candidate": false,
+      "registration": "Registered",
+      "delivery_stage": "BACKLOG",
+      "status": "Pending Decision",
+      "stage_entered_date": "2026-12-02",
+      "delivery_stream": "INTERNAL DEVELOPMENT",
+      "last_verified": "2026-12-02",
+      "legacy": [
+        "MER_Shipping_Operations_Automation_v1.0",
+        "MER.SHIPPING.OPERATIONS.AUTOMATION.v1.0",
+        "Merchandise Shipping Operations Automation"
+      ],
+      "link_target": ""
     }
   ]
 }

@@ -628,7 +628,7 @@
 			"type":"text",
 			"text":"T.OC: NGÀY TẠO OC - 7",
 			"styleAttributes":{},
-			"x":3400,
+			"x":3430,
 			"y":61760,
 			"width":260,
 			"height":60,
@@ -639,7 +639,7 @@
 			"type":"text",
 			"text":"T.C2 - COSTING - ngày 10\n- ACCEPTED \n- \"> T.OC\" ",
 			"styleAttributes":{},
-			"x":3530,
+			"x":3560,
 			"y":61920,
 			"width":260,
 			"height":140
@@ -649,12 +649,13 @@
 			"type":"text",
 			"text":"T.C1 - COSTING - ngày 5\n- ACCEPTED \n- \"< T.OC - 5\"",
 			"styleAttributes":{},
-			"x":3270,
+			"x":3300,
 			"y":61520,
 			"width":260,
 			"height":140,
 			"color":"4"
-		}
+		},
+		{"id":"8a65f49d6fb10ba2","type":"file","file":"PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md","x":-240,"y":61940,"width":1040,"height":26517}
 	],
 	"edges":[
 		{

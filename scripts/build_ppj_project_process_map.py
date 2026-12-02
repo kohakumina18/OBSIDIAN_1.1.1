@@ -183,6 +183,11 @@ PROCESS = {
         "Dệt Phú Thọ process owners and Portfolio Governance validate evidence and explicitly authorize the next gate.",
         "Evidence-backed BRD / ERP fit-gap decision without implying vendor or implementation approval.",
     ),
+    "MER_ShippingOperationsAutomation_v1.0.0": (
+        "Packing List folder + order-tracking Excel -> detect and validate (stability, hash, classification) -> business rules (reminder D-7/D-5, material readiness, monthly plan) -> recipient routing -> email digest or attachment -> audit log and exception queue",
+        "Merchandise and XNK confirm definitions, recipients and approval before any automatic send; unknown recipient, UNCERTAIN delivery and unconfirmed plans go to human review.",
+        "Proposed: correct documents, reminders, material alerts and monthly Shipping Plan delivered once with an audit trail; currently business discovery only.",
+    ),
     "WASH_COWASH_v2.0.0": (
         "Wash operations + machine/output data -> capture -> standardize -> KPI/delay/rework calculation -> dashboard -> owner review -> operational action",
         "Wash/Production owners must confirm source, KPI, access and technical direction.",

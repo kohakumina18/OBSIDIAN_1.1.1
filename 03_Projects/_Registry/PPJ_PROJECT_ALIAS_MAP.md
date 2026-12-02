@@ -37,6 +37,7 @@ Source event: `PPJ-PORTFOLIO-SNAPSHOT-20260918`. This overlay supersedes older c
 | PPJxNUNOX.ScanTrial | PPJxNUNOX; NUNOX | PPJxNUNOX.md | PPJxNUNOX | Registered |
 | EXT_AcademicCollaboration_v1.1.0 | PPJ.UIT.ACADEMIC.COLLABORATION.v1.1 | PPJ.UIT.ACADEMIC.COLLABORATION.v1.1.md | PPJ.UIT.ACADEMIC.COLLABORATION.v1.1 | Registered |
 | PPJxDệt_Phú_Thọ | DISCOVERY_DetPhuThoERP; Dệt Phú Thọ ERP | PPJxDệt_Phú_Thọ.md | PPJxDệt_Phú_Thọ | Registered 2026-11-12 |
+| MER_ShippingOperationsAutomation_v1.0.0 | MER_Shipping_Operations_Automation_v1.0; MER.SHIPPING.OPERATIONS.AUTOMATION.v1.0; Merchandise Shipping Operations Automation | MER_ShippingOperationsAutomation_v1.0.0.md | MER_ShippingOperationsAutomation_v1.0.0 | Registered 2026-12-02 |
 | WASH_COWASH_v2.0.0 | PROD.COWASH.v2.0; PROD.COWASH; COWASH | PROD.COWASH.md | PROD.COWASH | Registered |
 | PUR_HMLabelProcessing_v1.0.0 | PUR.HM.LabelO.Processing.Automation.v1.0; PUR.HM.LabelO.Processing.Automation; H&M Label-O Processing | PUR.H&M Label-O Processing.md | PUR.H&M Label-O Processing | Registered |
 | ACC_InventoryReport_v1.0.0 | ACC.Inventory.Report.v1.0 | ACC.Inventory.Report.v1.0.md | ACC.Inventory.Report.v1.0 | Registered |

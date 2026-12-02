@@ -1,7 +1,7 @@
 ---
 type: portfolio_project_process_map
 source_event: PPJ-PORTFOLIO-SNAPSHOT-20260918
-last_generated: 2026-11-12
+last_generated: 2026-12-02
 status: governed_view
 ---
 
@@ -47,6 +47,15 @@ Candidate and discovery items are excluded until canonical registration is appro
 - Human control: Merchandising validates signal quality and distinguishes evidence from assumptions.
 - Output: Actionable market/customer intelligence for product and commercial decisions.
 - Workspace: [[03_Projects/E-commerce Market Intelligence v.2.3/00_Project_Home|Home]] | [[03_Projects/E-commerce Market Intelligence v.2.3/03_Process/TO_BE_Process|TO-BE]]
+
+### [[03_Projects/MER_ShippingOperationsAutomation_v1.0.0|MER_ShippingOperationsAutomation_v1.0.0]]
+
+- Delivery: `INTERNAL DEVELOPMENT` / `BACKLOG`
+- Status: `Pending Decision`
+- Process: Packing List folder + order-tracking Excel -> detect and validate (stability, hash, classification) -> business rules (reminder D-7/D-5, material readiness, monthly plan) -> recipient routing -> email digest or attachment -> audit log and exception queue
+- Human control: Merchandise and XNK confirm definitions, recipients and approval before any automatic send; unknown recipient, UNCERTAIN delivery and unconfirmed plans go to human review.
+- Output: Proposed: correct documents, reminders, material alerts and monthly Shipping Plan delivered once with an audit trail; currently business discovery only.
+- Workspace: [[03_Projects/MER_ShippingOperationsAutomation_v1.0.0/00_Project_Home|Home]] | [[03_Projects/MER_ShippingOperationsAutomation_v1.0.0/03_Process/TO_BE_Process|TO-BE]]
 
 ### [[03_Projects/MER.PO-Commit|MER_POCommit_v1.1.0]]
 

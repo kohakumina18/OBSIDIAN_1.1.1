@@ -22,3 +22,4 @@
 | DEC-WEEKLY-20261030-PORTFOLIO-GATES | Weekly portfolio management gates | 2026-10-30 | Needs Confirmation | Seven registered projects plus discovery governance | [[DEC-WEEKLY-20261030-PORTFOLIO-GATES]] |
 | DEC-WEEKLY-20261106-PORTFOLIO-GATES | Weekly portfolio management gates | 2026-11-06 | Needs Confirmation | Four registered projects plus discovery governance | [[DEC-WEEKLY-20261106-PORTFOLIO-GATES]] |
 | DEC-20261112-REGISTER-PPJxDetPhuTho | Register PPJxDệt_Phú_Thọ as a canonical project | 2026-11-12 | Executive authorization provided by user | PPJxDệt_Phú_Thọ | [[DEC-20261112-REGISTER-PPJxDetPhuTho]] |
+| DEC-20261202-REGISTER-MER-ShippingOperationsAutomation | Register MER_ShippingOperationsAutomation_v1.0.0 as a canonical project (BACKLOG / Pending Decision) | 2026-12-02 | Business approval pending | MER_ShippingOperationsAutomation_v1.0.0 | [[DEC-20261202-REGISTER-MER-ShippingOperationsAutomation]] |
