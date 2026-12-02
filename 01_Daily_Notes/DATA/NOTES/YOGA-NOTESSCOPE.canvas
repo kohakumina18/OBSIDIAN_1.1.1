@@ -611,6 +611,16 @@
 			"y":61160,
 			"width":400,
 			"height":540
+		},
+		{
+			"id":"d0ce3e8d8cd4266c",
+			"type":"text",
+			"text":"02.12.2026\n\n- FOLLOW UP GDI\n- FOLLOW UP MATERIAL ALLOC\n- FOLLOW UP EXPENSE INVOICE\n- FOLLOW UP GRN-SI\n- FOLLOW UP WS2 FIN AI \n\t- \n\n- FOLLOW UP WASH AGENT\n- FOLLOW UP ERP DET PHU THO\n\t- update\n- FOLLOW UP LABEL-MANU\n- FOLLOW UP AISC.UIT\n- \n\t\n",
+			"styleAttributes":{},
+			"x":2440,
+			"y":61940,
+			"width":460,
+			"height":520
 		}
 	],
 	"edges":[
@@ -1094,6 +1104,15 @@
 			"fromNode":"dbcbfe57bde77b3a",
 			"fromSide":"bottom",
 			"toNode":"81cc0e1c45744a58",
+			"toSide":"top"
+		},
+		{
+			"id":"21d1658f80c1dc8c",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"81cc0e1c45744a58",
+			"fromSide":"bottom",
+			"toNode":"d0ce3e8d8cd4266c",
 			"toSide":"top"
 		}
 	],
