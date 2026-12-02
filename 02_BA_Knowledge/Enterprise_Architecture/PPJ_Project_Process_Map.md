@@ -124,6 +124,15 @@ Candidate and discovery items are excluded until canonical registration is appro
 - Output: Stable South-region indent automation.
 - Workspace: [[03_Projects/PUR.Adhoc Indent mien Nam/00_Project_Home|Home]] | [[03_Projects/PUR.Adhoc Indent mien Nam/03_Process/TO_BE_Process|TO-BE]]
 
+### [[03_Projects/PUR_AveryOrderAutomation_v1.0.0|PUR_AveryOrderAutomation_v1.0.0]]
+
+- Delivery: `INTERNAL DEVELOPMENT` / `ANALYSIS`
+- Status: `Active`
+- Process: MER PLHT request + CMS size-level workbook + verified WFX PO -> parse and normalize (keep DPCI, size 00, raw OC) -> approved quantity version and OC / Indent allocation -> product rules and print fields (RFID retail by size, Matchbook copies, TPP) -> validation and reconciliation -> human approval -> approved Avery template or authorized API / EDI (conditional) -> acknowledgement and WFX reconciliation
+- Human control: MER and PUR approve quantity basis, allocation and print content; an authorized releaser approves the exact payload; Avery and WFX must confirm templates and any integration before use.
+- Output: Proposed: validated, traceable PLHT order package and, if authorized, WFX-Avery order exchange; currently discovery only - templates, quantity rules and vendor capability unconfirmed.
+- Workspace: [[03_Projects/PUR_AveryOrderAutomation_v1.0.0/00_Project_Home|Home]] | [[03_Projects/PUR_AveryOrderAutomation_v1.0.0/03_Process/TO_BE_Process|TO-BE]]
+
 ### [[03_Projects/PUR.GDI Automation|PUR_GDIAutomation_v1.0.0]]
 
 - Delivery: `INTERNAL DEVELOPMENT` / `DEVELOPMENT`

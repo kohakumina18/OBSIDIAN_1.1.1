@@ -1,5 +1,5 @@
 {
-  "source_event": "PPJ-PROJECT-REGISTRATION-MER_ShippingOperationsAutomation_v1.0.0-20261202",
+  "source_event": "PPJ-PROJECT-REGISTRATION-PUR_AveryOrderAutomation_v1.0.0-20261202",
   "last_verified": "2026-12-02",
   "portfolio_maturity": "Stage 3 - Controlled Delivery / Early Scale",
   "naming_standard": "<DEPARTMENT>_<APPLICATION>_v<MAJOR>.<MINOR>.<PATCH>",
@@ -11,6 +11,7 @@
   ],
   "governance_exceptions": [
     "`PPJxDệt_Phú_Thọ`: exact canonical identity authorized on 2026-11-12; retained as an approved exception to the 2026-09-18 naming pattern. Initial External Collaboration domain and EXTERNAL DEVELOPMENT / ANALYSIS placement are governance classifications; owner, questionnaire answers, ERP requirements, vendor/solution and BRD fit-gap authorization remain unconfirmed.",
+    "`PUR_AveryOrderAutomation_v1.0.0`: registered 2026-12-02 as INTERNAL DEVELOPMENT / ANALYSIS, status Active, Primary Domain Sourcing / Purchasing, from SOW `PPJ_AVERY_Order_Automation_Integration_SOW_v0.1` (project ID `PPJ_AVERY_ORDER_AUTOMATION`, proposed folder `MER_AVERY_Order_Automation_v1.0`, both kept as aliases). Domain and PUR prefix follow the domain model (Purchasing = transaction automation) and need owner confirmation; business owner, technical owner and priority are TBD; `v1.0.0` is the naming version, not a release - nothing is built.",
     "`CPD In-house Pattern Generation`: internal prototype/evaluation and benchmark for the Stratova PoC; canonical code is not confirmed; no canonical root project was created.",
     "`WH_AWBExtraction_v1.1.0` and `ADMIN_ExpenseManagement_v1.1.0`: registered by the 2026-09-18 baseline (domains Warehouse and Administration added to the domain model); root notes, memory cards and workspaces were created through `register_ppj_project.py` with owners, technical members and dates still Needs Confirmation.",
     "`LOG_ExpenseInvoiceProcessing_v1.2.2`: one project - `PPJ.ExpenseInvoices.v1.1` and `LOG.EXPENSE.INVOICES.V1.2` are the same application under Logistics / EXIM (confirmed by the owner on 2026-09-25); whether the earlier Export exclusion still applies remains open.",
@@ -1543,6 +1544,59 @@
         "MER_Shipping_Operations_Automation_v1.0",
         "MER.SHIPPING.OPERATIONS.AUTOMATION.v1.0",
         "Merchandise Shipping Operations Automation"
+      ],
+      "link_target": ""
+    },
+    {
+      "code": "PUR_AveryOrderAutomation_v1.0.0",
+      "domain": "Sourcing / Purchasing",
+      "lifecycle": "Analysis",
+      "gate": "Gate A - Discovery: order walkthrough, quantity basis, allocation, Avery product templates, TPP and owner pending",
+      "priority": "TBD",
+      "outcome": "Prepare validated, traceable PLHT order packages for Avery Dennison from MER requests, CMS and verified WFX PO data (WS1), and assess an officially supported WFX-Avery order exchange (WS2); no unapproved order submission.",
+      "latest": "Registered 2 December 2026 from SOW v0.1 (DRAFT - Business Discovery / Requirements Validation). Sample CMS (2 PIDs, 36 size rows, three quantity versions 109,121 / 109,260 / 109,193), the MER PLHT request and an AD order form were analysed and re-checked read-only. The supplied AD form (care / main / COO label, 2022.05.26) does not fit Matchbook UT27_06A02 or RFID Hangtag UT27_50A01. Requirements FR-01..FR-19, rules BR-01..BR-20 and tests TC-01..TC-20 are proposals; no owner, approval, build, test or WFX / Avery API or EDI capability is verified.",
+      "next_actions": [
+        "Walk through one complete PLHT ordering case with the person who places orders",
+        "Confirm approved quantity version and OC / Indent / Dept allocation for KLG3MM and L03XPL",
+        "Obtain Avery templates for UT27_06A02 and UT27_50A01, TPP, product quantity rules and the matching WFX PO"
+      ],
+      "risks": [
+        "Supplied AD template does not fit Matchbook / RFID Hangtag (vendor-ready output blocked)",
+        "Quantity basis and D14 / D21 allocation unconfirmed (over / under-order risk)",
+        "WFX and Avery API / EDI capability unverified"
+      ],
+      "decisions": [
+        "Confirm business owner, technical owner, priority and Primary Domain / canonical code",
+        "Approve quantity basis, allocation and product quantity rules"
+      ],
+      "dependencies": [
+        "Avery Customer Service and IT (templates, channels, acknowledgement)",
+        "PPJ WFX owner and WFX technical team (PO data, writeback)"
+      ],
+      "capability": "PLHT trim order preparation and WFX x Avery Dennison B2B order integration (purchasing transaction automation)",
+      "progress": "TBD",
+      "confidence": "Needs Confirmation",
+      "owner": "Needs Confirmation",
+      "root_file": "PUR_AveryOrderAutomation_v1.0.0.md",
+      "memory_file": "PUR_AveryOrderAutomation_v1.0.0.memory.md",
+      "workspace": "PUR_AveryOrderAutomation_v1.0.0",
+      "lane": "ACTIVE DELIVERY / UAT",
+      "candidate": false,
+      "registration": "Registered",
+      "delivery_stage": "ANALYSIS",
+      "status": "Active",
+      "stage_entered_date": "2026-12-02",
+      "delivery_stream": "INTERNAL DEVELOPMENT",
+      "last_verified": "2026-12-02",
+      "legacy": [
+        "PPJ_AVERY_ORDER_AUTOMATION",
+        "MER_AVERY_Order_Automation_v1.0",
+        "Avery Order Intelligence & B2B Integration",
+        "PPJ Avery Order Automation",
+        "WFX Avery Integration",
+        "Avery B2B Integration",
+        "PLHT Order Automation",
+        "CMS-to-AD Order Automation"
       ],
       "link_target": ""
     }

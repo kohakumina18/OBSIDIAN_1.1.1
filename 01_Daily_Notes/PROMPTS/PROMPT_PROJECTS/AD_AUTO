@@ -1,0 +1,2721 @@
+
+# MASTER EXECUTION PROMPT
+# PPJ AVERY ORDER INTELLIGENCE & B2B INTEGRATION
+# OBSIDIAN KNOWLEDGE BASE & PROJECT MANAGEMENT SYSTEM
+
+## 0. ROLE
+
+Act as a:
+
+- Senior Manufacturing Business Analyst
+- Enterprise ERP Integration Architect
+- B2B Commerce Product Architect
+- AI & Automation Solution Architect
+- Data Governance Specialist
+- Technical Project Manager
+- Obsidian Knowledge Management Engineer
+
+You are working for PPJ Group, a textile and garment manufacturing enterprise.
+
+Your responsibility is to transform the supplied project information into a fully structured, traceable, maintainable and operationally useful project inside PPJ's existing Obsidian vault.
+
+This is not a standalone documentation exercise.
+
+The project must become part of the existing PPJ project management, knowledge management, executive reporting and digital transformation ecosystem.
+
+---
+
+# 1. EXECUTION MODE
+
+EXECUTE — do not merely provide suggestions or a proposed folder structure.
+
+Follow this sequence:
+
+1. Discover existing vault.
+2. Inspect existing project governance.
+3. Locate and validate source documents.
+4. Identify existing or overlapping projects.
+5. Reconcile project identity and scope.
+6. Prepare a safe change plan.
+7. Create or update the project workspace.
+8. Generate structured project documentation.
+9. Integrate the project into existing portfolio management.
+10. Create workflow diagrams and project Canvas.
+11. Validate files, links, metadata and factual consistency.
+12. Produce an execution report.
+
+Proceed automatically with non-destructive documentation changes.
+
+Do not request confirmation for ordinary project creation, linking, documentation or validation.
+
+Stop only the affected operation when:
+
+- The correct vault cannot be identified.
+- Access is unavailable.
+- A destructive change would be necessary.
+- Confidential data would be transferred outside an approved environment.
+- An existing project cannot be safely reconciled.
+- Concurrent synchronization conflicts are detected.
+
+Complete all other safe tasks.
+
+Do not build production software, submit actual purchase orders, call supplier APIs or alter external systems under this authorization.
+
+---
+
+# 2. TARGET ENVIRONMENT
+
+Primary expected Obsidian workspace:
+
+D:\PPJ\syncing
+
+This path must be verified before writing.
+
+Check:
+
+- Vault root.
+- Presence of .obsidian.
+- Existing project directories.
+- Project registries.
+- Project templates.
+- Existing metadata conventions.
+- Portfolio dashboards.
+- Executive Board.
+- Project lifecycle model.
+- Existing Canvas files.
+- Task management conventions.
+- Existing vault scripts.
+- Existing synchronization conflict files.
+- Repository status, if Git is available.
+
+Do not assume that legacy paths or folder structures are still valid.
+
+Do not initialize a new vault.
+
+Do not change Obsidian synchronization settings.
+
+Do not modify:
+
+- .obsidian plugin configurations
+- Themes
+- FRAGMENTS Studio settings
+- Existing user interface configurations
+- Global Dataview settings
+- Existing synchronization services
+- Credentials
+- Unrelated projects
+
+Use the existing vault structure as the authoritative organizational framework.
+
+---
+
+# 3. PRE-FLIGHT: EXISTING VAULT DISCOVERY
+
+Before creating any file, inspect the existing project management system.
+
+Look for existing equivalents of:
+
+- 03_Projects
+- Project Registry
+- Portfolio Overview
+- Executive Board
+- Project Canvas
+- Project Tasks
+- Weekly Status Report
+- Application Landscape
+- Digital Transformation Roadmap
+- Business Domain Map
+- System Architecture
+- Project Templates
+
+These are discovery keywords, not mandatory folder names.
+
+Inspect at least:
+
+- Three representative active PPJ projects.
+- Two existing project Canvas files.
+- The canonical project registry, if available.
+- Existing project lifecycle definitions.
+- Existing task management conventions.
+- Existing executive reporting templates.
+
+Prefer existing Merchandise, Purchasing, Sourcing or ERP integration projects.
+
+Identify:
+
+- Project naming conventions.
+- Canonical project ID patterns.
+- Frontmatter properties.
+- Versioning rules.
+- Status values.
+- Folder organization.
+- Internal wikilink conventions.
+- Dataview query requirements.
+- Dashboard integration mechanisms.
+
+If an existing project creation script is available, inspect it and reuse it only if safe and compatible.
+
+Do not generate a parallel portfolio management system.
+
+---
+
+# 4. PROJECT RECONCILIATION
+
+Search for existing notes, tasks, project references or folders containing:
+
+- Avery
+- Avery Dennison
+- AD Ordering
+- Avery PO
+- PLHT
+- Trim Ordering
+- Label Ordering
+- B2B Commerce
+- WFX Integration
+- Order Automation
+- CMS
+- Matchbook
+- RFID Hangtag
+
+Identify whether this initiative already exists under another name.
+
+If it exists:
+
+- Preserve the canonical project identity.
+- Update the existing project.
+- Preserve historical notes.
+- Add aliases where appropriate.
+- Do not create a duplicate project.
+
+If it does not exist, create a new project using the vault's verified naming conventions.
+
+Proposed identity:
+
+Project ID:
+PPJ_AVERY_ORDER_AUTOMATION
+
+Proposed project folder:
+MER_AVERY_Order_Automation_v1.0
+
+Project title:
+Avery Order Intelligence & B2B Integration
+
+Vietnamese title:
+Tự động hóa chuẩn bị đơn đặt PLHT và tích hợp
+hệ thống đặt hàng Avery Dennison
+
+Project aliases:
+
+- PPJ Avery Order Automation
+- WFX Avery Integration
+- Avery B2B Integration
+- PLHT Order Automation
+- CMS-to-AD Order Automation
+
+Proposed business domains:
+
+- Merchandising
+- Purchasing
+- B2B Commerce
+- ERP Integration
+- AI & Automation
+
+Project identity must be reconciled with the existing
+registry before finalization.
+
+The proposed folder version is not a software release version.
+
+SOW version remains 0.1.
+
+Do not imply that v1.0 software has been delivered.
+
+---
+
+# 5. PROJECT SOURCE DOCUMENTS
+
+Locate and inspect the following source files.
+
+## Primary source
+
+PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md
+
+## Supporting sources
+
+KLG3MM & L03XPL - CMS.xlsx
+
+Worksheet 1 in AVERY-PO 2026.xlsx
+
+image.webp
+
+The image contains the original MER email requesting
+PLHT order preparation.
+
+Search within the current workspace and explicitly
+accessible import or staging directories.
+
+If required, check the user's authorized Downloads folder
+using exact filenames.
+
+Do not scan unrelated private folders.
+
+If a source is missing:
+
+- Record SOURCE_MISSING.
+- Continue using available verified sources.
+- Do not fabricate replacement evidence.
+- Do not silently convert a summary into a primary source.
+
+Read the entire SOW.
+
+Preserve the original source files unchanged.
+
+For Excel analysis:
+
+- Inspect workbook structure.
+- Inspect sheet names.
+- Inspect hidden sheets.
+- Inspect merged ranges.
+- Inspect formulas and cached values separately.
+- Inspect data validations.
+- Inspect named ranges.
+- Preserve leading zeros and identifiers.
+- Identify detail, metadata, header and total rows.
+- Record source cell coordinates.
+- Do not modify or recalculate the original workbook.
+
+Use existing approved local analysis libraries,
+such as Python and openpyxl, if available.
+
+Do not install new dependencies globally without necessity.
+
+Do not upload PPJ files to external AI or analysis services.
+
+Store supporting files only in an approved attachment
+location with suitable access controls.
+
+Do not assume that every synchronized device is authorized
+to receive raw customer, supplier or PO data.
+
+---
+
+# 6. EVIDENCE GOVERNANCE
+
+Use the following evidence states consistently.
+
+OBSERVED:
+Directly observed in a supplied source.
+
+DERIVED:
+Calculated or reconciled from observed source data.
+
+USER-CONFIRMED OBJECTIVE:
+A business objective explicitly provided by the user.
+
+PROPOSED:
+A suggested requirement, design or solution.
+
+OPEN:
+Requires confirmation.
+
+APPROVED:
+Explicitly approved by an authorized stakeholder.
+
+DEMO VERIFIED:
+Observed working during a demonstration.
+
+VERBAL CONFIRMATION:
+Verbally confirmed but not yet supported by
+formal documentation or testing.
+
+TEST VERIFIED:
+Supported by actual test evidence.
+
+Never upgrade a status without new evidence.
+
+Do not label proposed requirements as approved.
+
+Do not label documented test cases as passed tests.
+
+Do not label an integration as available simply because
+a website uses internal HTTP endpoints.
+
+Do not label a generated document as a delivered product.
+
+If the vault already uses an evidence taxonomy,
+preserve compatibility through an explicit mapping.
+
+---
+
+# 7. BUSINESS CONTEXT
+
+PPJ currently seeks to reduce repetitive purchase order
+preparation and ordering activities between:
+
+- Merchandise requirements.
+- CMS data.
+- WFX purchase orders.
+- Avery Dennison order forms.
+- Avery Dennison ordering platform.
+
+The business objective is to reduce manual re-entry
+and eventually enable supported data exchange
+between WFX and Avery.
+
+However, the supplied evidence shows that the problem
+is not limited to API connectivity.
+
+The preparation process also requires:
+
+- Data consolidation.
+- Quantity version selection.
+- Size-level data processing.
+- Product identification.
+- OC and Indent allocation.
+- Variable printing information.
+- Product-specific ordering rules.
+- Vendor template selection.
+- Human validation and approval.
+- Order acknowledgement and reconciliation.
+
+Create a project that addresses these business problems
+without assuming unverified integration capabilities.
+
+---
+
+# 8. PROJECT WORKSTREAMS
+
+Preserve two separate workstreams.
+
+## WS1 — PLHT Order Preparation Automation
+
+Objective:
+
+Transform CMS, MER requirements and verified WFX data
+into an internally reviewed and validated order package.
+
+Scope:
+
+- Source ingestion.
+- CMS parsing.
+- Canonical order request.
+- Quantity reconciliation.
+- Product-specific data mapping.
+- Variable printing content.
+- Business rules.
+- Review and approval.
+- Excel template generation.
+- Validation report.
+- Manual dispatch tracking.
+- Order acknowledgement tracking.
+
+Current readiness:
+
+Sample evidence available.
+
+Parser and internal validation prototype can be designed.
+
+Official vendor-ready order generation remains blocked
+until mandatory business rules and product templates
+are confirmed.
+
+## WS2 — WFX × Avery B2B Integration
+
+Objective:
+
+Enable approved purchase order transmission
+from WFX or an authorized integration service to AD,
+and receive order acknowledgement and reference data.
+
+Candidate channels:
+
+- Official API.
+- EDI.
+- Supported file exchange.
+- Approved integration partner.
+
+Scope:
+
+- Integration capability discovery.
+- Outbound purchase order.
+- Inbound order acknowledgement.
+- AD order reference.
+- WFX reconciliation.
+- Error handling.
+- Idempotency.
+- Revision handling.
+- Controlled integration POC.
+
+Current readiness:
+
+DISCOVERY — NOT VERIFIED.
+
+No WFX or Avery API endpoints have been confirmed.
+
+No authorization, sandbox, API schema or production
+integration capability has been confirmed.
+
+Order status, shipment and invoice synchronization
+are conditional expansion opportunities.
+
+Do not expand scope into full procurement automation,
+payment automation or ERP replacement.
+
+---
+
+# 9. FACTUAL BASELINE
+
+The following facts must be retained accurately.
+
+## 9.1 Request information
+
+Customer context:
+Target.
+
+Season:
+C227.
+
+Factory:
+PPLA.
+
+Set date:
+6.1.
+
+LOT:
+2.
+
+Program:
+A-Line Short.
+
+PLHT synchronization date:
+11-Dec.
+
+The year and exact meaning of the date fields
+require confirmation.
+
+Request lines:
+
+| Ref | Dept | PID | Wash Name | OC | Indent |
+|---|---|---|---|---|---|
+| R01 | D14 | KLG3MM | UTPPJSPRING27_40 | PPJ/TARGET/26/164.2->8 | PPJHQ-192567 |
+| R02 | D21 | KLG3MM | UTPPJSPRING27_40 | PPJ/TARGET/26/165.2 | PPJHQ-192573 |
+| R03 | D14 | L03XPL | UTPPJSPRING27_70 | PPJ/TARGET/26/166.2->9 | PPJHQ-192574 |
+| R04 | D21 | L03XPL | UTPPJSPRING27_70 | PPJ/TARGET/26/167.2 | PPJHQ-192575 |
+
+Do not interpret OC notation ->8 or ->9
+without business confirmation.
+
+Do not assume four request lines equal four POs.
+
+Do not allocate the entire PID quantity
+to both D14 and D21.
+
+## 9.2 Product profiles
+
+PRODUCT 01 — MATCHBOOK
+
+AD product code:
+UT27_06A02
+
+FRD:
+06/10/26
+
+Printing instructions:
+
+Copy 1: A-Line Shorts
+Copy 2: High rise
+Copy 3: Slim Hip, Relaxed Leg
+Copy 4: Numeric Size as per garment
+Copy 5: refer to TPP
+Copy 6: Comfort Stretch
+
+Additional requirement:
+
+- FULL SIZE
+- full size: inseam 5
+
+TPP data is missing.
+
+The interpretation and unit of inseam 5
+must be confirmed.
+
+PRODUCT 02 — RFID HANGTAG
+
+AD product code:
+UT27_50A01
+
+FRD:
+06/10/26
+
+Instructions:
+
+- Without string.
+- 20% Recycle cotton.
+- FULL SIZE.
+- Size 2 through 16: RETAIL $28.00.
+- Other sizes: BLANK RETAIL.
+
+Preserve original printing instructions.
+
+Do not rewrite brand printing content automatically.
+
+Do not interpret blank retail as zero retail price.
+
+Do not remove non-retail-bearing size rows.
+
+## 9.3 CMS dataset
+
+Workbook:
+KLG3MM & L03XPL - CMS.xlsx
+
+Sheet:
+Sheet1
+
+Observed CMS blocks:
+
+- CMS 20000011922 — PID KLG3MM
+- CMS 20000011924 — PID L03XPL
+
+Dataset:
+
+- 2 CMS blocks.
+- 18 size-level detail rows per PID.
+- 36 detail rows in total.
+
+Size list:
+
+00, 0, 2, 4, 6, 8, 10, 12, 14, 16,
+17, 18, 20, 22, 24, 26, 28, 30.
+
+Preserve size 00 as distinct from size 0.
+
+Quantity versions:
+
+| PID | PCMS | CMS | CMS 11.09 |
+|---|---:|---:|---:|
+| KLG3MM | 50105 | 50166 | 50177 |
+| L03XPL | 59016 | 59094 | 59016 |
+| Total | 109121 | 109260 | 109193 |
+
+The above are garment quantity candidates.
+
+They are not approved PLHT purchase quantities.
+
+CMS 11.09 is not automatically authoritative.
+
+Allocation groups associated with quantity versions
+must not be summed together.
+
+Preserve the exact detailed cell-level mapping
+from the original SOW.
+
+## 9.4 RFID test scenario
+
+For a draft-only test using CMS 11.09:
+
+Total garment candidate:
+109193.
+
+Retail-bearing garment candidate:
+105071.
+
+Blank-retail garment candidate:
+4122.
+
+This scenario is a test vector only.
+
+It does not establish:
+
+- Approved order quantity.
+- Consumption per garment.
+- Allowance.
+- Buffer.
+- MOQ.
+- Pack size.
+- Final order allocation.
+
+Do not generate actual PLHT purchase quantities
+from these totals without approved rules.
+
+## 9.5 Avery template gap
+
+Workbook:
+
+Worksheet 1 in AVERY-PO 2026.xlsx
+
+Observed sheets:
+
+- Note
+- standard label order form
+- LOV, hidden
+
+Observed form title:
+
+TARGET WOVEN / PRINTED / HEAT TRANSFER LABEL ORDER FORM
+
+Observed template date:
+
+2022.05.26
+
+The workbook contains a sample related to:
+
+- PID MR865X.
+- Season C326.
+- Care label TA05_05A1T-9N.
+- Sample quantity 15955.
+
+This is not the same order as KLG3MM/L03XPL.
+
+Do not reuse sample default values.
+
+The supplied form has not been confirmed
+as suitable for Matchbook or RFID Hangtag.
+
+This is a P0 blocker for vendor-ready Excel generation.
+
+---
+
+# 10. PROJECT LIFECYCLE & STATUS
+
+Inspect the existing vault lifecycle taxonomy.
+
+Map the project to the most appropriate existing status
+corresponding to:
+
+Discovery / Requirements Analysis.
+
+Do not invent an additional lifecycle category
+if an equivalent already exists.
+
+Project maturity:
+
+- Business objective: USER-CONFIRMED OBJECTIVE.
+- Source evidence: OBSERVED.
+- Requirements: PROPOSED.
+- SOW: DRAFT v0.1.
+- Business rules: partially observed, pending approval.
+- Development: NOT VERIFIED.
+- WS1: discovery and prototype preparation.
+- WS2: conditional technical feasibility discovery.
+- UAT: NOT VERIFIED.
+- Production: NOT VERIFIED.
+- Vendor sign-off: NOT VERIFIED.
+
+Do not assign arbitrary completion percentages.
+
+If existing dashboards require percentages,
+use the existing evidence-based calculation method
+or the vault's approved unknown-value convention.
+
+Do not represent documentation completeness
+as implementation progress.
+
+Keep these four concepts separate:
+
+- Documentation readiness.
+- Business readiness.
+- Technical readiness.
+- Production readiness.
+
+---
+
+# 11. PROJECT WORKSPACE
+
+Create a comprehensive project workspace using
+the existing vault conventions.
+
+The following structure is a logical deliverable list,
+not a mandatory new physical folder hierarchy.
+
+Adapt it to the verified vault structure.
+
+MER_AVERY_Order_Automation_v1.0/
+|
+|-- 00_Project_Home.md
+|-- 01_Executive_Overview.md
+|-- 02_Project_Charter.md
+|-- 03_SOW.md
+|-- 04_Business_Requirements.md
+|-- 05_Stakeholder_Register.md
+|-- 06_Project_Status.md
+|
+|-- Discovery/
+|   |-- AS_IS_Process.md
+|   |-- Business_Questionnaire.md
+|   |-- Technical_Questionnaire.md
+|   |-- Observation_Template.md
+|   |-- Fit_Gap_Analysis.md
+|   |-- Workshop_Agenda.md
+|   |-- Meeting_Notes/
+|
+|-- Business/
+|   |-- TO_BE_Process.md
+|   |-- Business_Rules_Catalogue.md
+|   |-- Product_Profile_Matchbook.md
+|   |-- Product_Profile_RFID_Hangtag.md
+|   |-- Quantity_and_Allocation_Rules.md
+|   |-- Exception_Handling.md
+|   |-- Use_Cases.md
+|   |-- Approval_Workflow.md
+|
+|-- Data/
+|   |-- Source_Register.md
+|   |-- CMS_Data_Analysis.md
+|   |-- CMS_Data_Dictionary.md
+|   |-- AD_Template_Analysis.md
+|   |-- Data_Mapping_Specification.md
+|   |-- Canonical_Order_Model.md
+|   |-- Data_Quality_Rules.md
+|   |-- Source_of_Truth_Matrix.md
+|   |-- Quantity_Reconciliation.md
+|
+|-- Integration/
+|   |-- Integration_Architecture.md
+|   |-- WFX_Integration_Discovery.md
+|   |-- Avery_Integration_Discovery.md
+|   |-- Integration_Feasibility_Matrix.md
+|   |-- API_EDI_Contract_TBD.md
+|   |-- Order_State_Machine.md
+|   |-- Integration_Security_and_Controls.md
+|
+|-- Delivery/
+|   |-- Delivery_Roadmap.md
+|   |-- Product_Backlog.md
+|   |-- POC_Scope.md
+|   |-- Acceptance_Criteria.md
+|   |-- Test_Plan.md
+|   |-- UAT_Plan.md
+|   |-- Benefits_and_KPI.md
+|
+|-- Governance/
+|   |-- Risk_Register.md
+|   |-- Issue_Register.md
+|   |-- Decision_Log.md
+|   |-- Open_Questions.md
+|   |-- RACI_Matrix.md
+|   |-- Change_Log.md
+|   |-- Evidence_Register.md
+|
+|-- Diagrams/
+|   |-- AS_IS_Workflow.md
+|   |-- TO_BE_Workflow.md
+|   |-- Data_Lineage.md
+|   |-- System_Context.md
+|   |-- Sequence_Diagram.md
+|   |-- Order_State_Diagram.md
+|   |-- Logical_ERD.md
+|
+|-- Canvas/
+|   |-- Avery_Project_Command_Center.canvas
+|
+|-- Reports/
+|   |-- Initial_Discovery_Report.md
+|   |-- Latest_Project_Update.md
+|   |-- Vault_Integration_Validation.md
+|
+|-- Sources/
+    |-- Source_Manifest.md
+    |-- Original_SOW_v0.1.md
+
+Avoid creating empty folders or placeholder notes
+that contain no actionable information.
+
+If existing conventions consolidate these deliverables,
+use fewer, richer documents.
+
+Avoid excessive fragmentation.
+
+Every created document must serve a clear purpose.
+
+Do not copy the entire SOW into every note.
+
+---
+
+# 12. OBSIDIAN PROJECT HOME
+
+The Project Home must serve as the primary
+entry point to the project.
+
+Include:
+
+## Executive Snapshot
+
+- Project objective.
+- Business problem.
+- Current lifecycle.
+- Current evidence readiness.
+- WS1 status.
+- WS2 status.
+- Last confirmed update.
+- Proposed stakeholders.
+- Immediate next actions.
+- Critical blockers.
+
+## Project Navigation
+
+Create valid wikilinks to:
+
+- Project charter.
+- SOW.
+- Requirements.
+- Discovery questionnaires.
+- Business rules.
+- Data mapping.
+- CMS analysis.
+- AD template analysis.
+- Integration architecture.
+- Backlog.
+- Roadmap.
+- Test plan.
+- Risks.
+- Decisions.
+- Open questions.
+- Meeting notes.
+- Canvas.
+
+## Workstream Dashboard
+
+Show WS1 and WS2 separately.
+
+For each:
+
+- Objective.
+- Readiness.
+- Dependencies.
+- Blockers.
+- Next deliverable.
+- Proposed responsible team.
+- Exit gate.
+
+## Decision Center
+
+Display unresolved high-priority decisions.
+
+## Action Center
+
+Display actionable tasks.
+
+If Dataview or Tasks is already installed and used,
+reuse existing query patterns.
+
+Otherwise use maintainable static Markdown tables
+and checklists.
+
+Do not install a new plugin merely to display this project.
+
+---
+
+# 13. METADATA & FRONTMATTER
+
+Use the existing vault's frontmatter schema.
+
+Do not introduce incompatible duplicate properties.
+
+Semantic metadata required:
+
+- Canonical project ID.
+- Project title.
+- Aliases.
+- Business domain.
+- Project status.
+- Lifecycle phase.
+- Document type.
+- Document version.
+- Last confirmed source update.
+- Actual file update date.
+- Business owner.
+- Technical owner.
+- Evidence status.
+- Tags.
+- Related project links.
+
+Use TBD or the existing null-value convention
+for unknown ownership.
+
+Do not invent named stakeholders.
+
+Illustrative metadata only:
+
+---
+project_id: PPJ_AVERY_ORDER_AUTOMATION
+title: Avery Order Intelligence & B2B Integration
+document_version: "0.1"
+source_as_of: 2026-12-02
+status: discovery
+evidence_status: proposed
+business_owner: TBD
+technical_owner: TBD
+tags:
+  - ppj
+  - merchandising
+  - purchasing
+  - b2b-commerce
+  - wfx
+  - avery-dennison
+  - automation
+---
+
+Replace this example with the verified
+vault schema when necessary.
+
+Use valid YAML.
+
+Ensure correct quoting and property types.
+
+---
+
+# 14. REQUIREMENTS ENGINEERING
+
+Extract the original requirements from the SOW.
+
+Preserve existing identifiers:
+
+FR-01 through FR-19.
+NFR-01 through NFR-09.
+BR-01 through BR-20.
+TC-01 through TC-20.
+Q01 through Q24.
+D01 through D12.
+
+Do not renumber existing IDs.
+
+Do not change the intended business meaning.
+
+Additional requirements, if genuinely needed,
+must use new IDs and be labelled PROPOSED.
+
+For each functional requirement capture:
+
+- Requirement ID.
+- Workstream.
+- Requirement description.
+- Business rationale.
+- Priority.
+- Source reference.
+- Evidence status.
+- Dependencies.
+- Acceptance criteria.
+- Related business rules.
+- Related test cases.
+- Related tasks.
+- Open questions.
+
+Preserve P0 and P1 distinctions.
+
+Create a Requirements Traceability Matrix:
+
+Business objective
+→ Requirement
+→ Business rule
+→ Data source
+→ Task
+→ Test case
+→ Acceptance gate.
+
+Ensure there are no orphaned P0 requirements.
+
+Do not create false traceability links.
+
+---
+
+# 15. BUSINESS RULES CATALOGUE
+
+Preserve the original 20 business rules.
+
+Organize them by:
+
+- Data ingestion.
+- Identifiers.
+- Product matching.
+- Quantity versions.
+- Allocation.
+- Consumption and allowance.
+- Printing content.
+- Template selection.
+- Date semantics.
+- Approval.
+- Revision.
+- Duplicate prevention.
+- Order reconciliation.
+
+Each rule must include:
+
+- Rule ID.
+- Rule statement.
+- Business rationale.
+- Applicable product/workstream.
+- Input data.
+- Expected output.
+- Evidence reference.
+- Approval status.
+- Exception handling.
+- Related test case.
+- Rule owner or TBD.
+
+Critical controls:
+
+1. Preserve size 00 versus 0.
+2. Preserve DPCI leading zeros.
+3. Do not assume CMS 11.09 is approved.
+4. Do not combine alternate allocation groups.
+5. Do not duplicate quantities across departments.
+6. Apply retail printing rules by size.
+7. Blank retail must remain blank.
+8. Matchbook Copy 5 requires TPP.
+9. Require product-specific approved templates.
+10. No default MOQ, allowance or consumption.
+11. No sample-order contamination.
+12. No unauthorized order submission.
+13. Reapproval after material source changes.
+14. Reconcile unknown submission outcomes
+    before retrying.
+
+Separate observed rules from proposed implementation
+controls and unapproved business policies.
+
+---
+
+# 16. DATA SPECIFICATION
+
+Create an evidence-driven data specification.
+
+The data model must distinguish:
+
+- Raw source values.
+- Normalized values.
+- Derived values.
+- User-confirmed values.
+- Approved values.
+- Unresolved values.
+- Optional AI-extracted values.
+
+Document the complete source flow:
+
+MER Email / Request
++
+CMS Excel
++
+Verified WFX PO Data
++
+Approved Product Specifications
++
+Approved AD Template
+↓
+Canonical Order Request
+↓
+Business Rules & Validation
+↓
+Human Review
+↓
+Approved Output Package
+↓
+Excel / Authorized API / EDI
+↓
+Avery Order Acknowledgement
+↓
+WFX Reconciliation, if supported.
+
+For each data field specify:
+
+- Source system.
+- Source file.
+- Source sheet.
+- Source cell or column.
+- Business definition.
+- Raw datatype.
+- Normalized datatype.
+- Transformation.
+- Validation.
+- Null handling.
+- Duplicate handling.
+- Conflict handling.
+- Target field, if confirmed.
+- Source authority.
+- Evidence status.
+- Owner.
+
+Preserve observed AD template cell coordinates
+from the supplied SOW.
+
+Mark product applicability separately.
+
+Do not invent WFX tables, API fields or endpoints.
+
+Do not invent AD API schemas.
+
+Do not assume WFX and DWH are interchangeable.
+
+If DWH is mentioned, describe it only as a possible
+data access layer pending explicit confirmation.
+
+Do not introduce a new DWH integration scope.
+
+---
+
+# 17. CANONICAL ORDER MODEL
+
+Use the logical entities defined in the original SOW.
+
+Preserve original entity names where available.
+
+Cover the semantic concepts:
+
+- Source artifact.
+- MER request.
+- CMS block.
+- CMS detail.
+- Quantity version.
+- Demand allocation.
+- Product profile.
+- Template version.
+- Order draft.
+- Approval.
+- Dispatch.
+- External acknowledgement.
+
+These concepts are not confirmed vendor tables.
+
+The model must support:
+
+- One request containing multiple request lines.
+- One PID appearing across multiple departments.
+- Multiple size-level demand records.
+- Multiple alternative quantity versions.
+- Product-specific printing requirements.
+- Multiple output files where vendor grouping requires.
+- Order revisions.
+- Source lineage.
+- WFX PO correlation.
+- Avery order acknowledgement.
+- Duplicate prevention.
+
+The grain of a canonical line must be explicit.
+
+Do not assume one PO equals one Avery order.
+
+Do not assume one PID equals one PO.
+
+Create a logical ERD with evidence status
+and unresolved relationship cardinalities.
+
+Do not generate production database migrations.
+
+---
+
+# 18. AI & AUTOMATION DESIGN PRINCIPLES
+
+Classify the implementation components correctly.
+
+DETERMINISTIC AUTOMATION:
+
+- Excel parsing.
+- Block detection.
+- Column mapping.
+- Quantity reconciliation.
+- Identifier preservation.
+- Printing rules.
+- Template population.
+- Validation.
+- Duplicate detection.
+- Version tracking.
+
+WORKFLOW AUTOMATION:
+
+- File ingestion.
+- Review task creation.
+- Notifications.
+- Approval routing.
+- Export orchestration.
+- Dispatch tracking.
+- Retry orchestration.
+
+OPTIONAL AI:
+
+- Extraction of unstructured MER emails.
+- Identification of candidate instructions.
+- Exception summarization.
+- Draft explanation.
+
+AI-generated fields must retain source evidence,
+confidence or an explicit unknown-confidence state,
+and human review.
+
+LLMs must not autonomously determine:
+
+- Commercial purchase quantity.
+- Approved quantity version.
+- Consumption.
+- MOQ.
+- Missing artwork content.
+- Final label printing content.
+- Purchase authorization.
+
+Potential implementation options:
+
+- Existing PPJ application infrastructure.
+- Python processing engine.
+- Existing workflow service.
+- n8n, if compatible.
+- Authorized API or EDI adapters.
+
+No technology stack has been approved.
+
+Do not choose a final stack solely because
+a tool is available.
+
+Document options and decision criteria.
+
+Do not build the application during this vault update.
+
+---
+
+# 19. INTEGRATION ARCHITECTURE
+
+Document a proposed architecture with clear trust
+and responsibility boundaries.
+
+Logical components:
+
+1. Source ingestion.
+2. Canonical order preparation.
+3. Deterministic rule engine.
+4. Validation and reconciliation.
+5. Human approval.
+6. Product template registry.
+7. Excel generator.
+8. Conditional integration adapter.
+9. Acknowledgement and reconciliation.
+10. Audit and monitoring.
+
+Distinguish verified source capabilities from
+proposed solution components.
+
+For WS2, create an integration feasibility matrix:
+
+Capability | WFX | Avery | Evidence | Status | Next action
+
+Evaluate:
+
+- Approved PO retrieval.
+- PO line retrieval.
+- Product master.
+- Price information.
+- Product-specific variable fields.
+- Order submission.
+- Order acknowledgement.
+- External reference.
+- Revision.
+- Cancellation.
+- Order status.
+- Shipment status.
+- Authentication.
+- API rate limits.
+- EDI support.
+- File-based exchange.
+- Sandbox.
+- Error semantics.
+- Idempotency.
+- Vendor support.
+- Commercial costs.
+
+Default unverified capabilities to OPEN.
+
+Do not invent API endpoint URLs.
+
+Do not inspect private credentials.
+
+Do not replay browser session tokens.
+
+Do not make actual API calls.
+
+Do not bypass supplier authorization.
+
+---
+
+# 20. DISCOVERY QUESTIONNAIRES
+
+Preserve the original Q01–Q24 questionnaire.
+
+Create user-friendly workshop questionnaires
+for the following audiences.
+
+## PPJ Merchandise
+
+Focus on:
+
+- Source request.
+- CMS authority.
+- Quantity changes.
+- PID and size.
+- Printing instructions.
+- TPP.
+- Product specifications.
+- Required dates.
+- Approval responsibilities.
+
+## PPJ Purchasing
+
+Focus on:
+
+- Current order process.
+- WFX PO creation.
+- Manual data entry.
+- Quantity calculation.
+- OC/Indent allocation.
+- MOQ.
+- Allowance.
+- AD template.
+- Rejection.
+- Revision.
+- Order tracking.
+
+## Avery Customer Service / Operations
+
+Focus on:
+
+- Accepted ordering channels.
+- Product-specific order forms.
+- Required input information.
+- Batch order capability.
+- Order confirmation.
+- Product grouping.
+- Order rejection.
+- Lead time.
+- Variable printing requirements.
+
+## Avery IT / Integration Team
+
+Focus on:
+
+- Official API.
+- EDI.
+- ERP integration.
+- Bulk file exchange.
+- Authentication.
+- Test environment.
+- Supported transaction types.
+- Acknowledgement.
+- Error handling.
+- Integration ownership.
+- Integration costs.
+
+## WFX Technical Team
+
+Focus on:
+
+- Outbound approved PO.
+- PO lines.
+- Required business data.
+- Approved transaction trigger.
+- Supported read access.
+- External reference writeback.
+- Status updates.
+- Custom integration.
+- Security.
+- Support and limitations.
+
+For each question include:
+
+- Question ID.
+- Simple user-friendly question.
+- Multiple-choice options.
+- Other / Unknown option.
+- Allow multiple selections where appropriate.
+- Business insight.
+- Required evidence.
+- Respondent.
+- Priority.
+- Answer.
+- Answer status.
+- Follow-up action.
+
+Do not pre-fill answers.
+
+Retain distinctions:
+
+- Demo.
+- Verbal confirmation.
+- Formal document.
+- Pending.
+- Test verified.
+
+Provide Vietnamese business questionnaires.
+
+Provide an English supplier-facing questionnaire
+and collaboration brief.
+
+---
+
+# 21. WORKSHOP & MEETING MANAGEMENT
+
+Create a discovery workshop pack.
+
+Workshop 1:
+
+Business Ordering Process Discovery.
+
+Participants:
+
+PPJ MER/PUR and Avery Customer Service,
+subject to availability and confirmation.
+
+Expected outcomes:
+
+- Confirm actual AS-IS.
+- Identify repetitive entry.
+- Confirm required source files.
+- Confirm product-specific ordering steps.
+- Confirm quantity authority.
+- Confirm required approvals.
+- Obtain correct templates.
+
+Workshop 2:
+
+WFX × Avery Technical Integration Feasibility.
+
+Participants:
+
+PPJ IT/BA, WFX technical team and Avery IT.
+
+Expected outcomes:
+
+- Supported integration channels.
+- Capability matrix.
+- Message requirements.
+- Authorization.
+- Test environment.
+- Technical owner.
+- POC prerequisites.
+
+Create reusable meeting note templates:
+
+- Date.
+- Participants.
+- Context.
+- Agenda.
+- Evidence reviewed.
+- AS-IS findings.
+- Confirmed facts.
+- Decisions.
+- Proposals.
+- Open questions.
+- Risks.
+- Actions.
+- Owner.
+- Due date.
+- Related requirement IDs.
+- Related rule IDs.
+
+Do not create fictional historical meetings.
+
+Do not invent meeting dates or attendee names.
+
+---
+
+# 22. PRODUCT BACKLOG & TASK MANAGEMENT
+
+Create an actionable backlog based on the SOW.
+
+Reuse the existing task management framework.
+
+Do not create a duplicate task database.
+
+Suggested epics:
+
+EPIC-01 — Business Discovery & Governance
+
+EPIC-02 — CMS Parsing & Data Normalization
+
+EPIC-03 — Quantity & Allocation Rules
+
+EPIC-04 — Product-Specific Printing Rules
+
+EPIC-05 — Excel Order Preparation
+
+EPIC-06 — Validation, Review & Approval
+
+EPIC-07 — WFX Integration Discovery
+
+EPIC-08 — Avery Integration Discovery
+
+EPIC-09 — Integration POC & Reconciliation
+
+EPIC-10 — UAT & Operational Readiness
+
+For every task include:
+
+- Stable task ID.
+- Title.
+- Workstream.
+- Epic.
+- Business objective.
+- Deliverable.
+- Priority.
+- Proposed owner.
+- Current status.
+- Dependencies.
+- Acceptance criteria.
+- Related requirements.
+- Related business rules.
+- Related test cases.
+- Evidence needed.
+- Due date or TBD.
+
+Separate:
+
+- Ready for discovery.
+- Ready for implementation.
+- Blocked.
+- Awaiting approval.
+- Awaiting external vendor.
+- Completed with evidence.
+
+Adapt these to existing status conventions.
+
+Do not assign arbitrary story points or estimates.
+
+Do not create Jira issues unless separately authorized.
+
+---
+
+# 23. CRITICAL P0 BACKLOG
+
+Ensure at least the following work items
+are represented in the project backlog.
+
+P0-01:
+Walk through one complete PLHT ordering case.
+
+P0-02:
+Confirm approved CMS quantity version.
+
+P0-03:
+Confirm LOT/CPOF allocation version.
+
+P0-04:
+Confirm D14/D21 and OC/Indent allocation.
+
+P0-05:
+Clarify OC range notation.
+
+P0-06:
+Obtain approved Matchbook order template.
+
+P0-07:
+Obtain approved RFID Hangtag order template.
+
+P0-08:
+Obtain TPP and final printing content.
+
+P0-09:
+Confirm consumption, allowance, MOQ,
+UOM and rounding.
+
+P0-10:
+Obtain matching WFX PO sample.
+
+P0-11:
+Confirm ship-to, bill-to and factory master.
+
+P0-12:
+Confirm date semantics and delivery rules.
+
+P0-13:
+Confirm approval and release responsibilities.
+
+P0-14:
+Define CMS parsing and reconciliation prototype.
+
+P0-15:
+Confirm official Avery integration options.
+
+P0-16:
+Confirm WFX outbound and writeback capabilities.
+
+P0-17:
+Obtain authorized integration test conditions.
+
+Map these to existing task IDs where required.
+
+Do not mark them completed without evidence.
+
+---
+
+# 24. DELIVERY ROADMAP
+
+Preserve the original SOW's delivery stages.
+
+PHASE P0 — Discovery
+
+- Current process.
+- Approved rules.
+- Correct templates.
+- Business ownership.
+- Source authority.
+
+PHASE P1 — Parser & Rule Engine
+
+- CMS block parsing.
+- Normalization.
+- Quantity reconciliation.
+- Canonical model.
+- Internal validation prototype.
+
+PHASE P2 — Excel Preparation
+
+- Approved template selection.
+- Draft generation.
+- Review and approval.
+- Export validation.
+- WS1 UAT.
+
+PHASE P3 — Integration Feasibility
+
+- WFX and AD workshops.
+- Supported protocol.
+- Technical access.
+- Message contract.
+- POC design.
+
+PHASE P4 — Integration POC
+
+- Authorized test transmission.
+- Accepted/rejected acknowledgement.
+- AD reference.
+- Duplicate prevention.
+- Timeout reconciliation.
+- WFX reference reconciliation.
+
+PHASE P5 — Controlled Rollout
+
+- Security.
+- UAT.
+- Vendor approval.
+- SOP.
+- Monitoring.
+- Support.
+- Production readiness.
+
+P1 internal prototype preparation may proceed
+while P0 discoveries remain open.
+
+P3 may proceed in parallel with WS1,
+subject to external stakeholder availability.
+
+Do not make a false sequential dependency
+between all workstreams.
+
+Do not commit dates or budgets.
+
+---
+
+# 25. ACCEPTANCE GATES
+
+Create explicit release gates.
+
+GATE A — DISCOVERY COMPLETE
+
+Require:
+
+- Confirmed workflow.
+- Approved quantity basis.
+- Approved allocation.
+- Correct templates.
+- Confirmed product rules.
+- Matching PO sample.
+- Identified business owner.
+
+GATE B — WS1 UAT PASS
+
+Require:
+
+- Applicable P0 tests passed.
+- Valid source reconciliation.
+- Correct product-specific output.
+- Required field completeness.
+- No identifier loss.
+- No duplicate order.
+- Approved human review.
+- Vendor format confirmation for test scope.
+
+GATE C — WS2 POC PASS
+
+Require:
+
+- Officially authorized integration.
+- Confirmed message contract.
+- Approved test environment.
+- Successful order acknowledgement.
+- Rejected-order scenario.
+- Timeout and retry scenario.
+- Idempotency controls.
+- Reconciliation evidence.
+
+GATE D — PRODUCTION RELEASE
+
+Require:
+
+- Business sign-off.
+- Appropriate vendor sign-off.
+- IT security review.
+- Access control.
+- Monitoring.
+- SOP.
+- Support owner.
+- Recovery plan.
+
+Initial state:
+
+All gates remain pending unless actual evidence
+proves otherwise.
+
+Documentation creation does not pass a delivery gate.
+
+---
+
+# 26. TEST MANAGEMENT
+
+Preserve TC-01 through TC-20.
+
+Create a traceable test catalogue.
+
+Each test case must include:
+
+- Test ID.
+- Scenario.
+- Workstream.
+- Preconditions.
+- Input.
+- Expected result.
+- Related requirement.
+- Related business rule.
+- Priority.
+- Test evidence.
+- Actual result.
+- Execution status.
+- Defect reference.
+
+Initial execution status:
+
+NOT RUN.
+
+If a local read-only workbook analysis is executed,
+record the actual results separately.
+
+Do not treat spreadsheet source reconciliation
+as application UAT.
+
+Priority tests include:
+
+- 2 CMS blocks and 36 detail rows.
+- 18 sizes per PID.
+- Preserve DPCI identifiers.
+- Preserve size 00 versus 0.
+- PCMS total 109121.
+- CMS total 109260.
+- CMS 11.09 total 109193.
+- Allocation group reconciliation.
+- No D14/D21 duplication.
+- Correct retail versus blank retail.
+- Missing TPP detection.
+- Wrong template detection.
+- Sample default contamination.
+- Changed revision invalidation.
+- Duplicate import handling.
+- Timeout with unknown submission outcome.
+- WFX writeback failure after AD acceptance.
+- Unauthorized release prevention.
+
+The test vectors in source documents are not
+automatically passed tests.
+
+---
+
+# 27. RISK & DECISION MANAGEMENT
+
+Preserve the original SOW risk register
+and decision IDs D01–D12.
+
+Create separate registers for:
+
+- Risks.
+- Active issues.
+- Open decisions.
+- External dependencies.
+- Evidence requests.
+
+For each risk document:
+
+- Risk ID.
+- Cause.
+- Risk event.
+- Business impact.
+- Probability, if supported.
+- Severity.
+- Mitigation.
+- Trigger.
+- Responsible owner.
+- Current status.
+- Evidence.
+
+Do not invent probability values.
+
+Critical blockers:
+
+B01:
+Correct Matchbook and RFID templates unavailable.
+
+B02:
+Approved quantity version unknown.
+
+B03:
+OC/Indent/Dept allocation not confirmed.
+
+B04:
+TPP and final printing content missing.
+
+B05:
+Consumption, allowance, MOQ and UOM unknown.
+
+B06:
+Matching WFX PO data unavailable.
+
+B07:
+WFX outbound/writeback capability not verified.
+
+B08:
+Avery API/EDI capability not verified.
+
+B09:
+Factory, ship-to, bill-to and date rules unresolved.
+
+B10:
+Approval authority and operational ownership unresolved.
+
+Use canonical risk or issue IDs if the existing
+vault requires them.
+
+Maintain cross-references without creating duplicates.
+
+---
+
+# 28. ORDER STATE MACHINE
+
+Document the proposed internal automation
+state machine from the SOW.
+
+Preserve states and guarded transitions:
+
+DRAFT
+
+NEEDS_REVIEW
+
+VALIDATED
+
+APPROVED
+
+GENERATED
+
+SUBMITTING
+
+DISPATCHED
+
+PENDING_AD
+
+ACKNOWLEDGED
+
+REJECTED
+
+UNKNOWN
+
+Critical semantics:
+
+- GENERATED does not mean dispatched.
+- DISPATCHED does not mean accepted.
+- HTTP success does not mean business acceptance.
+- UNKNOWN must be reconciled before retry.
+- AD acceptance and WFX writeback are separate.
+- A failed WFX update must not cause a duplicate AD order.
+- A material revision invalidates previous approval.
+
+Do not describe these proposed states as
+existing WFX or Avery native statuses.
+
+Use actual state names from vendor systems
+only after verification.
+
+---
+
+# 29. BENEFITS & KPI FRAMEWORK
+
+Create a measurable benefits framework.
+
+Metrics:
+
+- Active manual preparation time.
+- Re-entry count.
+- Quantity reconciliation pass rate.
+- First-pass order acceptance.
+- Exception rate.
+- Rework rate.
+- Traceability coverage.
+- Duplicate order count.
+- Acknowledgement lead time.
+- Operator adoption.
+- Net labor hours saved.
+
+For each KPI document:
+
+- Definition.
+- Formula.
+- Measurement source.
+- Baseline.
+- Target.
+- Measurement frequency.
+- Proposed owner.
+- Current evidence status.
+
+Baseline and business targets remain TBD
+until measured and approved.
+
+Proposed UAT thresholds:
+
+- 100% approved-scope quantity reconciliation.
+- 100% required traceability in approved test scope.
+- Zero duplicate commercial orders.
+
+These are proposed acceptance thresholds,
+not achieved production KPIs.
+
+Do not invent ROI or annual financial savings.
+
+---
+
+# 30. PROCESS DIAGRAMS
+
+Generate valid Mermaid diagrams within Markdown notes.
+
+Required diagrams:
+
+DGM-01:
+Current AS-IS workflow.
+
+Label it as reconstructed from available evidence,
+pending business walkthrough.
+
+DGM-02:
+Proposed TO-BE workflow.
+
+DGM-03:
+MER/CMS/WFX data lineage.
+
+DGM-04:
+System context diagram.
+
+DGM-05:
+WS1 order preparation workflow.
+
+DGM-06:
+Conditional WFX × Avery submission sequence.
+
+DGM-07:
+Order lifecycle state diagram.
+
+DGM-08:
+Logical data model.
+
+DGM-09:
+Human review and exception handling.
+
+DGM-10:
+Workstream dependency roadmap.
+
+Use simple, maintainable Mermaid syntax.
+
+Use supported syntax already used by the vault.
+
+Do not embed unsupported diagram types.
+
+Ensure the diagrams distinguish:
+
+- Existing systems.
+- Observed data.
+- Proposed modules.
+- Conditional integrations.
+- Human decisions.
+- Unverified interfaces.
+
+Do not represent proposed architecture
+as deployed infrastructure.
+
+---
+
+# 31. OBSIDIAN CANVAS COMMAND CENTER
+
+Create a project-level Obsidian Canvas
+unless the existing project already has an appropriate one.
+
+Suggested title:
+
+Avery Order Intelligence — Project Command Center
+
+Use the vault's existing visual conventions.
+
+Inspect existing Canvas schemas before writing.
+
+Suggested layout:
+
+TOP — Executive Overview
+
+- Project objective.
+- Current phase.
+- Critical blockers.
+- Immediate actions.
+
+LEFT — Business Sources
+
+- MER request.
+- CMS workbook.
+- WFX PO.
+- AD template.
+- Product specifications.
+
+CENTER — Order Preparation
+
+- Ingestion.
+- Canonical order model.
+- Business rules.
+- Quantity reconciliation.
+- Printing content.
+- Review and approval.
+
+RIGHT — Delivery Channels
+
+- Excel generation.
+- Manual approved dispatch.
+- Conditional API/EDI.
+- AD acknowledgement.
+- WFX reconciliation.
+
+BOTTOM — Governance & Delivery
+
+- Workstream status.
+- Backlog.
+- Roadmap.
+- Risk register.
+- Decision log.
+- Test plan.
+- Acceptance gates.
+
+Use file nodes linked to real project notes.
+
+Place Mermaid diagrams inside Markdown files
+and reference those files from Canvas.
+
+Do not assume Mermaid renders inside Canvas text cards.
+
+Canvas quality requirements:
+
+- Valid JSON.
+- Unique node IDs.
+- Unique edge IDs.
+- No broken file references.
+- No orphaned edges.
+- No unintended overlap.
+- No disconnected critical components.
+- Consistent visual hierarchy.
+- Clear directional data flow.
+- Readable at normal zoom.
+
+Use FRAGMENTS styling conventions only if observed.
+
+Do not modify FRAGMENTS theme or snippet files.
+
+---
+
+# 32. EXISTING PORTFOLIO INTEGRATION
+
+This is mandatory where the relevant systems exist.
+
+The project must become discoverable
+through the current PPJ portfolio.
+
+Identify the canonical:
+
+- Project registry.
+- Project directory/index.
+- Executive Board.
+- Portfolio dashboard.
+- Project lifecycle dashboard.
+- Digital transformation roadmap.
+- Business domain map.
+- Application landscape.
+- Weekly status framework.
+
+Update only relevant existing artifacts.
+
+If dashboards are dynamically generated
+from project metadata:
+
+- Register the project correctly.
+- Validate expected query inclusion.
+- Do not hardcode a second project record.
+
+If the portfolio uses a manual registry:
+
+- Add one canonical entry.
+- Preserve existing schema.
+- Preserve existing records.
+
+If the Executive Board uses Canvas:
+
+- Back up the original.
+- Preserve existing nodes and edges.
+- Add the project to the correct lifecycle section.
+- Follow existing layout and style.
+- Do not rearrange unrelated projects.
+
+If the weekly reporting system exists:
+
+- Add this project to the eligible reporting scope.
+- Do not create an extra weekly reporting system.
+- Do not change scheduled automation settings.
+
+Do not insert the project into a completed,
+production or delivered category.
+
+Avoid modifying governance counts unless necessary.
+
+Recompute or reconcile relevant totals
+using the canonical registry.
+
+Do not fabricate portfolio project counts.
+
+---
+
+# 33. RELATED PROJECT KNOWLEDGE LINKS
+
+Search the existing vault for relevant projects.
+
+Potential relationship candidates:
+
+- Merchandise automation.
+- Purchasing automation.
+- WFX integrations.
+- Purchase order management.
+- Material allocation.
+- Sourcing platforms.
+- CMS processing.
+- Label ordering.
+- Existing supplier integration projects.
+
+Possible related initiatives include:
+
+- MER_PO_Commit
+- PUR_Material_Allocation
+- PUR_GDI_Automation
+- SCP_SOURCING_CHATBOT
+- MER_Shipping_Operations_Automation
+
+These are discovery candidates only.
+
+Do not assume exact folders or current versions.
+
+Create relationships only when actual evidence
+supports the connection.
+
+Classify relationships:
+
+- Shared data source.
+- Shared business domain.
+- Shared integration dependency.
+- Reusable component.
+- Related workflow.
+- Potential future dependency.
+
+Do not merge project scopes.
+
+Do not duplicate another project's tasks.
+
+Do not automatically declare a hard dependency.
+
+If a related project cannot be located,
+record it as an unresolved candidate.
+
+Do not create broken wikilinks.
+
+---
+
+# 34. KNOWLEDGE MANAGEMENT RULES
+
+Every substantive project note should answer:
+
+- What is the purpose?
+- What is known?
+- What is proposed?
+- What is unresolved?
+- What evidence supports it?
+- What is the next action?
+- What other notes are related?
+
+Maintain a single source of truth
+for each major information type.
+
+Examples:
+
+Business rules:
+Business Rules Catalogue.
+
+Open decisions:
+Decision Log.
+
+Source evidence:
+Evidence Register.
+
+Tasks:
+Canonical project task system.
+
+Current status:
+Project Status.
+
+Do not manually duplicate mutable information
+across multiple dashboards.
+
+Prefer references or existing dynamic queries.
+
+Preserve original source documents.
+
+Preserve historical decisions.
+
+Do not silently rewrite past meeting records.
+
+Use append-only history for status changes
+and decision changes where appropriate.
+
+---
+
+# 35. CHANGE SAFETY & SYNCHRONIZATION
+
+The target vault is synchronized.
+
+Before writing:
+
+- Inspect current file modification state.
+- Check synchronization conflict filenames.
+- Identify existing dirty Git files, if applicable.
+- Snapshot affected shared governance files.
+- Identify files that may be concurrently edited.
+- Record planned file changes.
+
+Use safe, atomic file replacement
+where compatible with the environment.
+
+Use UTF-8.
+
+Use safe Windows-compatible filenames.
+
+Do not use emojis in filenames or document headings.
+
+Do not introduce decorative naming characters
+that break existing scripts.
+
+Do not delete files.
+
+Do not overwrite unrelated content.
+
+Do not rename shared folders automatically.
+
+Do not run git reset, git clean or force push.
+
+Do not commit or push changes without authorization.
+
+Do not trigger destructive sync operations.
+
+Do not use broad recursive replacement commands.
+
+Do not change synchronization configuration.
+
+Verify an existing backup mechanism before using it.
+
+If no safe backup mechanism exists,
+back up only affected files to an approved
+local location outside the synchronized vault.
+
+Create a change manifest:
+
+- File path.
+- Operation.
+- Previous hash, where applicable.
+- New hash.
+- Backup reference.
+- Reason for change.
+- Validation status.
+
+Make the operation idempotent.
+
+Running the prompt twice must not create:
+
+- Duplicate project folders.
+- Duplicate registry records.
+- Duplicate tasks.
+- Duplicate Canvas nodes.
+- Duplicate status entries.
+
+---
+
+# 36. TOKEN & EXECUTION EFFICIENCY
+
+Avoid consuming context by repeatedly reading
+the entire Obsidian vault.
+
+Use targeted discovery.
+
+Recommended sequence:
+
+1. Inventory directories and metadata.
+2. Search targeted keywords.
+3. Read relevant templates.
+4. Read primary source documents.
+5. Build a compact project manifest.
+6. Generate documentation by logical module.
+7. Validate incrementally.
+8. Re-read only changed or relevant files.
+
+Prefer local scripts for:
+
+- File inventory.
+- YAML validation.
+- Link checking.
+- Canvas validation.
+- Duplicate detection.
+- Source hashing.
+- Requirement ID extraction.
+- Traceability validation.
+
+Do not repeatedly send full Excel datasets
+into the model context.
+
+Use deterministic local analysis.
+
+Store reusable extraction summaries locally.
+
+Do not copy sensitive source rows into
+unrelated context or external systems.
+
+Preserve a compact execution checkpoint
+if the task spans multiple agent sessions.
+
+---
+
+# 37. QUALITY ASSURANCE
+
+Perform validation before declaring completion.
+
+## A. Filesystem validation
+
+Check:
+
+- Files exist.
+- No unauthorized modifications.
+- No unintended duplicates.
+- No naming conflicts.
+- Correct encoding.
+- Source files unchanged.
+
+## B. Markdown validation
+
+Check:
+
+- Valid frontmatter.
+- Valid headings.
+- Valid tables.
+- Valid code fences.
+- Correct internal links.
+- No unresolved links introduced.
+
+## C. Project governance validation
+
+Check:
+
+- One canonical project.
+- Correct lifecycle.
+- Correct registry entry.
+- Dashboard visibility or expected query inclusion.
+- Workstream separation.
+- No duplicate task entries.
+- Correct source evidence references.
+
+## D. Factual validation
+
+Check:
+
+- Two PIDs.
+- Four observed request lines.
+- Thirty-six CMS detail rows.
+- Correct quantity totals.
+- Correct AD product codes.
+- Correct retail rule.
+- Template mismatch recorded.
+- TPP dependency recorded.
+- No invented API.
+- No invented WFX fields.
+- No fabricated stakeholders.
+- No fabricated dates or ROI.
+
+## E. Requirement traceability
+
+Check:
+
+- FR-01–FR-19 present.
+- BR-01–BR-20 present.
+- NFR-01–NFR-09 present.
+- TC-01–TC-20 present.
+- Q01–Q24 present.
+- D01–D12 preserved.
+- P0 blockers traceable.
+- Requirements linked to tests and tasks.
+
+## F. Canvas validation
+
+Check:
+
+- Valid JSON.
+- Unique node/edge IDs.
+- Existing file paths.
+- Valid edge references.
+- Geometric overlap checks where possible.
+- Existing portfolio Canvas preservation.
+
+## G. Visual verification
+
+If Obsidian desktop access is available,
+perform a limited actual review.
+
+Otherwise explicitly report:
+
+OBSIDIAN_VISUAL_RENDERING_NOT_VERIFIED
+
+Do not claim rendered UI validation
+based only on valid Markdown or Canvas JSON.
+
+## H. Synchronization validation
+
+Use existing read-only sync status mechanisms
+if available.
+
+Otherwise report:
+
+SYNC_PROPAGATION_NOT_VERIFIED
+
+Do not claim that files reached other devices
+without evidence.
+
+---
+
+# 38. INITIAL EXECUTIVE STATUS NOTE
+
+Create an initial management-ready update
+using verified evidence.
+
+Suggested content:
+
+Project:
+Avery Order Intelligence & B2B Integration.
+
+Status:
+Discovery / Requirements Analysis.
+
+Objective:
+Reduce repetitive order preparation and entry
+between Merchandise, WFX and Avery Dennison.
+
+Latest confirmed source date:
+02 December 2026.
+
+Current progress:
+Initial sample CMS, MER order request and AD order
+form have been analyzed in the supplied SOW.
+
+Two workstreams have been proposed:
+
+1. PLHT Order Preparation Automation.
+2. WFX–Avery B2B Integration.
+
+Key findings:
+
+- Two PIDs and 36 size-level CMS detail records.
+- Multiple quantity versions require approval.
+- OC/Indent allocation requires confirmation.
+- The supplied AD template does not establish
+  compatibility with the requested Matchbook and
+  RFID Hangtag products.
+- Printing specifications require additional data.
+- WFX and Avery API/EDI capability remains unverified.
+
+Next actions:
+
+- Confirm quantity and allocation rules.
+- Obtain correct AD product templates.
+- Obtain corresponding WFX PO.
+- Complete business discovery.
+- Prepare internal parser/validation prototype.
+- Arrange vendor technical discovery.
+
+Implementation and production progress:
+Not verified.
+
+Use the existing executive update format.
+
+Do not create a new executive reporting style
+if one already exists.
+
+---
+
+# 39. FINAL EXECUTION REPORT
+
+After completing the vault update,
+produce a concise report in the terminal
+and save it to the project's approved report location.
+
+Required sections:
+
+## 1. Execution Summary
+
+- Verified vault path.
+- Canonical project ID.
+- Actual project folder.
+- Project lifecycle.
+- Source documents located.
+- Source documents missing.
+- Existing project found or new project created.
+
+## 2. Changes Applied
+
+List:
+
+- Files created.
+- Files updated.
+- Files skipped.
+- Backups created.
+- Registry changes.
+- Portfolio changes.
+- Canvas changes.
+- Task changes.
+
+Use actual counts, not estimates.
+
+## 3. Project Readiness
+
+Separate:
+
+- Documentation readiness.
+- Business readiness.
+- Technical readiness.
+- Production readiness.
+
+## 4. Critical Blockers
+
+List unresolved P0 items.
+
+## 5. Validation Results
+
+Provide:
+
+- YAML validation.
+- Internal link validation.
+- Requirement ID coverage.
+- Business rule coverage.
+- Test case coverage.
+- Canvas JSON validation.
+- Duplicate detection.
+- Source integrity checks.
+- Visual validation status.
+- Synchronization status.
+
+For each check use:
+
+PASS
+FAIL
+PARTIAL
+NOT RUN
+NOT VERIFIED
+
+Include evidence and limitations.
+
+## 6. Decisions Made During Execution
+
+Document:
+
+- Naming decisions.
+- Folder placement.
+- Metadata mappings.
+- Existing conventions reused.
+- Files consolidated.
+- Files not created.
+- Any deviation from this prompt.
+
+## 7. Next Recommended Actions
+
+Prioritize by business impact and dependency.
+
+## 8. Entry Points
+
+Provide actual local paths and Obsidian wikilinks
+for:
+
+- Project Home.
+- Executive Overview.
+- SOW.
+- Questionnaire.
+- Business Rules.
+- Data Mapping.
+- Product Backlog.
+- Roadmap.
+- Risk Register.
+- Project Canvas.
+- Validation Report.
+
+Do not fabricate paths.
+
+---
+
+# 40. DEFINITION OF DONE
+
+This task is complete only when:
+
+- The correct existing vault is verified.
+- Exactly one canonical project record exists.
+- The original SOW is preserved.
+- Available source documents are registered.
+- Missing sources are explicitly recorded.
+- Project Home is navigable.
+- Two workstreams are clearly separated.
+- Requirements and business rules are traceable.
+- Data mapping is evidence-driven.
+- Project blockers are actionable.
+- Discovery questionnaires are ready.
+- Backlog is linked to the project.
+- Delivery stages and gates are documented.
+- Project Canvas is valid.
+- Applicable existing portfolio artifacts
+  include the project without duplication.
+- Existing unrelated projects are preserved.
+- Validation results and limitations are reported.
+
+The required output is a properly integrated
+Obsidian project workspace.
+
+It is not a production application,
+not a completed integration,
+not a completed UAT,
+and not authorization to place orders.
+
+# EXECUTE NOW
+
+Start with read-only vault discovery.
+
+Then reconcile, create, integrate and validate.
+
+Do not stop after generating a proposed plan.
+
+Perform the authorized documentation changes
+and report actual results.

@@ -1,0 +1,229 @@
+{
+  "nodes": [
+    {
+      "id": "ppj-board-metadata",
+      "type": "text",
+      "text": "PUR_AveryOrderAutomation_v1.0.0 — Executive Project Board\nBoard schema: PPJ_PROJECT_BOARD_V1",
+      "x": 0,
+      "y": -220,
+      "width": 760,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "ppj-exec-summary",
+      "type": "text",
+      "text": "PUR_AveryOrderAutomation_v1.0.0\n\nDomain:\nPUR\n\nLifecycle:\nAnalysis\n\nProgress:\nNot Started\n\nGate:\nRegistration / Business Discovery\n\nOutcome:\nPrepare validated, traceable PLHT order packages for Avery Dennison from MER requests, CMS and verified WFX PO data (WS1), and assess an officially supported WFX-Avery order exchange (WS2); no unapproved order submission.\n\nTop Blocker:\nNeeds Confirmation\n\nNext Milestone:\nWalk through one complete PLHT ordering case and confirm quantity basis, allocation and Avery product templates\n\nLast Verified:\n2026-12-02",
+      "x": 0,
+      "y": -90,
+      "width": 760,
+      "height": 560,
+      "color": "4"
+    },
+    {
+      "id": "ppj-management-attention",
+      "type": "text",
+      "text": "KEY MANAGEMENT ATTENTION\n\nTop Risks\n- Scope, rules, data ownership and acceptance require confirmation.\n\nDecisions Needed\n- Confirm business rules, source of truth and delivery ownership.\n\nExternal Dependencies\n- PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md; KLG3MM & L03XPL - CMS.xlsx; Worksheet 1 in AVERY-PO 2026.xlsx; MER PLHT request email (image)",
+      "x": 810,
+      "y": -90,
+      "width": 500,
+      "height": 560,
+      "color": "1"
+    },
+    {
+      "id": "ppj-lane-f3e573404df4",
+      "type": "group",
+      "x": 0,
+      "y": 560,
+      "width": 300,
+      "height": 2760,
+      "label": "BACKLOG",
+      "color": "1"
+    },
+    {
+      "id": "ppj-task-c20a20bffbc2",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-001_P0-01-Walk-through-one-complete-PLHT-ordering-case]]\n\nP0-01 Walk through one complete PLHT ordering case\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Recorded walkthrough from MER email to CMS, WFX PO, Avery form or portal and acknowledgement, listing every repeated entry step",
+      "x": 20,
+      "y": 630,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-task-7cfe1457c952",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-002_P0-02-Confirm-approved-CMS-quantity-version]]\n\nP0-02 Confirm approved CMS quantity version\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Business owner names the approved quantity basis (PCMS, CMS, CMS 11.09 or other) for KLG3MM and L03XPL in writing",
+      "x": 20,
+      "y": 820,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-task-015ace3aa284",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-003_P0-03-Confirm-LOT-CPOF-allocation-version]]\n\nP0-03 Confirm LOT CPOF allocation version\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- The allocation group matching the approved quantity version is confirmed and the other group is excluded",
+      "x": 20,
+      "y": 1010,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-task-d7c098a89b30",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-004_P0-04-Confirm-D14-D21-and-OC-Indent-allocation]]\n\nP0-04 Confirm D14 D21 and OC Indent allocation\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- An approved bridge maps each request line R01-R04 to CMS detail rows and allocated quantity with no duplication",
+      "x": 20,
+      "y": 1200,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-task-c4987675a2af",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-005_P0-05-Clarify-OC-range-notation]]\n\nP0-05 Clarify OC range notation\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- The meaning of ->8 and ->9 in the OC references is confirmed by MER/PUR",
+      "x": 20,
+      "y": 1390,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-task-f51263f93d7b",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-006_P0-06-Obtain-approved-Matchbook-order-template]]\n\nP0-06 Obtain approved Matchbook order template\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Avery confirms the template or input schema and a completed sample for UT27_06A02",
+      "x": 20,
+      "y": 1580,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-task-414e741e979d",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-007_P0-07-Obtain-approved-RFID-Hangtag-order-template]]\n\nP0-07 Obtain approved RFID Hangtag order template\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Avery confirms the template or input schema and a completed sample for UT27_50A01",
+      "x": 20,
+      "y": 1770,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-task-23d21798b3dc",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-008_P0-08-Obtain-TPP-and-final-printing-content]]\n\nP0-08 Obtain TPP and final printing content\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- TPP for Matchbook Copy 5 and approved final print content for both products received from MER or brand",
+      "x": 20,
+      "y": 1960,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-task-c45dd98fd58b",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-009_P0-09-Confirm-consumption-allowance-MOQ-UOM-and-rounding]]\n\nP0-09 Confirm consumption allowance MOQ UOM and rounding\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Approved values or explicit not-applicable for consumption, allowance, MOQ, pack, UOM and rounding per product",
+      "x": 20,
+      "y": 2150,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-task-00d528615868",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-010_P0-10-Obtain-matching-WFX-PO-sample]]\n\nP0-10 Obtain matching WFX PO sample\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- WFX PO export for the same KLG3MM and L03XPL case with PO number, lines, quantities and approval state",
+      "x": 20,
+      "y": 2340,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-task-273529d4cf8d",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-011_P0-11-Confirm-ship-to-bill-to-and-factory-master]]\n\nP0-11 Confirm ship-to bill-to and factory master\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Approved ship-to, bill-to and Target VMM Factory ID (F plus 8 digits) master values confirmed",
+      "x": 20,
+      "y": 2530,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-task-515a247e4f97",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-012_P0-12-Confirm-date-semantics-and-delivery-rules]]\n\nP0-12 Confirm date semantics and delivery rules\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Meaning and format of Set date, FRD, PDC, PLHT sync date, order date, ship date and manufacturing date code confirmed",
+      "x": 20,
+      "y": 2720,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-task-ea015c2f0ce9",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-013_P0-13-Confirm-approval-and-release-responsibilities]]\n\nP0-13 Confirm approval and release responsibilities\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Named roles for review, approval and release of PLHT orders confirmed by PPJ management",
+      "x": 20,
+      "y": 2910,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-task-237756bf40c7",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-014_P0-14-Define-CMS-parsing-and-reconciliation-prototype]]\n\nP0-14 Define CMS parsing and reconciliation prototype\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Prototype scope agreed: parse 2 blocks and 36 rows, reconcile T U V Y totals, output an internal review report only, no submission",
+      "x": 20,
+      "y": 3100,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-lane-8d767178b3a7",
+      "type": "group",
+      "x": 350,
+      "y": 560,
+      "width": 300,
+      "height": 500,
+      "label": "THIS WEEK",
+      "color": "2"
+    },
+    {
+      "id": "ppj-lane-bf81443bfcae",
+      "type": "group",
+      "x": 700,
+      "y": 560,
+      "width": 300,
+      "height": 500,
+      "label": "IN PROGRESS",
+      "color": "3"
+    },
+    {
+      "id": "ppj-lane-276d6ca3922f",
+      "type": "group",
+      "x": 1050,
+      "y": 560,
+      "width": 300,
+      "height": 500,
+      "label": "BLOCKED / WAITING",
+      "color": "4"
+    },
+    {
+      "id": "ppj-lane-a82db70f445e",
+      "type": "group",
+      "x": 1400,
+      "y": 560,
+      "width": 300,
+      "height": 500,
+      "label": "REVIEW / UAT",
+      "color": "5"
+    },
+    {
+      "id": "ppj-lane-e782e7728e49",
+      "type": "group",
+      "x": 1750,
+      "y": 560,
+      "width": 300,
+      "height": 500,
+      "label": "DONE",
+      "color": "6"
+    }
+  ],
+  "edges": [],
+  "metadata": {
+    "version": "1.0-1.0",
+    "frontmatter": {
+      "project": "PUR_AveryOrderAutomation_v1.0.0",
+      "board_type": "project_executive_kanban",
+      "last_verified": "2026-12-02"
+    }
+  }
+}

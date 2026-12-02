@@ -133,5 +133,6 @@ Source event: `PPJ-PORTFOLIO-SNAPSHOT-20260918`. This overlay supersedes older c
 - [[ADMIN_ExpenseManagement_v1.1.0]]
 - [[MER_ShippingOperationsAutomation_v1.0.0]]
 - [[PPJxDệt_Phú_Thọ]]
+- [[PUR_AveryOrderAutomation_v1.0.0]]
 - [[WH_AWBExtraction_v1.1.0]]
 <!-- PPJ_REGISTERED_PROJECT_MODULES_END -->

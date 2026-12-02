@@ -1,0 +1,633 @@
+{
+	"nodes": [
+		{
+			"id": "avy-g-top",
+			"type": "group",
+			"x": 0,
+			"y": 0,
+			"width": 2360,
+			"height": 520,
+			"label": "EXECUTIVE OVERVIEW",
+			"color": "6"
+		},
+		{
+			"id": "avy-t-exec",
+			"type": "text",
+			"x": 40,
+			"y": 60,
+			"width": 1200,
+			"height": 420,
+			"text": "# Avery Order Intelligence - Project Command Center\n\n**PUR_AveryOrderAutomation_v1.0.0** | INTERNAL DEVELOPMENT / ANALYSIS | SOW v0.1 DRAFT\n\nObjective: reduce repetitive PLHT order preparation and re-entry between MER, CMS, WFX and Avery Dennison; assess a supported WFX-Avery order exchange.\n\nPhase: P0 Discovery. Gates A-D pending. Nothing built. No owner, date or budget confirmed.\n\nWS1 Order Preparation: prototype can be designed; vendor-ready output BLOCKED.\n\nWS2 B2B Integration: DISCOVERY - NOT VERIFIED."
+		},
+		{
+			"id": "avy-t-block",
+			"type": "text",
+			"x": 1280,
+			"y": 60,
+			"width": 520,
+			"height": 420,
+			"text": "## Critical blockers\n\n- B01 Matchbook / RFID templates\n- B02 Quantity version\n- B03 OC / Indent / Dept allocation\n- B04 TPP and print content\n- B05 Consumption / MOQ / UOM\n- B06 Matching WFX PO\n- B07 WFX capability\n- B08 Avery API / EDI capability\n- B09 Master data and dates\n- B10 Approval ownership",
+			"color": "1"
+		},
+		{
+			"id": "avy-f-home",
+			"type": "file",
+			"x": 1840,
+			"y": 60,
+			"width": 480,
+			"height": 200,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/00_Project_Home.md",
+			"color": "6"
+		},
+		{
+			"id": "avy-t-next",
+			"type": "text",
+			"x": 1840,
+			"y": 290,
+			"width": 480,
+			"height": 190,
+			"text": "## Immediate actions\n\n1. Walk through one PLHT order (P0-01)\n2. Confirm quantity and allocation (P0-02..05)\n3. Get AD templates (P0-06, P0-07)\n4. Vendor technical workshop (P0-15..17)",
+			"color": "4"
+		},
+		{
+			"id": "avy-g-src",
+			"type": "group",
+			"x": 0,
+			"y": 600,
+			"width": 520,
+			"height": 1060,
+			"label": "BUSINESS SOURCES",
+			"color": "5"
+		},
+		{
+			"id": "avy-f-ctx",
+			"type": "file",
+			"x": 40,
+			"y": 660,
+			"width": 380,
+			"height": 120,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/02_Business/Business_Context.md"
+		},
+		{
+			"id": "avy-t-cms",
+			"type": "text",
+			"x": 40,
+			"y": 810,
+			"width": 440,
+			"height": 130,
+			"text": "**CMS workbook** - OBSERVED\n2 blocks, 36 size rows, 3 quantity versions\n(kept outside the vault)"
+		},
+		{
+			"id": "avy-t-wfx",
+			"type": "text",
+			"x": 40,
+			"y": 970,
+			"width": 440,
+			"height": 110,
+			"text": "**WFX PO** - NOT VERIFIED\nMatching PO not yet obtained (B06)",
+			"color": "1"
+		},
+		{
+			"id": "avy-t-adt",
+			"type": "text",
+			"x": 40,
+			"y": 1110,
+			"width": 440,
+			"height": 130,
+			"text": "**AD template** - OBSERVED, MISMATCH\nCare / main / COO label form 2022.05.26;\nnot for Matchbook or RFID (B01)",
+			"color": "1"
+		},
+		{
+			"id": "avy-t-spec",
+			"type": "text",
+			"x": 40,
+			"y": 1270,
+			"width": 440,
+			"height": 110,
+			"text": "**Product specs / TPP** - MISSING\nMatchbook Copy 5 unresolved (B04)",
+			"color": "1"
+		},
+		{
+			"id": "avy-f-srcinv",
+			"type": "file",
+			"x": 40,
+			"y": 1410,
+			"width": 440,
+			"height": 210,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/04_Data/Data_Source_Inventory.md"
+		},
+		{
+			"id": "avy-g-prep",
+			"type": "group",
+			"x": 600,
+			"y": 600,
+			"width": 1160,
+			"height": 1060,
+			"label": "ORDER PREPARATION - WS1 (PROPOSED)",
+			"color": "3"
+		},
+		{
+			"id": "avy-f-tobe",
+			"type": "file",
+			"x": 640,
+			"y": 660,
+			"width": 520,
+			"height": 160,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/03_Process/TO_BE_Process.md"
+		},
+		{
+			"id": "avy-f-spec",
+			"type": "file",
+			"x": 1200,
+			"y": 660,
+			"width": 520,
+			"height": 160,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/04_Data/Data_Spec.md"
+		},
+		{
+			"id": "avy-f-rules",
+			"type": "file",
+			"x": 640,
+			"y": 860,
+			"width": 520,
+			"height": 160,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/02_Business/Scope_and_Business_Rules.md"
+		},
+		{
+			"id": "avy-f-dq",
+			"type": "file",
+			"x": 1200,
+			"y": 860,
+			"width": 520,
+			"height": 160,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/04_Data/Data_Quality_and_Traceability.md"
+		},
+		{
+			"id": "avy-t-print",
+			"type": "text",
+			"x": 640,
+			"y": 1060,
+			"width": 520,
+			"height": 160,
+			"text": "**Printing content**\nRFID: sizes 2-16 RETAIL $28.00, others BLANK\nMatchbook: Copies 1-6, Copy 5 needs TPP\nKept verbatim; never inferred"
+		},
+		{
+			"id": "avy-t-review",
+			"type": "text",
+			"x": 1200,
+			"y": 1060,
+			"width": 520,
+			"height": 160,
+			"text": "**Human review and approval**\nApproval bound to payload hash; any change\nneeds re-approval. Quantity, allocation and\ncontent are human decisions.",
+			"color": "4"
+		},
+		{
+			"id": "avy-f-req",
+			"type": "file",
+			"x": 640,
+			"y": 1260,
+			"width": 520,
+			"height": 160,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/05_Requirements/Functional_Requirements.md"
+		},
+		{
+			"id": "avy-f-uc",
+			"type": "file",
+			"x": 1200,
+			"y": 1260,
+			"width": 520,
+			"height": 160,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/05_Requirements/Use_Cases.md"
+		},
+		{
+			"id": "avy-f-gaps",
+			"type": "file",
+			"x": 640,
+			"y": 1460,
+			"width": 1080,
+			"height": 160,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/03_Process/Process_Gaps.md"
+		},
+		{
+			"id": "avy-g-chan",
+			"type": "group",
+			"x": 1840,
+			"y": 600,
+			"width": 520,
+			"height": 1060,
+			"label": "DELIVERY CHANNELS",
+			"color": "2"
+		},
+		{
+			"id": "avy-t-excel",
+			"type": "text",
+			"x": 1880,
+			"y": 660,
+			"width": 440,
+			"height": 110,
+			"text": "**Excel generation**\nApproved template only (BLOCKED by B01)"
+		},
+		{
+			"id": "avy-t-disp",
+			"type": "text",
+			"x": 1880,
+			"y": 800,
+			"width": 440,
+			"height": 110,
+			"text": "**Manual approved dispatch**\nGENERATED is not DISPATCHED"
+		},
+		{
+			"id": "avy-t-api",
+			"type": "text",
+			"x": 1880,
+			"y": 940,
+			"width": 440,
+			"height": 110,
+			"text": "**Conditional API / EDI**\nWS2 - NOT VERIFIED; no endpoint known",
+			"color": "1"
+		},
+		{
+			"id": "avy-t-ack",
+			"type": "text",
+			"x": 1880,
+			"y": 1080,
+			"width": 440,
+			"height": 110,
+			"text": "**AD acknowledgement**\nDISPATCHED is not ACCEPTED"
+		},
+		{
+			"id": "avy-t-rec",
+			"type": "text",
+			"x": 1880,
+			"y": 1220,
+			"width": 440,
+			"height": 110,
+			"text": "**WFX reconciliation**\nWriteback capability OPEN (B07)"
+		},
+		{
+			"id": "avy-f-int",
+			"type": "file",
+			"x": 1880,
+			"y": 1360,
+			"width": 440,
+			"height": 130,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/06_Solution/Integration_Spec.md"
+		},
+		{
+			"id": "avy-f-sol",
+			"type": "file",
+			"x": 1880,
+			"y": 1510,
+			"width": 440,
+			"height": 120,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/06_Solution/Solution_Overview.md"
+		},
+		{
+			"id": "avy-g-gov",
+			"type": "group",
+			"x": 0,
+			"y": 1740,
+			"width": 2360,
+			"height": 420,
+			"label": "GOVERNANCE AND DELIVERY",
+			"color": "4"
+		},
+		{
+			"id": "avy-f-status",
+			"type": "file",
+			"x": 40,
+			"y": 1800,
+			"width": 420,
+			"height": 140,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/01_Management/Weekly_Status.md"
+		},
+		{
+			"id": "avy-f-backlog",
+			"type": "file",
+			"x": 500,
+			"y": 1800,
+			"width": 420,
+			"height": 140,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/08_Implementation/Implementation_Plan.md"
+		},
+		{
+			"id": "avy-f-plan",
+			"type": "file",
+			"x": 960,
+			"y": 1800,
+			"width": 420,
+			"height": 140,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/01_Management/Project_Plan.md"
+		},
+		{
+			"id": "avy-f-gates",
+			"type": "file",
+			"x": 1420,
+			"y": 1800,
+			"width": 420,
+			"height": 140,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/01_Management/Milestones.md"
+		},
+		{
+			"id": "avy-f-board",
+			"type": "file",
+			"x": 1880,
+			"y": 1800,
+			"width": 440,
+			"height": 140,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Project_Executive_Board.canvas"
+		},
+		{
+			"id": "avy-f-risk",
+			"type": "file",
+			"x": 40,
+			"y": 1980,
+			"width": 420,
+			"height": 140,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/10_Governance/Risks_Issues.md"
+		},
+		{
+			"id": "avy-f-dec",
+			"type": "file",
+			"x": 500,
+			"y": 1980,
+			"width": 420,
+			"height": 140,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/10_Governance/Decision_Log.md"
+		},
+		{
+			"id": "avy-f-test",
+			"type": "file",
+			"x": 960,
+			"y": 1980,
+			"width": 420,
+			"height": 140,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/07_Test_UAT/UAT_Cases.md"
+		},
+		{
+			"id": "avy-f-quest",
+			"type": "file",
+			"x": 1420,
+			"y": 1980,
+			"width": 420,
+			"height": 140,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/02_Business/Discovery_Questionnaires.md"
+		},
+		{
+			"id": "avy-f-dep",
+			"type": "file",
+			"x": 1880,
+			"y": 1980,
+			"width": 440,
+			"height": 140,
+			"file": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/10_Governance/Dependencies.md"
+		}
+	],
+	"edges": [
+		{
+			"id": "avy-e-01",
+			"fromNode": "avy-f-ctx",
+			"fromSide": "right",
+			"toNode": "avy-f-tobe",
+			"toSide": "left",
+			"label": "request"
+		},
+		{
+			"id": "avy-e-02",
+			"fromNode": "avy-t-cms",
+			"fromSide": "right",
+			"toNode": "avy-f-tobe",
+			"toSide": "left",
+			"label": "CMS"
+		},
+		{
+			"id": "avy-e-03",
+			"fromNode": "avy-t-wfx",
+			"fromSide": "right",
+			"toNode": "avy-f-tobe",
+			"toSide": "left",
+			"label": "PO - TBD",
+			"color": "1"
+		},
+		{
+			"id": "avy-e-04",
+			"fromNode": "avy-t-adt",
+			"fromSide": "right",
+			"toNode": "avy-f-rules",
+			"toSide": "left",
+			"label": "template - OPEN",
+			"color": "1"
+		},
+		{
+			"id": "avy-e-05",
+			"fromNode": "avy-t-spec",
+			"fromSide": "right",
+			"toNode": "avy-t-print",
+			"toSide": "left",
+			"label": "TPP - missing",
+			"color": "1"
+		},
+		{
+			"id": "avy-e-06",
+			"fromNode": "avy-f-tobe",
+			"fromSide": "right",
+			"toNode": "avy-f-spec",
+			"toSide": "left",
+			"label": "canonical model"
+		},
+		{
+			"id": "avy-e-07",
+			"fromNode": "avy-f-spec",
+			"fromSide": "bottom",
+			"toNode": "avy-f-dq",
+			"toSide": "top",
+			"label": "reconcile"
+		},
+		{
+			"id": "avy-e-08",
+			"fromNode": "avy-f-rules",
+			"fromSide": "bottom",
+			"toNode": "avy-t-print",
+			"toSide": "top",
+			"label": "print rules"
+		},
+		{
+			"id": "avy-e-09",
+			"fromNode": "avy-f-dq",
+			"fromSide": "bottom",
+			"toNode": "avy-t-review",
+			"toSide": "top",
+			"label": "validated draft"
+		},
+		{
+			"id": "avy-e-10",
+			"fromNode": "avy-t-print",
+			"fromSide": "right",
+			"toNode": "avy-t-review",
+			"toSide": "left"
+		},
+		{
+			"id": "avy-e-11",
+			"fromNode": "avy-t-review",
+			"fromSide": "right",
+			"toNode": "avy-t-excel",
+			"toSide": "left",
+			"label": "approved"
+		},
+		{
+			"id": "avy-e-12",
+			"fromNode": "avy-t-excel",
+			"fromSide": "bottom",
+			"toNode": "avy-t-disp",
+			"toSide": "top"
+		},
+		{
+			"id": "avy-e-13",
+			"fromNode": "avy-t-review",
+			"fromSide": "right",
+			"toNode": "avy-t-api",
+			"toSide": "left",
+			"label": "WS2 conditional",
+			"color": "1"
+		},
+		{
+			"id": "avy-e-14",
+			"fromNode": "avy-t-disp",
+			"fromSide": "bottom",
+			"toNode": "avy-t-ack",
+			"toSide": "top"
+		},
+		{
+			"id": "avy-e-15",
+			"fromNode": "avy-t-api",
+			"fromSide": "bottom",
+			"toNode": "avy-t-ack",
+			"toSide": "top",
+			"color": "1"
+		},
+		{
+			"id": "avy-e-16",
+			"fromNode": "avy-t-ack",
+			"fromSide": "bottom",
+			"toNode": "avy-t-rec",
+			"toSide": "top"
+		},
+		{
+			"id": "avy-e-17",
+			"fromNode": "avy-f-home",
+			"fromSide": "bottom",
+			"toNode": "avy-t-next",
+			"toSide": "top"
+		},
+		{
+			"id": "avy-e-18",
+			"fromNode": "avy-t-exec",
+			"fromSide": "left",
+			"toNode": "avy-g-gov",
+			"toSide": "left",
+			"label": "governance"
+		},
+		{
+			"id": "avy-e-19",
+			"fromNode": "avy-t-block",
+			"fromSide": "bottom",
+			"toNode": "avy-f-risk",
+			"toSide": "top",
+			"label": "tracked in",
+			"color": "1"
+		},
+		{
+			"id": "avy-e-20",
+			"fromNode": "avy-f-backlog",
+			"fromSide": "top",
+			"toNode": "avy-f-board",
+			"toSide": "top",
+			"label": "task status"
+		},
+		{
+			"id": "avy-e-21",
+			"fromNode": "avy-f-test",
+			"fromSide": "right",
+			"toNode": "avy-f-gates",
+			"toSide": "left",
+			"label": "gate evidence"
+		},
+		{
+			"id": "avy-e-22",
+			"fromNode": "avy-f-quest",
+			"fromSide": "left",
+			"toNode": "avy-f-dec",
+			"toSide": "right",
+			"label": "answers feed"
+		},
+		{
+			"id": "avy-e-23",
+			"fromNode": "avy-f-srcinv",
+			"fromSide": "right",
+			"toNode": "avy-f-gaps",
+			"toSide": "left",
+			"label": "evidence gaps"
+		},
+		{
+			"id": "avy-e-24",
+			"fromNode": "avy-f-rules",
+			"fromSide": "left",
+			"toNode": "avy-f-req",
+			"toSide": "left",
+			"label": "traced to"
+		},
+		{
+			"id": "avy-e-25",
+			"fromNode": "avy-f-req",
+			"fromSide": "right",
+			"toNode": "avy-f-uc",
+			"toSide": "left"
+		},
+		{
+			"id": "avy-e-26",
+			"fromNode": "avy-f-gaps",
+			"fromSide": "right",
+			"toNode": "avy-t-review",
+			"toSide": "bottom",
+			"label": "exceptions"
+		},
+		{
+			"id": "avy-e-27",
+			"fromNode": "avy-f-int",
+			"fromSide": "top",
+			"toNode": "avy-t-api",
+			"toSide": "bottom",
+			"label": "contract TBD",
+			"color": "1"
+		},
+		{
+			"id": "avy-e-28",
+			"fromNode": "avy-f-sol",
+			"fromSide": "top",
+			"toNode": "avy-f-int",
+			"toSide": "bottom"
+		},
+		{
+			"id": "avy-e-29",
+			"fromNode": "avy-f-status",
+			"fromSide": "right",
+			"toNode": "avy-f-backlog",
+			"toSide": "left"
+		},
+		{
+			"id": "avy-e-30",
+			"fromNode": "avy-f-plan",
+			"fromSide": "right",
+			"toNode": "avy-f-gates",
+			"toSide": "left"
+		},
+		{
+			"id": "avy-e-31",
+			"fromNode": "avy-f-dep",
+			"fromSide": "left",
+			"toNode": "avy-f-quest",
+			"toSide": "right",
+			"label": "evidence requests"
+		}
+	]
+}
