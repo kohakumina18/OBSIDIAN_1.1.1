@@ -1,0 +1,6 @@
+# Search exclusions for ripgrep-based tools (Claude Code Grep, rg). Not a git ignore.
+# Explicit file paths are still searchable; use rg --no-ignore to search these on purpose.
+99_Attachments/
+/.ppe/
+.smart-env/
+.trash/

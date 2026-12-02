@@ -992,3 +992,16 @@ A blocker update normally changes Memory, Project Home, Risks / Issues, the rele
 - Canonical naming standard (2026-09-18 baseline): `<DEPARTMENT>_<APPLICATION>_v<MAJOR>.<MINOR>.<PATCH>`; lifecycle/status is never part of the name; vendor names are not used unless the vendor defines the business product; physical filenames are retained and resolved through `PPJ_PROJECT_ALIAS_MAP`.
 - Vendor/technology discovery stays in `03_Projects/_Registry/PPJ_DISCOVERY_REGISTER.md` until PPJ approves a scope.
 <!-- PPJ_PORTFOLIO_SNAPSHOT_20260824_END -->
+
+## PPJ Project Provisioning Engine (PPE) - routing for all agents (Claude Code, Codex)
+
+For PPJ project operations use `scripts/ppj_engine.py` (engine code: `scripts/ppe/`; guide: `06_AI_Automation/PPE/PPE_QUICK_START.md`):
+
+1. Resolve project identity through PPE: `python scripts/ppj_engine.py query --alias "<name>" --json`. Do not scan the vault.
+2. Load the smallest sufficient context packet: `context --project <code> --purpose <purpose> --level L1` (L2/L3 only when needed).
+3. New project: write a manifest and run `onboard --prepare`, `--dry-run`, `--apply`.
+4. Existing project: write an event and run `update --event <file> --dry-run`, then `--apply`.
+5. Validate: `validate --project <code>`. Apply already validates and rolls back on failure.
+6. Report actual changes, warnings and unresolved TBD inputs only.
+
+Do not reproduce deterministic work by hand (registry rows, canvas cards, snapshot rows, requirement tables). Do not edit text inside `<!-- PPE:BEGIN ... -->` blocks. Card position remains the source of `delivery_stream` / `delivery_stage` (section 5). Engine runtime data lives in `/.ppe/` (git-ignored); per-project PPE files live in `<workspace>/.ppe/` (tracked). All rules above remain in force.

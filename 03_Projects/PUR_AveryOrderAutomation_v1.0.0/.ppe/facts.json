@@ -1,0 +1,2822 @@
+{
+ "schema_version": "2.0",
+ "project_id": "PUR_AveryOrderAutomation_v1.0.0",
+ "source_documents": [
+  {
+   "id": null,
+   "path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "sha256": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "bytes": 66279,
+   "lines": 828,
+   "type": "source",
+   "authoritative": true,
+   "profile": "default",
+   "parser_version": "2.0.0"
+  }
+ ],
+ "records": [
+  {
+   "record_id": "SRC-01",
+   "record_type": "source_reference",
+   "title": "Ảnh email yêu cầu đặt PLHT người dùng cung cấp",
+   "fields": {
+    "Nguồn": "Ảnh email yêu cầu đặt PLHT người dùng cung cấp",
+    "Nội dung sử dụng": "Season, Factory, Dept, PID, LOT, Wash Name, OC, Indent, Program, ngày đồng bộ, Matchbook, RFID Hangtag và nội dung in",
+    "Mức độ xác minh": "OBSERVED — đọc từ ảnh; chưa xác minh với người gửi"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 2. Evidence Register & giới hạn dữ liệu",
+   "source_reference": "L37",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OBSERVED — đọc từ ảnh; chưa xác minh với người gửi"
+  },
+  {
+   "record_id": "SRC-02",
+   "record_type": "source_reference",
+   "title": "`KLG3MM & L03XPL - CMS.xlsx`, `Sheet1`",
+   "fields": {
+    "Nguồn": "`KLG3MM & L03XPL - CMS.xlsx`, `Sheet1`",
+    "Nội dung sử dụng": "Hai block CMS, dữ liệu sản phẩm theo size, DPCI, TCIN, UPC, quantity và phân bổ LOT/CPOF/PDC",
+    "Mức độ xác minh": "OBSERVED — kiểm tra cell, giá trị và công thức lưu trong file; đối chiếu số học"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 2. Evidence Register & giới hạn dữ liệu",
+   "source_reference": "L38",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OBSERVED — kiểm tra cell, giá trị và công thức lưu trong file; đối chiếu số học"
+  },
+  {
+   "record_id": "SRC-03",
+   "record_type": "source_reference",
+   "title": "`Worksheet 1 in AVERY-PO 2026.xlsx`",
+   "fields": {
+    "Nguồn": "`Worksheet 1 in AVERY-PO 2026.xlsx`",
+    "Nội dung sử dụng": "`Note`, `standard label order form`, `LOV` (ẩn); form AD, ví dụ đã điền, formula và validation",
+    "Mức độ xác minh": "OBSERVED — kiểm tra cấu trúc Excel; chưa xác nhận form mới nhất/đúng sản phẩm"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 2. Evidence Register & giới hạn dữ liệu",
+   "source_reference": "L39",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OBSERVED — kiểm tra cấu trúc Excel; chưa xác nhận form mới nhất/đúng sản phẩm"
+  },
+  {
+   "record_id": "SRC-04",
+   "record_type": "source_reference",
+   "title": "Trao đổi dự án PPJ–AD trước đó",
+   "fields": {
+    "Nguồn": "Trao đổi dự án PPJ–AD trước đó",
+    "Nội dung sử dụng": "Mong muốn liên kết đặt hàng WFX ↔ AD, giảm nhập lại, khảo sát API/EDI",
+    "Mức độ xác minh": "USER-CONFIRMED OBJECTIVE — không phải xác nhận kỹ thuật"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 2. Evidence Register & giới hạn dữ liệu",
+   "source_reference": "L40",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "USER-CONFIRMED OBJECTIVE — không phải xác nhận kỹ thuật"
+  },
+  {
+   "record_id": "R01",
+   "record_type": "request_line",
+   "title": "D14",
+   "fields": {
+    "Dept": "D14",
+    "PID": "KLG3MM",
+    "Wash Name": "UTPPJSPRING27_40",
+    "OC (nguyên văn)": "PPJ/TARGET/26/164.2->8",
+    "Indent": "PPJHQ-192567"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 4. Phân tích yêu cầu đặt PLHT (SRC-01) > 4.2 Order request lines",
+   "source_reference": "L96",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "R02",
+   "record_type": "request_line",
+   "title": "D21",
+   "fields": {
+    "Dept": "D21",
+    "PID": "KLG3MM",
+    "Wash Name": "UTPPJSPRING27_40",
+    "OC (nguyên văn)": "PPJ/TARGET/26/165.2",
+    "Indent": "PPJHQ-192573"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 4. Phân tích yêu cầu đặt PLHT (SRC-01) > 4.2 Order request lines",
+   "source_reference": "L97",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "R03",
+   "record_type": "request_line",
+   "title": "D14",
+   "fields": {
+    "Dept": "D14",
+    "PID": "L03XPL",
+    "Wash Name": "UTPPJSPRING27_70",
+    "OC (nguyên văn)": "PPJ/TARGET/26/166.2->9",
+    "Indent": "PPJHQ-192574"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 4. Phân tích yêu cầu đặt PLHT (SRC-01) > 4.2 Order request lines",
+   "source_reference": "L98",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "R04",
+   "record_type": "request_line",
+   "title": "D21",
+   "fields": {
+    "Dept": "D21",
+    "PID": "L03XPL",
+    "Wash Name": "UTPPJSPRING27_70",
+    "OC (nguyên văn)": "PPJ/TARGET/26/167.2",
+    "Indent": "PPJHQ-192575"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 4. Phân tích yêu cầu đặt PLHT (SRC-01) > 4.2 Order request lines",
+   "source_reference": "L99",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "AD-N01",
+   "record_type": "source_rule",
+   "title": "Complete DPCI information gồm Retailer Target, DPCI, Target VMM Factory ID, Manufacturing Date Code; final layout subject to artwork/sample approval",
+   "fields": {
+    "Rule nguồn": "Complete DPCI information gồm Retailer Target, DPCI, Target VMM Factory ID, Manufacturing Date Code; final layout subject to artwork/sample approval",
+    "Áp dụng": "Theo phạm vi DPCI của form"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 6. Phân tích AD order form (SRC-03) > 6.3 Rules đọc từ Note và validation trong form",
+   "source_reference": "L275",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "AD-N02",
+   "record_type": "source_rule",
+   "title": "DPCI = Dept 3 digits + Class 2 digits + Item 4 digits; 9 digits, không có khoảng trắng; giữ zero đầu",
+   "fields": {
+    "Rule nguồn": "DPCI = Dept 3 digits + Class 2 digits + Item 4 digits; 9 digits, không có khoảng trắng; giữ zero đầu",
+    "Áp dụng": "DPCI data quality"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 6. Phân tích AD order form (SRC-03) > 6.3 Rules đọc từ Note và validation trong form",
+   "source_reference": "L276",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "AD-N03",
+   "record_type": "source_rule",
+   "title": "VMM Factory ID = F + 8 digits, không khoảng trắng, có zero đầu nếu cần",
+   "fields": {
+    "Rule nguồn": "VMM Factory ID = F + 8 digits, không khoảng trắng, có zero đầu nếu cần",
+    "Áp dụng": "Không lấy PPLA thay thế"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 6. Phân tích AD order form (SRC-03) > 6.3 Rules đọc từ Note và validation trong form",
+   "source_reference": "L277",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "AD-N04",
+   "record_type": "source_rule",
+   "title": "Children's wear cần WASH BEFORE WEAR là dòng đầu care instruction, trừ special occasion dresses/suiting",
+   "fields": {
+    "Rule nguồn": "Children's wear cần WASH BEFORE WEAR là dòng đầu care instruction, trừ special occasion dresses/suiting",
+    "Áp dụng": "Chỉ khi đúng phân loại hàng và form áp dụng"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 6. Phân tích AD order form (SRC-03) > 6.3 Rules đọc từ Note và validation trong form",
+   "source_reference": "L278",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "AD-N05",
+   "record_type": "source_rule",
+   "title": "Yêu cầu wash/dry cleaning/colorfastness đặc biệt cần xác minh sample/test trước khi order",
+   "fields": {
+    "Rule nguồn": "Yêu cầu wash/dry cleaning/colorfastness đặc biệt cần xác minh sample/test trước khi order",
+    "Áp dụng": "Label types liên quan"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 6. Phân tích AD order form (SRC-03) > 6.3 Rules đọc từ Note và validation trong form",
+   "source_reference": "L279",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "AD-N06",
+   "record_type": "source_rule",
+   "title": "HTL cần AD wash test & factory own wash test đạt, application settings và after-bond appearance đạt; thay đổi fabric cần gửi sample test trước order",
+   "fields": {
+    "Rule nguồn": "HTL cần AD wash test & factory own wash test đạt, application settings và after-bond appearance đạt; thay đổi fabric cần gửi sample test trước order",
+    "Áp dụng": "HTL only"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 6. Phân tích AD order form (SRC-03) > 6.3 Rules đọc từ Note và validation trong form",
+   "source_reference": "L280",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "AD-N07",
+   "record_type": "source_rule",
+   "title": "Part II variable printing information phải giống nhau mọi size của care label",
+   "fields": {
+    "Rule nguồn": "Part II variable printing information phải giống nhau mọi size của care label",
+    "Áp dụng": "Care label only"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 6. Phân tích AD order form (SRC-03) > 6.3 Rules đọc từ Note và validation trong form",
+   "source_reference": "L281",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "AD-N08",
+   "record_type": "source_rule",
+   "title": "E25 có Yes/No; validation Dept/Class/Item yêu cầu Yes và độ dài tương ứng; công thức G27 kiểm tra numeric concatenation",
+   "fields": {
+    "Rule nguồn": "E25 có Yes/No; validation Dept/Class/Item yêu cầu Yes và độ dài tương ứng; công thức G27 kiểm tra numeric concatenation",
+    "Áp dụng": "Khi dùng DPCI trong form"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 6. Phân tích AD order form (SRC-03) > 6.3 Rules đọc từ Note và validation trong form",
+   "source_reference": "L282",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "AD-N09",
+   "record_type": "source_rule",
+   "title": "E54/I54 dùng named range FIT (LOV); giữ dropdown",
+   "fields": {
+    "Rule nguồn": "E54/I54 dùng named range FIT (LOV); giữ dropdown",
+    "Áp dụng": "Template preservation"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 6. Phân tích AD order form (SRC-03) > 6.3 Rules đọc từ Note và validation trong form",
+   "source_reference": "L283",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "FR-01",
+   "record_type": "functional_requirement",
+   "title": "Import CMS và nhận diện nhiều block/header/total",
+   "fields": {
+    "Requirement": "Import CMS và nhận diện nhiều block/header/total",
+    "Priority": "P0",
+    "Acceptance intent": "Đọc 2 block/36 detail; không tính total row"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L369",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0",
+   "expected": "Đọc 2 block/36 detail; không tính total row"
+  },
+  {
+   "record_id": "FR-02",
+   "record_type": "functional_requirement",
+   "title": "Capture MER request lines và product instructions",
+   "fields": {
+    "Requirement": "Capture MER request lines và product instructions",
+    "Priority": "P0",
+    "Acceptance intent": "Giữ 4 dòng, 2 product code và copy/retail rules, nguồn truy vết"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L370",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0",
+   "expected": "Giữ 4 dòng, 2 product code và copy/retail rules, nguồn truy vết"
+  },
+  {
+   "record_id": "FR-03",
+   "record_type": "functional_requirement",
+   "title": "Normalize code/size/whitespace không mất raw",
+   "fields": {
+    "Requirement": "Normalize code/size/whitespace không mất raw",
+    "Priority": "P0",
+    "Acceptance intent": "00 ≠ 0; DPCI đủ 9 digits"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L371",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0",
+   "expected": "00 ≠ 0; DPCI đủ 9 digits"
+  },
+  {
+   "record_id": "FR-04",
+   "record_type": "functional_requirement",
+   "title": "Match PID/wash/OC/Indent có kiểm soát",
+   "fields": {
+    "Requirement": "Match PID/wash/OC/Indent có kiểm soát",
+    "Priority": "P0",
+    "Acceptance intent": "Không phân bổ theo match mơ hồ hoặc nhân đôi D14/D21"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L372",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0",
+   "expected": "Không phân bổ theo match mơ hồ hoặc nhân đôi D14/D21"
+  },
+  {
+   "record_id": "FR-05",
+   "record_type": "functional_requirement",
+   "title": "Select approved quantity version & allocation",
+   "fields": {
+    "Requirement": "Select approved quantity version & allocation",
+    "Priority": "P0",
+    "Acceptance intent": "Một basis cho mỗi scope, reconciliation pass"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L373",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0",
+   "expected": "Một basis cho mỗi scope, reconciliation pass"
+  },
+  {
+   "record_id": "FR-06",
+   "record_type": "functional_requirement",
+   "title": "Apply product-specific quantity rule",
+   "fields": {
+    "Requirement": "Apply product-specific quantity rule",
+    "Priority": "P0",
+    "Acceptance intent": "Rule/version/UOM/MOQ/allowance/rounding có phê duyệt"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L374",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0",
+   "expected": "Rule/version/UOM/MOQ/allowance/rounding có phê duyệt"
+  },
+  {
+   "record_id": "FR-07",
+   "record_type": "functional_requirement",
+   "title": "Build product-specific printing fields",
+   "fields": {
+    "Requirement": "Build product-specific printing fields",
+    "Priority": "P0",
+    "Acceptance intent": "RFID blank retail đúng size; Matchbook copy và TPP completeness"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L375",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0",
+   "expected": "RFID blank retail đúng size; Matchbook copy và TPP completeness"
+  },
+  {
+   "record_id": "FR-08",
+   "record_type": "functional_requirement",
+   "title": "Resolve ship-to/bill-to/brand/factory master",
+   "fields": {
+    "Requirement": "Resolve ship-to/bill-to/brand/factory master",
+    "Priority": "P0",
+    "Acceptance intent": "Không dùng sample defaults chưa duyệt"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L376",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0",
+   "expected": "Không dùng sample defaults chưa duyệt"
+  },
+  {
+   "record_id": "FR-09",
+   "record_type": "functional_requirement",
+   "title": "Select correct AD template by product",
+   "fields": {
+    "Requirement": "Select correct AD template by product",
+    "Priority": "P0",
+    "Acceptance intent": "Unknown product-template mapping → block release"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L377",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0",
+   "expected": "Unknown product-template mapping → block release"
+  },
+  {
+   "record_id": "FR-10",
+   "record_type": "functional_requirement",
+   "title": "Preview & review before export/release",
+   "fields": {
+    "Requirement": "Preview & review before export/release",
+    "Priority": "P0",
+    "Acceptance intent": "Hiển thị source, diff, warnings, blocking issues"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L378",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0",
+   "expected": "Hiển thị source, diff, warnings, blocking issues"
+  },
+  {
+   "record_id": "FR-11",
+   "record_type": "functional_requirement",
+   "title": "Generate Excel draft preserving required layout",
+   "fields": {
+    "Requirement": "Generate Excel draft preserving required layout",
+    "Priority": "P0",
+    "Acceptance intent": "Formula, merged cells, validations, hidden LOV và fixed/variable fields được giữ"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L379",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0",
+   "expected": "Formula, merged cells, validations, hidden LOV và fixed/variable fields được giữ"
+  },
+  {
+   "record_id": "FR-12",
+   "record_type": "functional_requirement",
+   "title": "Version draft, approval & audit trail",
+   "fields": {
+    "Requirement": "Version draft, approval & audit trail",
+    "Priority": "P0",
+    "Acceptance intent": "Hash, timestamp, actor, template/rule version, source row trace"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L380",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0",
+   "expected": "Hash, timestamp, actor, template/rule version, source row trace"
+  },
+  {
+   "record_id": "FR-13",
+   "record_type": "functional_requirement",
+   "title": "Detect duplicate request/order & change after approval",
+   "fields": {
+    "Requirement": "Detect duplicate request/order & change after approval",
+    "Priority": "P0",
+    "Acceptance intent": "Duplicate held; changed data invalidates approval"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L381",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0",
+   "expected": "Duplicate held; changed data invalidates approval"
+  },
+  {
+   "record_id": "FR-14",
+   "record_type": "functional_requirement",
+   "title": "Record manual dispatch and AD confirmation",
+   "fields": {
+    "Requirement": "Record manual dispatch and AD confirmation",
+    "Priority": "P0",
+    "Acceptance intent": "Không đánh dấu accepted chỉ vì xuất file"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L382",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0",
+   "expected": "Không đánh dấu accepted chỉ vì xuất file"
+  },
+  {
+   "record_id": "FR-15",
+   "record_type": "functional_requirement",
+   "title": "Retrieve approved WFX PO / export",
+   "fields": {
+    "Requirement": "Retrieve approved WFX PO / export",
+    "Priority": "P0 WS2",
+    "Acceptance intent": "Vendor-confirmed access, exact PO mapping"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L383",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0 WS2",
+   "expected": "Vendor-confirmed access, exact PO mapping"
+  },
+  {
+   "record_id": "FR-16",
+   "record_type": "functional_requirement",
+   "title": "Send approved payload to AD and record response",
+   "fields": {
+    "Requirement": "Send approved payload to AD and record response",
+    "Priority": "P0 WS2",
+    "Acceptance intent": "Accepted/rejected/pending/unknown phân biệt rõ"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L384",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0 WS2",
+   "expected": "Accepted/rejected/pending/unknown phân biệt rõ"
+  },
+  {
+   "record_id": "FR-17",
+   "record_type": "functional_requirement",
+   "title": "Store AD reference and reconcile with WFX",
+   "fields": {
+    "Requirement": "Store AD reference and reconcile with WFX",
+    "Priority": "P0 WS2",
+    "Acceptance intent": "Link đúng PO, line refs, quantity, status"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L385",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P0 WS2",
+   "expected": "Link đúng PO, line refs, quantity, status"
+  },
+  {
+   "record_id": "FR-18",
+   "record_type": "functional_requirement",
+   "title": "Update order progress",
+   "fields": {
+    "Requirement": "Update order progress",
+    "Priority": "P1 WS2",
+    "Acceptance intent": "Chỉ nếu AD/WFX có supported status feed"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L386",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P1 WS2",
+   "expected": "Chỉ nếu AD/WFX có supported status feed"
+  },
+  {
+   "record_id": "FR-19",
+   "record_type": "functional_requirement",
+   "title": "Exception dashboard / metrics",
+   "fields": {
+    "Requirement": "Exception dashboard / metrics",
+    "Priority": "P1",
+    "Acceptance intent": "Pending review, rejected, duplicate, overdue visible"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 9. Functional Requirements",
+   "source_reference": "L387",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "priority": "P1",
+   "expected": "Pending review, rejected, duplicate, overdue visible"
+  },
+  {
+   "record_id": "BR-01",
+   "record_type": "business_rule",
+   "title": "Parse theo CMS block; detail có key hợp lệ; bỏ header, total, dòng trống",
+   "fields": {
+    "Rule": "Parse theo CMS block; detail có key hợp lệ; bỏ header, total, dòng trống",
+    "Evidence / status": "OBSERVED / proposed control",
+    "Vi phạm xử lý": "Quarantine dòng không nhận diện"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L395",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OBSERVED / proposed control"
+  },
+  {
+   "record_id": "BR-02",
+   "record_type": "business_rule",
+   "title": "DPCI giữ dạng text 9 digits; B+C+E phải bằng F và G khi bỏ dấu gạch",
+   "fields": {
+    "Rule": "DPCI giữ dạng text 9 digits; B+C+E phải bằng F và G khi bỏ dấu gạch",
+    "Evidence / status": "SRC-02/03",
+    "Vi phạm xử lý": "Block nếu không khớp"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L396",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "SRC-02/03"
+  },
+  {
+   "record_id": "BR-03",
+   "record_type": "business_rule",
+   "title": "Size 00 không được convert sang 0; UPC/TCIN giữ string",
+   "fields": {
+    "Rule": "Size 00 không được convert sang 0; UPC/TCIN giữ string",
+    "Evidence / status": "SRC-02",
+    "Vi phạm xử lý": "Block nếu mất identifier"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L397",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "SRC-02"
+  },
+  {
+   "record_id": "BR-04",
+   "record_type": "business_rule",
+   "title": "PID/wash matching dùng raw + normalized; mismatch/ambiguous cần review",
+   "fields": {
+    "Rule": "PID/wash matching dùng raw + normalized; mismatch/ambiguous cần review",
+    "Evidence / status": "PROPOSED",
+    "Vi phạm xử lý": "Không auto-match fuzzy"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L398",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "PROPOSED"
+  },
+  {
+   "record_id": "BR-05",
+   "record_type": "business_rule",
+   "title": "Chỉ dùng quantity basis đã được owner phê duyệt; không mặc định V",
+   "fields": {
+    "Rule": "Chỉ dùng quantity basis đã được owner phê duyệt; không mặc định V",
+    "Evidence / status": "OPEN policy",
+    "Vi phạm xử lý": "Block release nếu chưa chọn"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L399",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OPEN policy"
+  },
+  {
+   "record_id": "BR-06",
+   "record_type": "business_rule",
+   "title": "LOT allocation phải thuộc đúng version; không cộng hai nhóm",
+   "fields": {
+    "Rule": "LOT allocation phải thuộc đúng version; không cộng hai nhóm",
+    "Evidence / status": "DERIVED / proposed control",
+    "Vi phạm xử lý": "Block nếu vượt scope quantity"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L400",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "DERIVED / proposed control"
+  },
+  {
+   "record_id": "BR-07",
+   "record_type": "business_rule",
+   "title": "Phân bổ theo OC/Indent/Dept phải có bridge được xác nhận; tổng allocated không vượt scope approved",
+   "fields": {
+    "Rule": "Phân bổ theo OC/Indent/Dept phải có bridge được xác nhận; tổng allocated không vượt scope approved",
+    "Evidence / status": "OPEN mapping",
+    "Vi phạm xử lý": "Block nếu thiếu hoặc duplicate"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L401",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OPEN mapping"
+  },
+  {
+   "record_id": "BR-08",
+   "record_type": "business_rule",
+   "title": "Product code xác định product profile, required fields và template",
+   "fields": {
+    "Rule": "Product code xác định product profile, required fields và template",
+    "Evidence / status": "PROPOSED; OPEN templates",
+    "Vi phạm xử lý": "Block nếu chưa mapping"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L402",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "PROPOSED; OPEN templates"
+  },
+  {
+   "record_id": "BR-09",
+   "record_type": "business_rule",
+   "title": "Matchbook Copy 4 theo garment size; Copy 5 cần TPP; Copy 1–3/6 theo approved content",
+   "fields": {
+    "Rule": "Matchbook Copy 4 theo garment size; Copy 5 cần TPP; Copy 1–3/6 theo approved content",
+    "Evidence / status": "SRC-01 / OPEN TPP",
+    "Vi phạm xử lý": "Giữ draft, yêu cầu bổ sung"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L403",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "SRC-01 / OPEN TPP"
+  },
+  {
+   "record_id": "BR-10",
+   "record_type": "business_rule",
+   "title": "RFID size 2–16 có retail $28.00, các size còn lại blank retail; FULL SIZE không đồng nghĩa all retail",
+   "fields": {
+    "Rule": "RFID size 2–16 có retail $28.00, các size còn lại blank retail; FULL SIZE không đồng nghĩa all retail",
+    "Evidence / status": "SRC-01",
+    "Vi phạm xử lý": "Block mismatch trong output"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L404",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "SRC-01"
+  },
+  {
+   "record_id": "BR-11",
+   "record_type": "business_rule",
+   "title": "RFID without string, recycle cotton và Matchbook inseam giữ đúng approved instructions",
+   "fields": {
+    "Rule": "RFID without string, recycle cotton và Matchbook inseam giữ đúng approved instructions",
+    "Evidence / status": "SRC-01",
+    "Vi phạm xử lý": "Không tự suy diễn"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L405",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "SRC-01"
+  },
+  {
+   "record_id": "BR-12",
+   "record_type": "business_rule",
+   "title": "Qty PLHT phụ thuộc garment quantity, consumption, allowance, pack, MOQ và UOM được duyệt",
+   "fields": {
+    "Rule": "Qty PLHT phụ thuộc garment quantity, consumption, allowance, pack, MOQ và UOM được duyệt",
+    "Evidence / status": "OPEN",
+    "Vi phạm xử lý": "Không tự áp buffer/rounding"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L406",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OPEN"
+  },
+  {
+   "record_id": "BR-13",
+   "record_type": "business_rule",
+   "title": "Date semantics tách Set date, FRD, PDC, ngày đồng bộ, order date, ship date, manufacturing date code",
+   "fields": {
+    "Rule": "Date semantics tách Set date, FRD, PDC, ngày đồng bộ, order date, ship date, manufacturing date code",
+    "Evidence / status": "SRC-01/02/03",
+    "Vi phạm xử lý": "Block khi trường bắt buộc chưa có; không tự suy ngày"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L407",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "SRC-01/02/03"
+  },
+  {
+   "record_id": "BR-14",
+   "record_type": "business_rule",
+   "title": "E25/Part I/Part II và validation theo template phù hợp; 20 dòng detail trong form mẫu",
+   "fields": {
+    "Rule": "E25/Part I/Part II và validation theo template phù hợp; 20 dòng detail trong form mẫu",
+    "Evidence / status": "SRC-03",
+    "Vi phạm xử lý": "Block overflow hoặc yêu cầu split approved"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L408",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "SRC-03"
+  },
+  {
+   "record_id": "BR-15",
+   "record_type": "business_rule",
+   "title": "Factory code PPLA khác Target VMM Factory ID; VMM phải đúng pattern F+8 digits nếu yêu cầu",
+   "fields": {
+    "Rule": "Factory code PPLA khác Target VMM Factory ID; VMM phải đúng pattern F+8 digits nếu yêu cầu",
+    "Evidence / status": "SRC-03",
+    "Vi phạm xử lý": "Block nếu dùng sai master"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L409",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "SRC-03"
+  },
+  {
+   "record_id": "BR-16",
+   "record_type": "business_rule",
+   "title": "Tổng theo detail phải khớp tổng label qty trong scope tương ứng nếu form yêu cầu detail",
+   "fields": {
+    "Rule": "Tổng theo detail phải khớp tổng label qty trong scope tương ứng nếu form yêu cầu detail",
+    "Evidence / status": "PROPOSED conditional",
+    "Vi phạm xử lý": "Block reconciliation failure"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L410",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "PROPOSED conditional"
+  },
+  {
+   "record_id": "BR-17",
+   "record_type": "business_rule",
+   "title": "Mỗi lần phát hành cần approval gắn đúng payload/template/version; thay đổi phải duyệt lại",
+   "fields": {
+    "Rule": "Mỗi lần phát hành cần approval gắn đúng payload/template/version; thay đổi phải duyệt lại",
+    "Evidence / status": "PROPOSED",
+    "Vi phạm xử lý": "Invalidate approval"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L411",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "PROPOSED"
+  },
+  {
+   "record_id": "BR-18",
+   "record_type": "business_rule",
+   "title": "Không gửi lại một business transaction chưa rõ trạng thái; đối chiếu trước retry",
+   "fields": {
+    "Rule": "Không gửi lại một business transaction chưa rõ trạng thái; đối chiếu trước retry",
+    "Evidence / status": "PROPOSED",
+    "Vi phạm xử lý": "Hold / manual reconcile"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L412",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "PROPOSED"
+  },
+  {
+   "record_id": "BR-19",
+   "record_type": "business_rule",
+   "title": "Không lấy giá trị ví dụ từ template khác PO làm default",
+   "fields": {
+    "Rule": "Không lấy giá trị ví dụ từ template khác PO làm default",
+    "Evidence / status": "PROPOSED",
+    "Vi phạm xử lý": "Block nếu phát hiện sample contamination"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L413",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "PROPOSED"
+  },
+  {
+   "record_id": "BR-20",
+   "record_type": "business_rule",
+   "title": "Các rule HTL/care label chỉ dùng cho đúng loại sản phẩm và scope AD đã xác nhận",
+   "fields": {
+    "Rule": "Các rule HTL/care label chỉ dùng cho đúng loại sản phẩm và scope AD đã xác nhận",
+    "Evidence / status": "SRC-03",
+    "Vi phạm xử lý": "Block nếu rule bắt buộc chưa đáp ứng"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue",
+   "source_reference": "L414",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "SRC-03"
+  },
+  {
+   "record_id": "UC-01",
+   "record_type": "use_case",
+   "title": "Import and prepare request",
+   "fields": {},
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 12. User Journey & Use Cases > UC-01 — Import and prepare request",
+   "source_reference": "L505",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "UC-02",
+   "record_type": "use_case",
+   "title": "Review quantity and printing content",
+   "fields": {},
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 12. User Journey & Use Cases > UC-02 — Review quantity and printing content",
+   "source_reference": "L514",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "UC-03",
+   "record_type": "use_case",
+   "title": "Generate vendor order package (WS1)",
+   "fields": {},
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 12. User Journey & Use Cases > UC-03 — Generate vendor order package (WS1)",
+   "source_reference": "L522",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "UC-04",
+   "record_type": "use_case",
+   "title": "Submit approved PO via authorized B2B channel (WS2 conditional)",
+   "fields": {},
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 12. User Journey & Use Cases > UC-04 — Submit approved PO via authorized B2B channel (WS2 conditional)",
+   "source_reference": "L530",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "UC-05",
+   "record_type": "use_case",
+   "title": "Change, cancel & reconciliation",
+   "fields": {},
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 12. User Journey & Use Cases > UC-05 — Change, cancel & reconciliation",
+   "source_reference": "L539",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "NFR-01",
+   "record_type": "non_functional_requirement",
+   "title": "Security & least privilege",
+   "fields": {
+    "Requirement": "Security & least privilege",
+    "Proposed acceptance": "Role upload/review/release/admin tách quyền theo chính sách PPJ; credentials stored securely; không log token"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 14. Non-functional Requirements & Risk Controls",
+   "source_reference": "L619",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Role upload/review/release/admin tách quyền theo chính sách PPJ; credentials stored securely; không log token"
+  },
+  {
+   "record_id": "NFR-02",
+   "record_type": "non_functional_requirement",
+   "title": "Data confidentiality",
+   "fields": {
+    "Requirement": "Data confidentiality",
+    "Proposed acceptance": "Data/file access scoped; retention & vendor transfer policy approved; sample testing anonymized khi phù hợp"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 14. Non-functional Requirements & Risk Controls",
+   "source_reference": "L620",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Data/file access scoped; retention & vendor transfer policy approved; sample testing anonymized khi phù hợp"
+  },
+  {
+   "record_id": "NFR-03",
+   "record_type": "non_functional_requirement",
+   "title": "Auditability",
+   "fields": {
+    "Requirement": "Auditability",
+    "Proposed acceptance": "Trace mỗi output field về nguồn/rule/user, log actor/version/time/approval/error"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 14. Non-functional Requirements & Risk Controls",
+   "source_reference": "L621",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Trace mỗi output field về nguồn/rule/user, log actor/version/time/approval/error"
+  },
+  {
+   "record_id": "NFR-04",
+   "record_type": "non_functional_requirement",
+   "title": "Data integrity",
+   "fields": {
+    "Requirement": "Data integrity",
+    "Proposed acceptance": "Preserve text IDs, formulas, required layout; reconciliation deterministic"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 14. Non-functional Requirements & Risk Controls",
+   "source_reference": "L622",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Preserve text IDs, formulas, required layout; reconciliation deterministic"
+  },
+  {
+   "record_id": "NFR-05",
+   "record_type": "non_functional_requirement",
+   "title": "Reliability",
+   "fields": {
+    "Requirement": "Reliability",
+    "Proposed acceptance": "Restart/retry không tạo duplicate; ambiguous order quarantined"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 14. Non-functional Requirements & Risk Controls",
+   "source_reference": "L623",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Restart/retry không tạo duplicate; ambiguous order quarantined"
+  },
+  {
+   "record_id": "NFR-06",
+   "record_type": "non_functional_requirement",
+   "title": "Maintainability",
+   "fields": {
+    "Requirement": "Maintainability",
+    "Proposed acceptance": "Product profiles/templates/rules versioned; regression khi thay đổi form"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 14. Non-functional Requirements & Risk Controls",
+   "source_reference": "L624",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Product profiles/templates/rules versioned; regression khi thay đổi form"
+  },
+  {
+   "record_id": "NFR-07",
+   "record_type": "non_functional_requirement",
+   "title": "Performance",
+   "fields": {
+    "Requirement": "Performance",
+    "Proposed acceptance": "Đo thời gian xử lý mẫu 36 dòng và workload thực tế; SLA chốt sau baseline"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 14. Non-functional Requirements & Risk Controls",
+   "source_reference": "L625",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Đo thời gian xử lý mẫu 36 dòng và workload thực tế; SLA chốt sau baseline"
+  },
+  {
+   "record_id": "NFR-08",
+   "record_type": "non_functional_requirement",
+   "title": "Recovery",
+   "fields": {
+    "Requirement": "Recovery",
+    "Proposed acceptance": "Backup source/draft/log; rollback rule/template version; không rollback commercial order bằng xóa local state"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 14. Non-functional Requirements & Risk Controls",
+   "source_reference": "L626",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Backup source/draft/log; rollback rule/template version; không rollback commercial order bằng xóa local state"
+  },
+  {
+   "record_id": "NFR-09",
+   "record_type": "non_functional_requirement",
+   "title": "Human control",
+   "fields": {
+    "Requirement": "Human control",
+    "Proposed acceptance": "Block release khi missing mandatory fields hoặc approval invalid; user có thể chỉnh draft với reason"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 14. Non-functional Requirements & Risk Controls",
+   "source_reference": "L627",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Block release khi missing mandatory fields hoặc approval invalid; user có thể chỉnh draft với reason"
+  },
+  {
+   "record_id": "TC-01",
+   "record_type": "test_case",
+   "title": "Import CMS file đã cung cấp",
+   "fields": {
+    "Scenario": "Import CMS file đã cung cấp",
+    "Expected result": "2 CMS blocks, 36 valid detail rows, 18/18 sizes; không tính total rows"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L652",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "2 CMS blocks, 36 valid detail rows, 18/18 sizes; không tính total rows"
+  },
+  {
+   "record_id": "TC-02",
+   "record_type": "test_case",
+   "title": "Preserve identifiers",
+   "fields": {
+    "Scenario": "Preserve identifiers",
+    "Expected result": "KLG3MM size 00 có DPCI 014196427, UPC 822826475295; size 0 có DPCI khác"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L653",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "KLG3MM size 00 có DPCI 014196427, UPC 822826475295; size 0 có DPCI khác"
+  },
+  {
+   "record_id": "TC-03",
+   "record_type": "test_case",
+   "title": "Reconcile quantity",
+   "fields": {
+    "Scenario": "Reconcile quantity",
+    "Expected result": "T=109,121; U=109,260; V=Y=109,193 trên full 2-block scope"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L654",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "T=109,121; U=109,260; V=Y=109,193 trên full 2-block scope"
+  },
+  {
+   "record_id": "TC-04",
+   "record_type": "test_case",
+   "title": "Compare allocation versions",
+   "fields": {
+    "Scenario": "Compare allocation versions",
+    "Expected result": "KLG3MM A=50,177 / B=50,166; L03XPL A=59,016 / B=59,094; không sum cả hai"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L655",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "KLG3MM A=50,177 / B=50,166; L03XPL A=59,016 / B=59,094; không sum cả hai"
+  },
+  {
+   "record_id": "TC-05",
+   "record_type": "test_case",
+   "title": "Duplicate allocation risk",
+   "fields": {
+    "Scenario": "Duplicate allocation risk",
+    "Expected result": "R01/R02 cùng PID nhưng chưa có bridge → block; không copy nguyên 50,177 sang cả hai"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L656",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "R01/R02 cùng PID nhưng chưa có bridge → block; không copy nguyên 50,177 sang cả hai"
+  },
+  {
+   "record_id": "TC-06",
+   "record_type": "test_case",
+   "title": "Retail print conditional",
+   "fields": {
+    "Scenario": "Retail print conditional",
+    "Expected result": "8 size thuộc nhóm 2–16 trên mỗi PID có $28.00; 10 size còn lại blank, vẫn giữ dòng"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L657",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "8 size thuộc nhóm 2–16 trên mỗi PID có $28.00; 10 size còn lại blank, vẫn giữ dòng"
+  },
+  {
+   "record_id": "TC-07",
+   "record_type": "test_case",
+   "title": "V scenario reconciliation",
+   "fields": {
+    "Scenario": "V scenario reconciliation",
+    "Expected result": "Retail-bearing garment candidate 105,071 và blank-retail candidate 4,122; chỉ test, không order qty"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L658",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Retail-bearing garment candidate 105,071 và blank-retail candidate 4,122; chỉ test, không order qty"
+  },
+  {
+   "record_id": "TC-08",
+   "record_type": "test_case",
+   "title": "Missing TPP",
+   "fields": {
+    "Scenario": "Missing TPP",
+    "Expected result": "Matchbook Copy 5 unresolved → block release"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L659",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Matchbook Copy 5 unresolved → block release"
+  },
+  {
+   "record_id": "TC-09",
+   "record_type": "test_case",
+   "title": "Wrong template",
+   "fields": {
+    "Scenario": "Wrong template",
+    "Expected result": "Matchbook/RFID đưa vào standard care-label form chưa xác nhận → block vendor export"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L660",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Matchbook/RFID đưa vào standard care-label form chưa xác nhận → block vendor export"
+  },
+  {
+   "record_id": "TC-10",
+   "record_type": "test_case",
+   "title": "Sample defaults contamination",
+   "fields": {
+    "Scenario": "Sample defaults contamination",
+    "Expected result": "MR865X/TA05_05A1T-9N/15,955 không xuất hiện trong order mới nếu không được chọn/duyệt hợp lệ"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L661",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "MR865X/TA05_05A1T-9N/15,955 không xuất hiện trong order mới nếu không được chọn/duyệt hợp lệ"
+  },
+  {
+   "record_id": "TC-11",
+   "record_type": "test_case",
+   "title": "DPCI template validation",
+   "fields": {
+    "Scenario": "DPCI template validation",
+    "Expected result": "Với form được duyệt và E25=Yes, A/C/E đúng độ dài; G concat đúng; N47 sum đúng"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L662",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Với form được duyệt và E25=Yes, A/C/E đúng độ dài; G concat đúng; N47 sum đúng"
+  },
+  {
+   "record_id": "TC-12",
+   "record_type": "test_case",
+   "title": "Template preservation",
+   "fields": {
+    "Scenario": "Template preservation",
+    "Expected result": "Hidden LOV, named range, dropdown, merged layout và note/formula giữ đúng theo approved template; mở không lỗi"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L663",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Hidden LOV, named range, dropdown, merged layout và note/formula giữ đúng theo approved template; mở không lỗi"
+  },
+  {
+   "record_id": "TC-13",
+   "record_type": "test_case",
+   "title": "Unknown date semantics",
+   "fields": {
+    "Scenario": "Unknown date semantics",
+    "Expected result": "11-Dec chưa năm, FRD/Set date chưa rõ format → flag, không tự quy thành ship date"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L664",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "11-Dec chưa năm, FRD/Set date chưa rõ format → flag, không tự quy thành ship date"
+  },
+  {
+   "record_id": "TC-14",
+   "record_type": "test_case",
+   "title": "Missing factory mapping",
+   "fields": {
+    "Scenario": "Missing factory mapping",
+    "Expected result": "PPLA không được tự dùng như F+8 digits"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L665",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "PPLA không được tự dùng như F+8 digits"
+  },
+  {
+   "record_id": "TC-15",
+   "record_type": "test_case",
+   "title": "Changed revision",
+   "fields": {
+    "Scenario": "Changed revision",
+    "Expected result": "Sửa source/quantity/print sau approve → approval invalid, no dispatch"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L666",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Sửa source/quantity/print sau approve → approval invalid, no dispatch"
+  },
+  {
+   "record_id": "TC-16",
+   "record_type": "test_case",
+   "title": "Duplicate import vs order",
+   "fields": {
+    "Scenario": "Duplicate import vs order",
+    "Expected result": "Import file 2 lần nhận diện revision; không tạo thêm commercial order"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L667",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Import file 2 lần nhận diện revision; không tạo thêm commercial order"
+  },
+  {
+   "record_id": "TC-17",
+   "record_type": "test_case",
+   "title": "AD accepted/rejected sandbox",
+   "fields": {
+    "Scenario": "AD accepted/rejected sandbox",
+    "Expected result": "Nhận correct acknowledgement/reference; accepted khác transport success"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L668",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Nhận correct acknowledgement/reference; accepted khác transport success"
+  },
+  {
+   "record_id": "TC-18",
+   "record_type": "test_case",
+   "title": "Timeout after sending (WS2)",
+   "fields": {
+    "Scenario": "Timeout after sending (WS2)",
+    "Expected result": "State UNKNOWN, query/reconcile trước retry; không duplicate"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L669",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "State UNKNOWN, query/reconcile trước retry; không duplicate"
+  },
+  {
+   "record_id": "TC-19",
+   "record_type": "test_case",
+   "title": "AD accept but WFX writeback failure (WS2)",
+   "fields": {
+    "Scenario": "AD accept but WFX writeback failure (WS2)",
+    "Expected result": "Record AD acceptance, raise exception; retry writeback riêng"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L670",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "Record AD acceptance, raise exception; retry writeback riêng"
+  },
+  {
+   "record_id": "TC-20",
+   "record_type": "test_case",
+   "title": "Unauthorized access",
+   "fields": {
+    "Scenario": "Unauthorized access",
+    "Expected result": "User không có quyền release không thể gửi; audit event available"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.1 Dataset-based tests",
+   "source_reference": "L671",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "expected": "User không có quyền release không thể gửi; audit event available"
+  },
+  {
+   "record_id": "Q01",
+   "record_type": "question",
+   "title": "Khi nhận email PLHT, chị đặt hàng từ đâu trước?",
+   "fields": {
+    "Câu hỏi": "Khi nhận email PLHT, chị đặt hàng từ đâu trước?",
+    "Multiple choices": "A WFX; B AD portal; C Excel/email AD; D kết hợp",
+    "Owner": "PUR",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L703",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "PUR",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q02",
+   "record_type": "question",
+   "title": "File CMS nào là bản được phép dùng để đặt?",
+   "fields": {
+    "Câu hỏi": "File CMS nào là bản được phép dùng để đặt?",
+    "Multiple choices": "A PCMS; B CMS; C CMS 11.09; D bản khác đã duyệt",
+    "Owner": "MER/PUR",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L704",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "MER/PUR",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q03",
+   "record_type": "question",
+   "title": "Đặt theo cả PID hay từng LOT/OC?",
+   "fields": {
+    "Câu hỏi": "Đặt theo cả PID hay từng LOT/OC?",
+    "Multiple choices": "A Cả PID; B LOT; C OC; D từng Indent",
+    "Owner": "PUR",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L705",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "PUR",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q04",
+   "record_type": "question",
+   "title": "D14 và D21 trong email chia quantity như thế nào?",
+   "fields": {
+    "Câu hỏi": "D14 và D21 trong email chia quantity như thế nào?",
+    "Multiple choices": "A Theo WFX; B CMS khác; C file mapping; D thủ công",
+    "Owner": "MER/PUR",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L706",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "MER/PUR",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q05",
+   "record_type": "question",
+   "title": "Ký hiệu OC `->8`/`->9` có nghĩa gì?",
+   "fields": {
+    "Câu hỏi": "Ký hiệu OC `->8`/`->9` có nghĩa gì?",
+    "Multiple choices": "A Dải OC; B revision; C ký hiệu nội bộ khác",
+    "Owner": "MER/PUR",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L707",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "MER/PUR",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q06",
+   "record_type": "question",
+   "title": "Mỗi garment dùng bao nhiêu PLHT?",
+   "fields": {
+    "Câu hỏi": "Mỗi garment dùng bao nhiêu PLHT?",
+    "Multiple choices": "A 1 cái/loại; B theo BOM; C tùy size/type; D theo AD",
+    "Owner": "MER/PUR",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L708",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "MER/PUR",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q07",
+   "record_type": "question",
+   "title": "Có cộng hao hụt hoặc MOQ không?",
+   "fields": {
+    "Câu hỏi": "Có cộng hao hụt hoặc MOQ không?",
+    "Multiple choices": "A Không; B % cố định; C theo mã; D AD pack/MOQ",
+    "Owner": "PUR/AD",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L709",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "PUR/AD",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q08",
+   "record_type": "question",
+   "title": "Copy 5 refer to TPP lấy từ đâu?",
+   "fields": {
+    "Câu hỏi": "Copy 5 refer to TPP lấy từ đâu?",
+    "Multiple choices": "A TPP file; B WFX; C approved artwork; D MER nhập",
+    "Owner": "MER",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L710",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "MER",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q09",
+   "record_type": "question",
+   "title": "RFID size ngoài 2–16 cần gì?",
+   "fields": {
+    "Câu hỏi": "RFID size ngoài 2–16 cần gì?",
+    "Multiple choices": "A Vẫn đặt blank retail; B không đặt; C rule khác",
+    "Owner": "MER/AD",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L711",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "MER/AD",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q10",
+   "record_type": "question",
+   "title": "AD có form riêng Matchbook/RFID không?",
+   "fields": {
+    "Câu hỏi": "AD có form riêng Matchbook/RFID không?",
+    "Multiple choices": "A Riêng từng loại; B chung form; C portal schema; D khác",
+    "Owner": "AD",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L712",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "AD",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q11",
+   "record_type": "question",
+   "title": "Một file/order có thể chứa gì?",
+   "fields": {
+    "Câu hỏi": "Một file/order có thể chứa gì?",
+    "Multiple choices": "A Một PID; B nhiều PID; C một product code; D nhiều product code",
+    "Owner": "AD",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L713",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "AD",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q12",
+   "record_type": "question",
+   "title": "Ngày dùng để đặt ship date là gì?",
+   "fields": {
+    "Câu hỏi": "Ngày dùng để đặt ship date là gì?",
+    "Multiple choices": "A Đồng bộ PLHT trừ lead time; B FRD; C ngày user chọn; D AD xác nhận",
+    "Owner": "PUR/AD",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L714",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "PUR/AD",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q13",
+   "record_type": "question",
+   "title": "P.O.# và ship-to/bill-to lấy từ đâu?",
+   "fields": {
+    "Câu hỏi": "P.O.# và ship-to/bill-to lấy từ đâu?",
+    "Multiple choices": "A WFX; B master; C email; D nhập tay",
+    "Owner": "PUR/WFX",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L715",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "PUR/WFX",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q14",
+   "record_type": "question",
+   "title": "Ai kiểm tra và duyệt trước khi gửi?",
+   "fields": {
+    "Câu hỏi": "Ai kiểm tra và duyệt trước khi gửi?",
+    "Multiple choices": "A MER; B PUR; C quản lý; D kết hợp",
+    "Owner": "PPJ",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L716",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "PPJ",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q15",
+   "record_type": "question",
+   "title": "AD có hỗ trợ import file nhiều dòng?",
+   "fields": {
+    "Câu hỏi": "AD có hỗ trợ import file nhiều dòng?",
+    "Multiple choices": "A Excel; B CSV; C portal upload; D không",
+    "Owner": "AD",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L717",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "AD",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q16",
+   "record_type": "question",
+   "title": "AD nhận đơn tự động từ ERP khách chưa?",
+   "fields": {
+    "Câu hỏi": "AD nhận đơn tự động từ ERP khách chưa?",
+    "Multiple choices": "A API; B EDI; C file exchange; D chưa/chưa rõ",
+    "Owner": "AD IT",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L718",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "AD IT",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q17",
+   "record_type": "question",
+   "title": "AD trả gì sau khi nhận PO?",
+   "fields": {
+    "Câu hỏi": "AD trả gì sau khi nhận PO?",
+    "Multiple choices": "A Order ID; B accepted/rejected; C email; D portal status",
+    "Owner": "AD",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L719",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "AD",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q18",
+   "record_type": "question",
+   "title": "WFX có thể lấy PO approved và nhận AD reference?",
+   "fields": {
+    "Câu hỏi": "WFX có thể lấy PO approved và nhận AD reference?",
+    "Multiple choices": "A API; B export/import; C custom integration; D chưa rõ",
+    "Owner": "WFX",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L720",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "WFX",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q19",
+   "record_type": "question",
+   "title": "Nếu đặt trùng hoặc sai quantity xử lý ra sao?",
+   "fields": {
+    "Câu hỏi": "Nếu đặt trùng hoặc sai quantity xử lý ra sao?",
+    "Multiple choices": "A Chặn tự động; B CS xử lý; C PPJ đối chiếu; D khác",
+    "Owner": "AD/PUR",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L721",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "AD/PUR",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q20",
+   "record_type": "question",
+   "title": "Khi CMS/PO thay đổi sau khi gửi?",
+   "fields": {
+    "Câu hỏi": "Khi CMS/PO thay đổi sau khi gửi?",
+    "Multiple choices": "A Sửa portal; B gửi revision; C cancel/reorder; D CS xử lý",
+    "Owner": "PUR/AD",
+    "Priority": "P1"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L722",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "PUR/AD",
+   "priority": "P1"
+  },
+  {
+   "record_id": "Q21",
+   "record_type": "question",
+   "title": "Có thể thử bằng môi trường nào?",
+   "fields": {
+    "Câu hỏi": "Có thể thử bằng môi trường nào?",
+    "Multiple choices": "A Sandbox; B sample offline; C controlled pilot; D chưa rõ",
+    "Owner": "AD/WFX IT",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L723",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "AD/WFX IT",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q22",
+   "record_type": "question",
+   "title": "Ai hỗ trợ kỹ thuật và chi phí ra sao?",
+   "fields": {
+    "Câu hỏi": "Ai hỗ trợ kỹ thuật và chi phí ra sao?",
+    "Multiple choices": "A Local IT; B Regional/global; C partner; D cần đánh giá",
+    "Owner": "AD/WFX",
+    "Priority": "P0"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L724",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "AD/WFX",
+   "priority": "P0"
+  },
+  {
+   "record_id": "Q23",
+   "record_type": "question",
+   "title": "Một đơn mất bao lâu để chuẩn bị và gửi?",
+   "fields": {
+    "Câu hỏi": "Một đơn mất bao lâu để chuẩn bị và gửi?",
+    "Multiple choices": "A <5 phút; B 5–15; C 15–30; D >30 (đo thực tế bổ sung)",
+    "Owner": "PUR",
+    "Priority": "P1"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L725",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "PUR",
+   "priority": "P1"
+  },
+  {
+   "record_id": "Q24",
+   "record_type": "question",
+   "title": "Phát sinh lỗi/rework chủ yếu ở đâu?",
+   "fields": {
+    "Câu hỏi": "Phát sinh lỗi/rework chủ yếu ở đâu?",
+    "Multiple choices": "A Qty; B mã/size; C print content; D PO/ship date; E khác",
+    "Owner": "PUR/MER",
+    "Priority": "P1"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời",
+   "source_reference": "L726",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "owner": "PUR/MER",
+   "priority": "P1"
+  },
+  {
+   "record_id": "RISK-SRC-01",
+   "record_type": "risk",
+   "title": "Template hiện tại không phù hợp Matchbook/RFID",
+   "fields": {
+    "Risk": "Template hiện tại không phù hợp Matchbook/RFID",
+    "Impact": "Sai nội dung, vendor reject",
+    "Mitigation": "AD xác nhận đúng schema và completed sample",
+    "Status": "P0 OPEN"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 21. Risk Register",
+   "source_reference": "L772",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "DERIVED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "RISK-SRC-02",
+   "record_type": "risk",
+   "title": "Quantity basis sai",
+   "fields": {
+    "Risk": "Quantity basis sai",
+    "Impact": "Over/under-order",
+    "Mitigation": "Approved basis + version-specific allocation + reconciliation",
+    "Status": "P0 OPEN"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 21. Risk Register",
+   "source_reference": "L773",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "DERIVED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "RISK-SRC-03",
+   "record_type": "risk",
+   "title": "Nhân đôi khi mapping D14/D21",
+   "fields": {
+    "Risk": "Nhân đôi khi mapping D14/D21",
+    "Impact": "Over-order",
+    "Mitigation": "Allocation bridge; hold ambiguous match",
+    "Status": "P0 OPEN"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 21. Risk Register",
+   "source_reference": "L774",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "DERIVED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "RISK-SRC-04",
+   "record_type": "risk",
+   "title": "Thiếu TPP/print content",
+   "fields": {
+    "Risk": "Thiếu TPP/print content",
+    "Impact": "Sai sản phẩm in",
+    "Mitigation": "Mandatory review; no inferred content",
+    "Status": "P0 OPEN"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 21. Risk Register",
+   "source_reference": "L775",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "DERIVED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "RISK-SRC-05",
+   "record_type": "risk",
+   "title": "API không hỗ trợ account/product/region",
+   "fields": {
+    "Risk": "API không hỗ trợ account/product/region",
+    "Impact": "Không đạt full integration",
+    "Mitigation": "WS1 độc lập; evaluate official file/EDI",
+    "Status": "P0 OPEN"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 21. Risk Register",
+   "source_reference": "L776",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "DERIVED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "RISK-SRC-06",
+   "record_type": "risk",
+   "title": "WFX không cho writeback",
+   "fields": {
+    "Risk": "WFX không cho writeback",
+    "Impact": "Trạng thái phân mảnh",
+    "Mitigation": "External reference tracking; supported import nếu có",
+    "Status": "OPEN"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 21. Risk Register",
+   "source_reference": "L777",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "DERIVED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "RISK-SRC-07",
+   "record_type": "risk",
+   "title": "AD response ambiguity/duplicate",
+   "fields": {
+    "Risk": "AD response ambiguity/duplicate",
+    "Impact": "Đơn thật trùng",
+    "Mitigation": "Idempotency, status query, manual reconciliation",
+    "Status": "OPEN"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 21. Risk Register",
+   "source_reference": "L778",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "DERIVED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "RISK-SRC-08",
+   "record_type": "risk",
+   "title": "Template version thay đổi",
+   "fields": {
+    "Risk": "Template version thay đổi",
+    "Impact": "Export lỗi",
+    "Mitigation": "Registry, version pinning, regression tests",
+    "Status": "OPEN"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 21. Risk Register",
+   "source_reference": "L779",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "DERIVED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "RISK-SRC-09",
+   "record_type": "risk",
+   "title": "Dữ liệu confidential bị chia sẻ ngoài quyền",
+   "fields": {
+    "Risk": "Dữ liệu confidential bị chia sẻ ngoài quyền",
+    "Impact": "Compliance issue",
+    "Mitigation": "Access control, retention, authorized recipients",
+    "Status": "OPEN"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 21. Risk Register",
+   "source_reference": "L780",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "DERIVED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "RISK-SRC-10",
+   "record_type": "risk",
+   "title": "Quy trình phê duyệt không rõ",
+   "fields": {
+    "Risk": "Quy trình phê duyệt không rõ",
+    "Impact": "Unauthorized order",
+    "Mitigation": "Role matrix và signed release policy",
+    "Status": "OPEN"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 21. Risk Register",
+   "source_reference": "L781",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "DERIVED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED"
+  },
+  {
+   "record_id": "D01",
+   "record_type": "decision",
+   "title": "Mục tiêu giảm nhập lại giữa WFX và AD",
+   "fields": {
+    "Decision / gap": "Mục tiêu giảm nhập lại giữa WFX và AD",
+    "Status": "USER-CONFIRMED OBJECTIVE",
+    "Proposed next action": "Giữ nguyên scope chính"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 22. Decision Log & Open Questions",
+   "source_reference": "L787",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "USER-CONFIRMED OBJECTIVE"
+  },
+  {
+   "record_id": "D02",
+   "record_type": "decision",
+   "title": "Ưu tiên canonical order + Excel preparation trước production API",
+   "fields": {
+    "Decision / gap": "Ưu tiên canonical order + Excel preparation trước production API",
+    "Status": "PROPOSED",
+    "Proposed next action": "PPJ business/IT chốt sequencing"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 22. Decision Log & Open Questions",
+   "source_reference": "L788",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "PROPOSED"
+  },
+  {
+   "record_id": "D03",
+   "record_type": "decision",
+   "title": "WFX là authority PO; CMS approved version là authority garment qty",
+   "fields": {
+    "Decision / gap": "WFX là authority PO; CMS approved version là authority garment qty",
+    "Status": "PROPOSED",
+    "Proposed next action": "Xác nhận với owner"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 22. Decision Log & Open Questions",
+   "source_reference": "L789",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "PROPOSED"
+  },
+  {
+   "record_id": "D04",
+   "record_type": "decision",
+   "title": "Quantity basis T/U/V/Y và allocation group",
+   "fields": {
+    "Decision / gap": "Quantity basis T/U/V/Y và allocation group",
+    "Status": "OPEN P0",
+    "Proposed next action": "MER/PUR approve theo case"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 22. Decision Log & Open Questions",
+   "source_reference": "L790",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OPEN P0"
+  },
+  {
+   "record_id": "D05",
+   "record_type": "decision",
+   "title": "Mapping D14/D21, OC ranges, Indent, CPOF/LOT",
+   "fields": {
+    "Decision / gap": "Mapping D14/D21, OC ranges, Indent, CPOF/LOT",
+    "Status": "OPEN P0",
+    "Proposed next action": "Thu thập bridge thật"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 22. Decision Log & Open Questions",
+   "source_reference": "L791",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OPEN P0"
+  },
+  {
+   "record_id": "D06",
+   "record_type": "decision",
+   "title": "AD template riêng hai product codes",
+   "fields": {
+    "Decision / gap": "AD template riêng hai product codes",
+    "Status": "OPEN P0",
+    "Proposed next action": "AD cung cấp form/schema"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 22. Decision Log & Open Questions",
+   "source_reference": "L792",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OPEN P0"
+  },
+  {
+   "record_id": "D07",
+   "record_type": "decision",
+   "title": "Consumption/allowance/MOQ/UOM",
+   "fields": {
+    "Decision / gap": "Consumption/allowance/MOQ/UOM",
+    "Status": "OPEN P0",
+    "Proposed next action": "BOM + vendor rule approval"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 22. Decision Log & Open Questions",
+   "source_reference": "L793",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OPEN P0"
+  },
+  {
+   "record_id": "D08",
+   "record_type": "decision",
+   "title": "TPP và final printing specs",
+   "fields": {
+    "Decision / gap": "TPP và final printing specs",
+    "Status": "OPEN P0",
+    "Proposed next action": "MER/brand xác nhận"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 22. Decision Log & Open Questions",
+   "source_reference": "L794",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OPEN P0"
+  },
+  {
+   "record_id": "D09",
+   "record_type": "decision",
+   "title": "WFX PO data, approved trigger, AD writeback",
+   "fields": {
+    "Decision / gap": "WFX PO data, approved trigger, AD writeback",
+    "Status": "OPEN P0",
+    "Proposed next action": "Technical workshop"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 22. Decision Log & Open Questions",
+   "source_reference": "L795",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OPEN P0"
+  },
+  {
+   "record_id": "D10",
+   "record_type": "decision",
+   "title": "AD API/EDI, permission, sandbox, cost",
+   "fields": {
+    "Decision / gap": "AD API/EDI, permission, sandbox, cost",
+    "Status": "OPEN P0",
+    "Proposed next action": "Technical workshop"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 22. Decision Log & Open Questions",
+   "source_reference": "L796",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OPEN P0"
+  },
+  {
+   "record_id": "D11",
+   "record_type": "decision",
+   "title": "Dates, master, product grouping và approval roles",
+   "fields": {
+    "Decision / gap": "Dates, master, product grouping và approval roles",
+    "Status": "OPEN P0",
+    "Proposed next action": "Validate with users/vendor"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 22. Decision Log & Open Questions",
+   "source_reference": "L797",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OPEN P0"
+  },
+  {
+   "record_id": "D12",
+   "record_type": "decision",
+   "title": "Tool stack, project schedule, budget, SLA",
+   "fields": {
+    "Decision / gap": "Tool stack, project schedule, budget, SLA",
+    "Status": "OPEN",
+    "Proposed next action": "Estimate sau Gate A"
+   },
+   "source_path": "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md",
+   "source_section": "STATEMENT OF WORK (SOW) > 22. Decision Log & Open Questions",
+   "source_reference": "L798",
+   "source_hash": "68fa38df3a3244f00face3011a07de925065385dee5751516e470aada7a3647b",
+   "origin": "SOURCE_EXTRACTED",
+   "verification_status": "UNVERIFIED",
+   "approval_status": "NOT_APPROVED",
+   "status": "OPEN"
+  }
+ ],
+ "coverage": {
+  "03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md": {
+   "records_by_type": {
+    "business_rule": 20,
+    "decision": 12,
+    "functional_requirement": 19,
+    "non_functional_requirement": 9,
+    "question": 24,
+    "request_line": 4,
+    "risk": 10,
+    "source_reference": 4,
+    "source_rule": 9,
+    "test_case": 20,
+    "use_case": 5
+   },
+   "tables": 30,
+   "tables_with_records": 10,
+   "unresolved_tables": [
+    {
+     "section": "STATEMENT OF WORK (SOW) > 1. Executive Summary",
+     "line": 26,
+     "headers": [
+      "Workstream",
+      "Mục tiêu",
+      "Điều kiện triển khai",
+      "Trạng thái"
+     ],
+     "rows": 2,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 3. Business Context & problem statement > 3.2 Pain points cần khảo sát định lượng",
+     "line": 58,
+     "headers": [
+      "Pain point",
+      "Tác động có thể xảy ra",
+      "Evidence / trạng thái"
+     ],
+     "rows": 7,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 4. Phân tích yêu cầu đặt PLHT (SRC-01) > 4.1 Thông tin chung quan sát từ email",
+     "line": 82,
+     "headers": [
+      "Field",
+      "Giá trị"
+     ],
+     "rows": 7,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 4. Phân tích yêu cầu đặt PLHT (SRC-01) > 4.3 Product-specific instructions",
+     "line": 105,
+     "headers": [
+      "Thuộc tính",
+      "MATCHBOOK",
+      "RFID HANGTAG"
+     ],
+     "rows": 5,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 5. Phân tích CMS input (SRC-02) > 5.1 Workbook inventory",
+     "line": 130,
+     "headers": [
+      "Attribute",
+      "Block 1",
+      "Block 2"
+     ],
+     "rows": 15,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 5. Phân tích CMS input (SRC-02) > 5.2 Data dictionary — source columns",
+     "line": 152,
+     "headers": [
+      "Column",
+      "Field nguyên bản",
+      "Vai trò / xử lý đề xuất"
+     ],
+     "rows": 26,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 5. Phân tích CMS input (SRC-02) > 5.3 Quantity reconciliation (DERIVED)",
+     "line": 185,
+     "headers": [
+      "PID",
+      "PCMS (T)",
+      "CMS (U)",
+      "CMS 11.09 (V)",
+      "OTB total (Y)",
+      "V − U",
+      "V − T"
+     ],
+     "rows": 3,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 5. Phân tích CMS input (SRC-02) > 5.4 LOT allocation — tránh cộng hai nhóm",
+     "line": 195,
+     "headers": [
+      "PID",
+      "Nhóm allocation A quan sát",
+      "Tổng",
+      "Nhóm allocation B quan sát",
+      "Tổng"
+     ],
+     "rows": 2,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 5. Phân tích CMS input (SRC-02) > 5.5 Size/retail test vector",
+     "line": 213,
+     "headers": [
+      "PID",
+      "Qty garment candidate V",
+      "Size 2,4,6,8,10,12,14,16",
+      "Các size còn lại"
+     ],
+     "rows": 3,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 6. Phân tích AD order form (SRC-03) > 6.2 Target field inventory (form đã cung cấp)",
+     "line": 239,
+     "headers": [
+      "Field",
+      "Cell/range",
+      "Nguồn dự kiến",
+      "Trạng thái"
+     ],
+     "rows": 27,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 7. AS-IS / TO-BE > 7.3 Responsibility boundary",
+     "line": 328,
+     "headers": [
+      "Layer",
+      "Vai trò"
+     ],
+     "rows": 5,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 11. Logical Data Model & Source of Truth",
+     "line": 441,
+     "headers": [
+      "Object",
+      "Grain / logical key",
+      "Thuộc tính chính"
+     ],
+     "rows": 12,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 11. Logical Data Model & Source of Truth > 11.1 Source authority matrix (proposed, validate with owners)",
+     "line": 458,
+     "headers": [
+      "Data domain",
+      "Candidate authority",
+      "Control"
+     ],
+     "rows": 7,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 13. Integration Architecture & control boundaries",
+     "line": 566,
+     "headers": [
+      "Option",
+      "Fit",
+      "Decision condition"
+     ],
+     "rows": 5,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 13. Integration Architecture & control boundaries > 13.1 Integration contract checklist (TBD, không phải API spec)",
+     "line": 578,
+     "headers": [
+      "Capability",
+      "WFX",
+      "AD",
+      "Required evidence"
+     ],
+     "rows": 8,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 15. Exception Handling",
+     "line": 631,
+     "headers": [
+      "Exception",
+      "Detection",
+      "Action / owner đề xuất"
+     ],
+     "rows": 12,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 17. Stakeholder & RACI (proposed)",
+     "line": 685,
+     "headers": [
+      "Work item",
+      "Accountable (A)",
+      "Responsible (R)",
+      "Consulted (C)"
+     ],
+     "rows": 7,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 19. Delivery Roadmap & Deliverables",
+     "line": 741,
+     "headers": [
+      "Phase",
+      "Work",
+      "Deliverable / exit gate"
+     ],
+     "rows": 6,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 20. KPI & Benefits Measurement",
+     "line": 754,
+     "headers": [
+      "KPI",
+      "Definition",
+      "Baseline / target"
+     ],
+     "rows": 9,
+     "records": 0
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 23. Immediate Next Actions",
+     "line": 802,
+     "headers": [
+      "Action",
+      "Proposed owner",
+      "Required outcome"
+     ],
+     "rows": 7,
+     "records": 0
+    }
+   ],
+   "sections_without_records": [
+    {
+     "section": "STATEMENT OF WORK (SOW)",
+     "line": 11
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > PPJ × Avery Dennison — PLHT Order Automation & B2B Integration",
+     "line": 12
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 3. Business Context & problem statement",
+     "line": 46
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 3. Business Context & problem statement > 3.1 Nhu cầu nghiệp vụ",
+     "line": 48
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 3. Business Context & problem statement > 3.3 Business outcomes",
+     "line": 68
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 4. Phân tích yêu cầu đặt PLHT (SRC-01)",
+     "line": 76
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 5. Phân tích CMS input (SRC-02)",
+     "line": 124
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 6. Phân tích AD order form (SRC-03)",
+     "line": 221
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 6. Phân tích AD order form (SRC-03) > 6.1 Workbook inventory & template gap",
+     "line": 223
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 7. AS-IS / TO-BE",
+     "line": 287
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 7. AS-IS / TO-BE > 7.1 AS-IS — observed vs inferred",
+     "line": 289
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 7. AS-IS / TO-BE > 7.2 TO-BE — proposed target flow",
+     "line": 303
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 8. Scope of Work",
+     "line": 336
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 8. Scope of Work > WS1 — Document & Order Preparation Automation (ưu tiên)",
+     "line": 338
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 8. Scope of Work > WS2 — B2B Integration Discovery & POC (conditional)",
+     "line": 353
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue > 10.1 Quantity calculation framework (chưa phê duyệt)",
+     "line": 416
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 10. Business Rules Catalogue > 10.2 Grouping & allocation",
+     "line": 427
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 11. Logical Data Model & Source of Truth > 11.2 Example normalized record (draft only)",
+     "line": 468
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 12. User Journey & Use Cases",
+     "line": 503
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 13. Integration Architecture & control boundaries > 13.2 Proposed state machine",
+     "line": 589
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria",
+     "line": 646
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 16. Test Plan & Acceptance Criteria > 16.2 Acceptance gates",
+     "line": 673
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 18. Discovery questionnaire — câu hỏi ngắn, dễ trả lời > Evidence cần xin trong workshop",
+     "line": 728
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 24. Collaboration brief (English — for discussion with AD)",
+     "line": 812
+    },
+    {
+     "section": "STATEMENT OF WORK (SOW) > 25. Final scope position",
+     "line": 820
+    }
+   ],
+   "duplicate_ids": []
+  }
+ },
+ "conflicts": [],
+ "facts_hash": "bc43eb1850d2d1367329489d6de38352a0b688d5137a66cfdad3f36ae23c85a5",
+ "built_at": "2026-12-02T19:14:24"
+}

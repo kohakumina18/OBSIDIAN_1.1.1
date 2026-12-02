@@ -13,7 +13,7 @@ import tempfile
 from datetime import date, datetime
 from pathlib import Path
 
-from sync_ppj_project_boards import load_local_tasks, merge_preserved_nodes
+from sync_ppj_project_boards import compact_warnings, load_local_tasks, merge_preserved_nodes
 from upgrade_ppj_project_workspaces import (
     COMMAND_CENTER,
     LEDGER_PATH,
@@ -266,13 +266,13 @@ def main() -> int:
         read_text(REGISTRY_PATH),
         "<!-- PPJ_PROJECT_WORKSPACE_REGISTRY_START -->",
         "<!-- PPJ_PROJECT_WORKSPACE_REGISTRY_END -->",
-        registry_workspace_block(all_projects),
+        registry_workspace_block(all_projects, read_text(REGISTRY_PATH)),
     )
     command_content = replace_managed_block(
         read_text(COMMAND_CENTER),
         "<!-- PPJ_PROJECT_WORKSPACES_START -->",
         "<!-- PPJ_PROJECT_WORKSPACES_END -->",
-        command_center_workspace_block(all_projects),
+        command_center_workspace_block(all_projects, read_text(COMMAND_CENTER)),
     )
     ledger_row = (
         f"| {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} | {target.code} | task_created | "
@@ -298,7 +298,7 @@ def main() -> int:
     print(f"Task created: {task_path.relative_to(VAULT_ROOT)}")
     print("Project board and governance summaries synchronized atomically.")
     print(f"Backup: {backup_root.relative_to(VAULT_ROOT)}")
-    for warning in unique(warnings + discovery_warnings):
+    for warning in compact_warnings(unique(warnings + discovery_warnings)):
         print(f"Warning: {warning}")
     return 0
 
