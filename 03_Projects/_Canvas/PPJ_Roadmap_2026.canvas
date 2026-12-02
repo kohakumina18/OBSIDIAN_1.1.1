@@ -21,7 +21,7 @@
     {
       "id": "road-2",
       "type": "text",
-      "text": "## INTERNAL DEVELOPMENT / ANALYSIS\n\n- MER_MarketIntelligence_v1.1.0 | Active Intelligence | Active | Market and customer intelligence delivery\n- PUR_HMLabelProcessing_v1.0.0 | On Hold | On Hold | Business priority paused",
+      "text": "## INTERNAL DEVELOPMENT / ANALYSIS\n\n- MER_MarketIntelligence_v1.1.0 | Active Intelligence | Active | Market and customer intelligence delivery\n- PUR_HMLabelProcessing_v1.0.0 | On Hold | On Hold | Business priority paused\n- PUR_AveryOrderAutomation_v1.0.0 | Analysis | Active | Discovery only (Gate A pending); no committed delivery date",
       "x": 1320,
       "y": 0,
       "width": 600,

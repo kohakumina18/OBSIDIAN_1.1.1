@@ -230,4 +230,5 @@ last_verified: 2026-09-18
 | [[PROD.COWASH|WASH_COWASH_v2.0.0]] | [[PENDING]] | [[PROD.COWASH/00_Project_Home|Workspace]] | [[PROD.COWASH/Project_Executive_Board|Board]] | 1 | 1 | 2026-11-12 |
 | [[WASH.SAMPLING.MANAGEMENT.PORTAL.v1.1|WASH_SamplingManagement_v1.1.0]] | ANALYSIS | [[WASH.SAMPLING.MANAGEMENT.PORTAL.v1.1/00_Project_Home|Workspace]] | [[WASH.SAMPLING.MANAGEMENT.PORTAL.v1.1/Project_Executive_Board|Board]] | 2 | 0 | 2026-11-12 |
 | [[WH_AWBExtraction_v1.1.0|WH_AWBExtraction_v1.1.0]] | Active Development | [[WH_AWBExtraction_v1.1.0/00_Project_Home|Workspace]] | [[WH_AWBExtraction_v1.1.0/Project_Executive_Board|Board]] | 5 | 0 | 2026-11-12 |
+| [[PUR_AveryOrderAutomation_v1.0.0|PUR_AveryOrderAutomation_v1.0.0]] | Analysis | [[PUR_AveryOrderAutomation_v1.0.0/00_Project_Home|Workspace]] | [[PUR_AveryOrderAutomation_v1.0.0/Project_Executive_Board|Board]] | 17 | 0 | 2026-12-02 |
 <!-- PPJ_PROJECT_WORKSPACES_END -->

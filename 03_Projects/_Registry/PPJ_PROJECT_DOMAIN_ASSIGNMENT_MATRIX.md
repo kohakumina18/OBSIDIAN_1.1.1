@@ -38,6 +38,7 @@ Source event: `PPJ-PORTFOLIO-SNAPSHOT-20260918`. This overlay supersedes older c
 | EXT_AcademicCollaboration_v1.1.0 | External Collaboration | EXTERNAL DEVELOPMENT | DESIGN | Active / Problem Framing | External Collaboration | Registered | 2026-09-18 |
 | PPJxDệt_Phú_Thọ | External Collaboration | EXTERNAL DEVELOPMENT | ANALYSIS | Analysis | Active | Registered | 2026-11-12 |
 | MER_ShippingOperationsAutomation_v1.0.0 | Merchandising | INTERNAL DEVELOPMENT | BACKLOG | Backlog | Pending Decision | Registered | 2026-12-02 |
+| PUR_AveryOrderAutomation_v1.0.0 | Sourcing / Purchasing | INTERNAL DEVELOPMENT | ANALYSIS | Analysis | Active | Registered | 2026-12-02 |
 | WASH_COWASH_v2.0.0 | Production + Wash | EXTERNAL DEVELOPMENT | ANALYSIS | On Hold | External Collaboration | Registered | 2026-09-18 |
 | PUR_HMLabelProcessing_v1.0.0 | Sourcing / Purchasing | INTERNAL DEVELOPMENT | ANALYSIS | On Hold | On Hold | Registered | 2026-09-18 |
 | ACC_InventoryReport_v1.0.0 | Finance / Accounting | INTERNAL DEVELOPMENT | CLOSED | Closed | Closed | Registered | 2026-09-18 |
@@ -111,6 +112,7 @@ Last updated: 2026-07-13
 | PPJ.GLPI.Helpdesk.AI.Chatbot.v1.0 | INTERNAL DEVELOPMENT | GO-LIVE / PRODUCTION / SUPPORT | Maintenance | Support | IT helpdesk maintenance |  |
 | PPJxDệt_Phú_Thọ | EXTERNAL DEVELOPMENT | ANALYSIS | Analysis | Active | Assign process owners and collect evidence; BRD / ERP fit-gap authorization remains pending | 2026-11-12 |
 | MER_ShippingOperationsAutomation_v1.0.0 | INTERNAL DEVELOPMENT | BACKLOG | Backlog | Pending Decision | Business discovery: owners, source files and definitions pending | 2026-12-02 |
+| PUR_AveryOrderAutomation_v1.0.0 | INTERNAL DEVELOPMENT | ANALYSIS | Analysis | Active | Gate A - Discovery: order walkthrough, quantity basis, allocation, Avery product templates, TPP and owner pending | 2026-12-02 |
 | PPJxNUNOX.ScanTrial | EXTERNAL DEVELOPMENT | ANALYSIS | Partnership / Digital Library Evaluation | External Collaboration | Working-session outcome unconfirmed |  |
 | PPJxStratova.AI | EXTERNAL DEVELOPMENT | CLOSED | Closed | Closed | Historical record; current Stratova PoC negotiation tracked as DISCOVERY_PatternGenerationPoC |  |
 | PROD_HangingLineIoT_v1.0.0 | INTERNAL DEVELOPMENT | DEVELOPMENT | Development | Active | Source and KPI reconciliation |  |

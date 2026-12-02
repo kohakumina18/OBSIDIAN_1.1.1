@@ -1,7 +1,5 @@
 [
   "calendar",
-  "dataview",
-  "templater-obsidian",
   "advanced-canvas",
   "excalidraw-extras",
   "ink",
@@ -11,8 +9,6 @@
   "ppj-canvas-focus",
   "draw-in-canvas",
   "mermaid-flow",
-  "chatting-with-ai",
-  "charted-roots",
   "obsidian-tasks-plugin",
   "obsidian-git",
   "realclaudian",

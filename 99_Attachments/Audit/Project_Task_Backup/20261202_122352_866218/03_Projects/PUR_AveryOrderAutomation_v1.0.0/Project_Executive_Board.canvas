@@ -1,0 +1,121 @@
+{
+  "nodes": [
+    {
+      "id": "ppj-board-metadata",
+      "type": "text",
+      "text": "PUR_AveryOrderAutomation_v1.0.0 — Executive Project Board\nBoard schema: PPJ_PROJECT_BOARD_V1",
+      "x": 0,
+      "y": -220,
+      "width": 760,
+      "height": 100,
+      "color": "6"
+    },
+    {
+      "id": "ppj-exec-summary",
+      "type": "text",
+      "text": "PUR_AveryOrderAutomation_v1.0.0\n\nDomain:\nPUR\n\nLifecycle:\nAnalysis\n\nProgress:\nNot Started\n\nGate:\nRegistration / Business Discovery\n\nOutcome:\nPrepare validated, traceable PLHT order packages for Avery Dennison from MER requests, CMS and verified WFX PO data (WS1), and assess an officially supported WFX-Avery order exchange (WS2); no unapproved order submission.\n\nTop Blocker:\nNeeds Confirmation\n\nNext Milestone:\nWalk through one complete PLHT ordering case and confirm quantity basis, allocation and Avery product templates\n\nLast Verified:\n2026-12-02",
+      "x": 0,
+      "y": -90,
+      "width": 760,
+      "height": 560,
+      "color": "4"
+    },
+    {
+      "id": "ppj-management-attention",
+      "type": "text",
+      "text": "KEY MANAGEMENT ATTENTION\n\nTop Risks\n- Scope, rules, data ownership and acceptance require confirmation.\n\nDecisions Needed\n- Confirm business rules, source of truth and delivery ownership.\n\nExternal Dependencies\n- PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md; KLG3MM & L03XPL - CMS.xlsx; Worksheet 1 in AVERY-PO 2026.xlsx; MER PLHT request email (image)",
+      "x": 810,
+      "y": -90,
+      "width": 500,
+      "height": 560,
+      "color": "1"
+    },
+    {
+      "id": "ppj-lane-f3e573404df4",
+      "type": "group",
+      "x": 0,
+      "y": 560,
+      "width": 300,
+      "height": 500,
+      "label": "BACKLOG",
+      "color": "1"
+    },
+    {
+      "id": "ppj-task-c20a20bffbc2",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-001_P0-01-Walk-through-one-complete-PLHT-ordering-case]]\n\nP0-01 Walk through one complete PLHT ordering case\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Recorded walkthrough from MER email to CMS, WFX PO, Avery form or portal and acknowledgement, listing every repeated entry step",
+      "x": 20,
+      "y": 630,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-task-7cfe1457c952",
+      "type": "text",
+      "text": "[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-002_P0-02-Confirm-approved-CMS-quantity-version]]\n\nP0-02 Confirm approved CMS quantity version\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Business owner names the approved quantity basis (PCMS, CMS, CMS 11.09 or other) for KLG3MM and L03XPL in writing",
+      "x": 20,
+      "y": 820,
+      "width": 260,
+      "height": 155
+    },
+    {
+      "id": "ppj-lane-8d767178b3a7",
+      "type": "group",
+      "x": 350,
+      "y": 560,
+      "width": 300,
+      "height": 500,
+      "label": "THIS WEEK",
+      "color": "2"
+    },
+    {
+      "id": "ppj-lane-bf81443bfcae",
+      "type": "group",
+      "x": 700,
+      "y": 560,
+      "width": 300,
+      "height": 500,
+      "label": "IN PROGRESS",
+      "color": "3"
+    },
+    {
+      "id": "ppj-lane-276d6ca3922f",
+      "type": "group",
+      "x": 1050,
+      "y": 560,
+      "width": 300,
+      "height": 500,
+      "label": "BLOCKED / WAITING",
+      "color": "4"
+    },
+    {
+      "id": "ppj-lane-a82db70f445e",
+      "type": "group",
+      "x": 1400,
+      "y": 560,
+      "width": 300,
+      "height": 500,
+      "label": "REVIEW / UAT",
+      "color": "5"
+    },
+    {
+      "id": "ppj-lane-e782e7728e49",
+      "type": "group",
+      "x": 1750,
+      "y": 560,
+      "width": 300,
+      "height": 500,
+      "label": "DONE",
+      "color": "6"
+    }
+  ],
+  "edges": [],
+  "metadata": {
+    "version": "1.0-1.0",
+    "frontmatter": {
+      "project": "PUR_AveryOrderAutomation_v1.0.0",
+      "board_type": "project_executive_kanban",
+      "last_verified": "2026-12-02"
+    }
+  }
+}

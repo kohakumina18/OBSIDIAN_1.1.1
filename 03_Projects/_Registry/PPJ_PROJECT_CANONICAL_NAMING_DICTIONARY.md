@@ -21,6 +21,7 @@ Source event: `PPJ-PORTFOLIO-SNAPSHOT-20260918`. This overlay supersedes older c
 | PROD_HangingLineIoT_v1.0.0 | PROD.IOT.CHuyenTreo.v1.0; PROD.IOT.CHuyenTreo_1; Chuyen treo ver1 | PROD.IOT.CHuyenTreo_1.md | PROD.IOT.CHuyenTreo_1 | Registered |
 | WH_AWBExtraction_v1.1.0 | Warehouse AWB OCR; WH.AWB.EXTRACTION; AWB-OCR-EMAILS | WH_AWBExtraction_v1.1.0.md | WH_AWBExtraction_v1.1.0 | Registered |
 | MER_ShippingOperationsAutomation_v1.0.0 | MER_Shipping_Operations_Automation_v1.0; MER.SHIPPING.OPERATIONS.AUTOMATION.v1.0; Merchandise Shipping Operations Automation | MER_ShippingOperationsAutomation_v1.0.0.md | MER_ShippingOperationsAutomation_v1.0.0 | Registered 2026-12-02 |
+| PUR_AveryOrderAutomation_v1.0.0 | PPJ_AVERY_ORDER_AUTOMATION; MER_AVERY_Order_Automation_v1.0; Avery Order Intelligence & B2B Integration; PPJ Avery Order Automation; WFX Avery Integration; Avery B2B Integration; PLHT Order Automation; CMS-to-AD Order Automation | PUR_AveryOrderAutomation_v1.0.0.md | PUR_AveryOrderAutomation_v1.0.0 | Registered 2026-12-02 |
 | HR_EmployeeDataPlatform_v1.1.0 | HR.SSPFD.Workflow.v1.1; HR.SS&PFD.v1.1 | HR.SS&PFD.v1.1.md | HR.SS&PFD.v1.1 | Registered |
 | SCP_SourcingChatbot_v2.3.0 | SCP.SOURCING.CHATBOT.v2.3 | SCP.SOURCING.CHATBOT.v2.3.md | SCP.SOURCING.CHATBOT.v2.3 | Registered |
 | FIN_InvoiceDownloader_v1.2.0 | PPJ.InvoiceDownloader.v1.2; PPJ.Invoice Downloader.v1.2; Invoice Downloader | PPJ.Invoice Downloader.v1.2.md | PPJ.Invoice Downloader.v1.2 | Registered |

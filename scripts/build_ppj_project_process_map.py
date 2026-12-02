@@ -188,6 +188,11 @@ PROCESS = {
         "Merchandise and XNK confirm definitions, recipients and approval before any automatic send; unknown recipient, UNCERTAIN delivery and unconfirmed plans go to human review.",
         "Proposed: correct documents, reminders, material alerts and monthly Shipping Plan delivered once with an audit trail; currently business discovery only.",
     ),
+    "PUR_AveryOrderAutomation_v1.0.0": (
+        "MER PLHT request + CMS size-level workbook + verified WFX PO -> parse and normalize (keep DPCI, size 00, raw OC) -> approved quantity version and OC / Indent allocation -> product rules and print fields (RFID retail by size, Matchbook copies, TPP) -> validation and reconciliation -> human approval -> approved Avery template or authorized API / EDI (conditional) -> acknowledgement and WFX reconciliation",
+        "MER and PUR approve quantity basis, allocation and print content; an authorized releaser approves the exact payload; Avery and WFX must confirm templates and any integration before use.",
+        "Proposed: validated, traceable PLHT order package and, if authorized, WFX-Avery order exchange; currently discovery only - templates, quantity rules and vendor capability unconfirmed.",
+    ),
     "WASH_COWASH_v2.0.0": (
         "Wash operations + machine/output data -> capture -> standardize -> KPI/delay/rework calculation -> dashboard -> owner review -> operational action",
         "Wash/Production owners must confirm source, KPI, access and technical direction.",
