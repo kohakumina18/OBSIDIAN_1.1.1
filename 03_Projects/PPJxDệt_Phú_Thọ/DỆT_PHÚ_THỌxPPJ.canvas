@@ -413,39 +413,6 @@
 			"height":13140
 		},
 		{
-			"id":"536674b60001196b",
-			"type":"text",
-			"text":"FAST REACT\n\t- PLANNING \n\t- NHẬP OUTPUT (CÓ THỂ GHI NHẬN SẢN LƯỢNG - FIT VỚI DEMO)",
-			"styleAttributes":{},
-			"x":5841,
-			"y":-3880,
-			"width":202,
-			"height":250,
-			"color":"3"
-		},
-		{
-			"id":"8c144ba30bd93472",
-			"type":"text",
-			"text":"MIXBALE",
-			"styleAttributes":{},
-			"x":5780,
-			"y":-3540,
-			"width":122,
-			"height":70,
-			"color":"1"
-		},
-		{
-			"id":"40bf8a36908341cf",
-			"type":"text",
-			"text":"IED\n\t- GHI NHẬN QUY TRÌNH - CHI PHÍ SX\n\t- (TỪ ROSY -> IED )",
-			"styleAttributes":{},
-			"x":5545,
-			"y":-4280,
-			"width":142,
-			"height":205,
-			"color":"1"
-		},
-		{
 			"id":"4e75bfbdb5f1e999",
 			"type":"text",
 			"text":"CMS NHÂN SỰ\n-CHẤM CÔNG",
@@ -476,7 +443,40 @@
 			"width":1340,
 			"height":575
 		},
-		{"id":"fc913c320957d06b","type":"file","file":"Det_Phu_Tho_PERP_Project_Rebaseline_V4.0_20261201.md","x":10420,"y":-4160,"width":1300,"height":9880}
+		{"id":"fc913c320957d06b","type":"file","file":"Det_Phu_Tho_PERP_Project_Rebaseline_V4.0_20261201.md","x":10420,"y":-4160,"width":1300,"height":9880},
+		{
+			"id":"40bf8a36908341cf",
+			"type":"text",
+			"text":"IED\n\t- GHI NHẬN QUY TRÌNH - CHI PHÍ SX\n\t- (TỪ ROSY -> IED )",
+			"styleAttributes":{},
+			"x":5564,
+			"y":-4279,
+			"width":142,
+			"height":205,
+			"color":"1"
+		},
+		{
+			"id":"536674b60001196b",
+			"type":"text",
+			"text":"FAST REACT\n\t- PLANNING \n\t- NHẬP OUTPUT (CÓ THỂ GHI NHẬN SẢN LƯỢNG - FIT VỚI DEMO)",
+			"styleAttributes":{},
+			"x":5902,
+			"y":-3880,
+			"width":202,
+			"height":250,
+			"color":"3"
+		},
+		{
+			"id":"8c144ba30bd93472",
+			"type":"text",
+			"text":"MIXBALE",
+			"styleAttributes":{},
+			"x":5902,
+			"y":-3540,
+			"width":122,
+			"height":70,
+			"color":"1"
+		}
 	],
 	"edges":[
 		{
