@@ -615,12 +615,45 @@
 		{
 			"id":"d0ce3e8d8cd4266c",
 			"type":"text",
-			"text":"02.12.2026\n\n- FOLLOW UP GDI\n- ~~FOLLOW UP MATERIAL ALLOC~~\n- ~~FOLLOW UP EXPENSE INVOICE~~\n- ~~FOLLOW UP GRN-SI~~\n- FOLLOW UP WS2 FIN AI \n\t- ACCUMULATE ALL DETAILS \n- FOLLOW UP WASH AGENT\n- FOLLOW UP ERP DET PHU THO\n\t- update on details and name \n- ~~FOLLOW UP LABEL-MANU~~\n- FOLLOW UP AISC.UIT\n- \n\t\n",
+			"text":"02.12.2026\n\n- ~~FOLLOW UP GDI~~\n- ~~FOLLOW UP MATERIAL ALLOC~~\n- ~~FOLLOW UP EXPENSE INVOICE~~\n- ~~FOLLOW UP GRN-SI~~\n- FOLLOW UP WS2 FIN AI \n\t- ACCUMULATE ALL 2026 OC DETAILS \n- FOLLOW UP WASH AGENT\n\t- EXTENSION AD DON FOR COPYING\n- FOLLOW UP ERP DET PHU THO\n\t- update on details and name \n- ~~FOLLOW UP LABEL-MANU~~\n- FOLLOW UP AISC.UIT\n- \n\t\n",
 			"styleAttributes":{},
 			"x":2440,
 			"y":61940,
 			"width":460,
-			"height":520
+			"height":520,
+			"color":"5"
+		},
+		{
+			"id":"fa7840d79021d778",
+			"type":"text",
+			"text":"T.OC: NGÀY TẠO OC - 7",
+			"styleAttributes":{},
+			"x":3400,
+			"y":61760,
+			"width":260,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"81820a8899f6be7d",
+			"type":"text",
+			"text":"T.C2 - COSTING - ngày 10\n- ACCEPTED \n- \"> T.OC\" ",
+			"styleAttributes":{},
+			"x":3530,
+			"y":61920,
+			"width":260,
+			"height":140
+		},
+		{
+			"id":"280065f259eb1ae4",
+			"type":"text",
+			"text":"T.C1 - COSTING - ngày 5\n- ACCEPTED \n- \"< T.OC - 5\"",
+			"styleAttributes":{},
+			"x":3270,
+			"y":61520,
+			"width":260,
+			"height":140,
+			"color":"4"
 		}
 	],
 	"edges":[
@@ -1114,6 +1147,29 @@
 			"fromSide":"bottom",
 			"toNode":"d0ce3e8d8cd4266c",
 			"toSide":"top"
+		},
+		{
+			"id":"a2e72dc8901bb45e",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromFloating":false,
+			"fromNode":"280065f259eb1ae4",
+			"fromSide":"bottom",
+			"toNode":"fa7840d79021d778",
+			"toSide":"top",
+			"color":"4",
+			"label":"YUPPP"
+		},
+		{
+			"id":"b2068c1f3fdbef2c",
+			"styleAttributes":{"path":"long-dashed"},
+			"toFloating":false,
+			"fromNode":"81820a8899f6be7d",
+			"fromSide":"top",
+			"toNode":"fa7840d79021d778",
+			"toSide":"bottom",
+			"color":"1",
+			"label":"NOPE"
 		}
 	],
 	"metadata":{
