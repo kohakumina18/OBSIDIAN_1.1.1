@@ -6,8 +6,6 @@
 		{"id":"ppj-lane-276d6ca3922f","type":"group","x":1050,"y":560,"width":300,"height":500,"color":"4","label":"BLOCKED / WAITING"},
 		{"id":"ppj-lane-a82db70f445e","type":"group","x":1400,"y":560,"width":300,"height":500,"color":"5","label":"REVIEW / UAT"},
 		{"id":"ppj-lane-e782e7728e49","type":"group","x":1750,"y":560,"width":300,"height":500,"color":"6","label":"DONE"},
-		{"id":"07b9011fa5bb8d70","type":"file","file":"PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md","x":5600,"y":130,"width":1120,"height":26517},
-		{"id":"b5d07d2748db8a0a","type":"file","file":"PPJ_AVERY_Project_Overview_v0.1.md","x":3680,"y":130,"width":1220,"height":6050},
 		{"id":"ppj-task-237756bf40c7","type":"text","text":"[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-014_P0-14-Define-CMS-parsing-and-reconciliation-prototype]]\n\nP0-14 Define CMS parsing and reconciliation prototype\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Prototype scope agreed: parse 2 blocks and 36 rows, reconcile T U V Y totals, output an internal review report only, no submission","x":20,"y":3100,"width":260,"height":155},
 		{"id":"ppj-task-3a6ebc48076c","type":"text","text":"[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-015_P0-15-Confirm-official-Avery-integration-options]]\n\nP0-15 Confirm official Avery integration options\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Avery states in writing which of API, EDI, file exchange or partner service is supported for the PPJ account and products","x":20,"y":3290,"width":260,"height":155},
 		{"id":"ppj-task-ab9237527deb","type":"text","text":"[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-016_P0-16-Confirm-WFX-outbound-and-writeback-capabilities]]\n\nP0-16 Confirm WFX outbound and writeback capabilities\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- WFX confirms supported approved-PO outbound and external-reference writeback mechanism for PPJ","x":20,"y":3480,"width":260,"height":155},
@@ -28,7 +26,9 @@
 		{"id":"ppj-task-d7c098a89b30","type":"text","text":"[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-004_P0-04-Confirm-D14-D21-and-OC-Indent-allocation]]\n\nP0-04 Confirm D14 D21 and OC Indent allocation\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- An approved bridge maps each request line R01-R04 to CMS detail rows and allocated quantity with no duplication","x":20,"y":1200,"width":260,"height":155},
 		{"id":"ppj-task-7cfe1457c952","type":"text","text":"[[Tasks/PUR_AveryOrderAutomation_v1.0.0-TASK-002_P0-02-Confirm-approved-CMS-quantity-version]]\n\nP0-02 Confirm approved CMS quantity version\n\nPriority: P0\nOwner: Needs Confirmation\nDue: TBD\n\nAcceptance\n- Business owner names the approved quantity basis (PCMS, CMS, CMS 11.09 or other) for KLG3MM and L03XPL in writing","x":20,"y":820,"width":260,"height":155},
 		{"id":"ppj-board-metadata","type":"text","text":"PUR_AveryOrderAutomation_v1.0.0 — Executive Project Board\nBoard schema: PPJ_PROJECT_BOARD_V1","x":0,"y":-220,"width":760,"height":100,"color":"6"},
+		{"id":"07b9011fa5bb8d70","type":"file","file":"PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md","x":5600,"y":130,"width":1120,"height":26517},
 		{"id":"422ed8efe560bde6","type":"file","file":"PPJ_AVERY_Order_Automation_SOW_v0.2_Meeting_Addendum.md","x":7760,"y":440,"width":1240,"height":8760},
+		{"id":"b5d07d2748db8a0a","type":"file","file":"PPJ_AVERY_Project_Overview_v0.1.md","x":3680,"y":130,"width":1220,"height":6050},
 		{
 			"id":"0ca63dabeda3c601",
 			"type":"text",
@@ -38,7 +38,8 @@
 			"y":40,
 			"width":260,
 			"height":60
-		}
+		},
+		{"id":"cfb035bab9eceef7","type":"file","file":"PUR_AD_AUTOMATION_Meeting_Analysis_2026-12-02_v1.0.md","x":10360,"y":440,"width":1320,"height":27214,"color":"4"}
 	],
 	"edges":[
 		{
