@@ -489,7 +489,7 @@
 		},
 		{"id":"793a70c2d96c024b","type":"file","file":"Det_Phu_Tho_ERP_Phuong_An_Dau_Tu_2_Nam_V5.0.md","x":13720,"y":-1360,"width":1080,"height":12627,"color":"4"},
 		{"id":"6bf1786ee901e170","type":"file","file":"Det_Phu_Tho_ERP_Dashboard_Value_Roadmap_V5.2.md","x":15840,"y":-1120,"width":1300,"height":32933},
-		{"id":"aab850cda2ed0d33","type":"file","file":"Det_Phu_Tho_ERP_Implementation_Billing_Plan_V5.2_2027_2028.md","x":18400,"y":-1120,"width":1520,"height":26081}
+		{"id":"aab850cda2ed0d33","type":"file","file":"Det_Phu_Tho_ERP_Implementation_Billing_Plan_V5.2_2027_2028.md","x":18360,"y":-1120,"width":1520,"height":26081}
 	],
 	"edges":[
 		{
