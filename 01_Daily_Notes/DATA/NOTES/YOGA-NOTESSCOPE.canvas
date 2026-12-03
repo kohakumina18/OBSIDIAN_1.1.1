@@ -654,7 +654,48 @@
 			"width":260,
 			"height":140,
 			"color":"4"
-		}
+		},
+		{
+			"id":"abc5854aa497f678",
+			"type":"text",
+			"text":"BSC - TRÊN TOPION\n- ",
+			"styleAttributes":{},
+			"x":380,
+			"y":62880,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"5d1e7e3870b2a1bd",
+			"type":"text",
+			"text":"QUY TRÌNH : SẼ CẦN FIT IN W PPJ POLICIES",
+			"styleAttributes":{},
+			"x":1300,
+			"y":62760,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"d66dd7b308b3c8b0",
+			"type":"text",
+			"text":"AI: VÀO ĐỌC DỮ LIỆU VÀ THÔNG TIN \n-> GENERATE RA BÁO CÁO",
+			"styleAttributes":{},
+			"x":780,
+			"y":63020,
+			"width":320,
+			"height":120
+		},
+		{
+			"id":"04072028e8a92c0c",
+			"type":"text",
+			"text":"- AI? who? who who who ",
+			"styleAttributes":{},
+			"x":1780,
+			"y":62700,
+			"width":360,
+			"height":60
+		},
+		{"id":"6749767a27b7c646","type":"file","file":"Pasted image 20261203150630.png","x":2140,"y":62960,"width":400,"height":323}
 	],
 	"edges":[
 		{
@@ -1170,6 +1211,26 @@
 			"toSide":"bottom",
 			"color":"1",
 			"label":"NOPE"
+		},
+		{
+			"id":"6620eff9920c121f",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromFloating":false,
+			"fromNode":"5d1e7e3870b2a1bd",
+			"fromSide":"left",
+			"toNode":"d66dd7b308b3c8b0",
+			"toSide":"top",
+			"label":"COMMAND"
+		},
+		{
+			"id":"2ae9f6da85e8342c",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"04072028e8a92c0c",
+			"fromSide":"bottom",
+			"toNode":"6749767a27b7c646",
+			"toSide":"top"
 		}
 	],
 	"metadata":{
