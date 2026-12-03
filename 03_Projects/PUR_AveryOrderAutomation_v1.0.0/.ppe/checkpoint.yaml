@@ -1,0 +1,30 @@
+# PPE checkpoint - generated; load with: python scripts/ppj_engine.py context --project PUR_AveryOrderAutomation_v1.0.0
+project_id: PUR_AveryOrderAutomation_v1.0.0
+engine_version: 2.0.0
+position: INTERNAL DEVELOPMENT / ANALYSIS
+lifecycle: Analysis
+current_status: Active
+priority: TBD
+progress: TBD
+gate: 'Gate A - Discovery: order walkthrough, quantity basis, allocation, Avery product templates, TPP and owner pending'
+owner: Needs Confirmation
+last_event_id: null
+source_revision:
+- path: 03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPJ_AVERY_Order_Automation_Integration_SOW_v0.1.md
+  sha256: 68fa38df3a3244f0
+facts:
+  hash: bc43eb1850d2d136
+  records: 136
+active_blockers: []
+active_risks: []
+pending_decisions: []
+next_actions:
+- Walk through one complete PLHT ordering case with the person who places orders
+- Confirm approved quantity version and OC / Indent / Dept allocation for KLG3MM and L03XPL
+- Obtain Avery templates for UT27_06A02 and UT27_50A01, TPP, product quantity rules and the matching WFX PO
+relevant_artifacts:
+- 03_Projects/PUR_AveryOrderAutomation_v1.0.0/00_Project_Home.md
+- 03_Projects/PUR_AveryOrderAutomation_v1.0.0/.ppe/facts.json
+- 03_Projects/PUR_AveryOrderAutomation_v1.0.0/Evidence/PPE_Source_Index.md
+unresolved_conflicts: []
+checkpoint_revision: c983d9a5fb008a75

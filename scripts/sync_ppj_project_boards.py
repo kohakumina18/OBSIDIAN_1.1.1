@@ -255,3 +255,25 @@ def main() -> int:
 
 if __name__ == "__main__":
     raise SystemExit(main())
+
+
+def compact_warnings(warnings: list[str]) -> list[str]:
+    """PPE fix: collapse the repeated pre-existing priority notices into one line.
+
+    The notices describe tasks in OTHER projects whose priority is read as TBD in
+    memory only (no file is changed). Other warnings are returned unchanged.
+    """
+    prefix = "Task priority normalized to TBD: "
+    seen: list[str] = []
+    normalized = []
+    for item in warnings:
+        if item.startswith(prefix):
+            normalized.append(item[len(prefix):])
+        elif item not in seen:
+            seen.append(item)
+    if normalized:
+        seen.append(
+            f"{len(normalized)} existing task(s) have a non-standard priority; read as TBD in memory only, "
+            f"no file changed (first: {normalized[0]})"
+        )
+    return seen

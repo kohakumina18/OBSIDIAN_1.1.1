@@ -7,8 +7,6 @@
 		{"id":"4acc999a8e640584","type":"file","file":"Pasted image 20261019183623.png","x":4120,"y":20,"width":400,"height":791},
 		{"id":"6672583a1909d484","type":"file","file":"Pasted image 20261020181810.png","x":-2754,"y":1640,"width":2640,"height":1737},
 		{"id":"f24a2f32be15eacc","type":"file","file":"Pasted image 20261030161556.png","x":400,"y":1617,"width":2354,"height":1760},
-		{"id":"4b0611d77667e3ef","type":"file","file":"Pasted image 20261022195005.png","x":46,"y":3760,"width":2827,"height":1590},
-		{"id":"424aaa25ab5ac2a2","type":"file","file":"Pasted image 20261022194857.png","x":-2304,"y":3760,"width":1740,"height":1740},
 		{
 			"id":"81b2569b278f2da4",
 			"type":"text",
@@ -31,7 +29,36 @@
 			"color":"3"
 		},
 		{"id":"eea389014bc4cbb0","type":"file","file":"Pasted image 20261019174451.png","x":2400,"y":-200,"width":286,"height":400},
-		{"id":"522e437af722e1c3","type":"file","file":"Pasted image 20261019174425.png","x":3220,"y":-100,"width":320,"height":577}
+		{"id":"522e437af722e1c3","type":"file","file":"Pasted image 20261019174425.png","x":3220,"y":-100,"width":320,"height":577},
+		{"id":"4b0611d77667e3ef","type":"file","file":"Pasted image 20261022195005.png","x":46,"y":3760,"width":2827,"height":1590},
+		{"id":"424aaa25ab5ac2a2","type":"file","file":"Pasted image 20261022194857.png","x":-2304,"y":3760,"width":1740,"height":1740},
+		{"id":"9f93f158bf085330","type":"file","file":"Pasted image 20261202212303.png","x":5160,"y":1120,"width":236,"height":400},
+		{"id":"005b4893cccdefcd","type":"file","file":"Pasted image 20261202212319.png","x":5440,"y":1120,"width":263,"height":400},
+		{"id":"daca4da422249ce4","type":"file","file":"Pasted image 20261202212335.png","x":5760,"y":1120,"width":261,"height":400},
+		{"id":"8f06177f2dbbe7bc","type":"file","file":"Pasted image 20261202213211.png","x":6100,"y":1120,"width":245,"height":400},
+		{"id":"350f567adad84d07","type":"file","file":"Pasted image 20261202183454.png","x":4840,"y":1120,"width":250,"height":400},
+		{"id":"68e0f14fb3cd9397","type":"file","file":"Pasted image 20261202183440.png","x":4520,"y":1120,"width":249,"height":400},
+		{
+			"id":"0ec2e361cc7166db",
+			"type":"text",
+			"text":"2/12/2026\n",
+			"styleAttributes":{},
+			"x":4160,
+			"y":1220,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"6a3d09b89827b95d",
+			"type":"text",
+			"text":"#\tArtist – Title\n12\tKOBOSIL – Xayine\n34\tBen Techy – Fluctuate\n23\tWhite Spirit – F*ck Up The Club\n49\tTham – One Thousand Cigarettes (Radio Edit)\n09\tRICH – Let The Bass Go\n03\tDenis Dekay – Inside the Ride (Short Mix)\n20\tnota. – Demasiado\n52\tCOIL, INNERGATED – Overflow\n17\tRYX – Alles Brennt (only \"Der Himmel brennt\" is in the library, a different track)\n15\tYITRAX – I feel like I'm falling\n06\tSwitch Hanzo – Echoes of Despair\n26\tNoise Not War – Drop Dead\n29\tAB/ME, Siwotha You – Riot In The Rave (Siwotha You Remix)\n18\tCOIL, Ray – Pull me Closer\n32\tSiwotha You – The Things We Believe In",
+			"styleAttributes":{},
+			"x":6480,
+			"y":1101,
+			"width":520,
+			"height":439,
+			"color":"4"
+		}
 	],
 	"edges":[
 		{
@@ -68,6 +95,69 @@
 			"fromNode":"522e437af722e1c3",
 			"fromSide":"right",
 			"toNode":"4acc999a8e640584",
+			"toSide":"left"
+		},
+		{
+			"id":"8d78a58bc86cc6b4",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"0ec2e361cc7166db",
+			"fromSide":"right",
+			"toNode":"68e0f14fb3cd9397",
+			"toSide":"left"
+		},
+		{
+			"id":"d53d8a4bcd3d6811",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"68e0f14fb3cd9397",
+			"fromSide":"right",
+			"toNode":"350f567adad84d07",
+			"toSide":"left"
+		},
+		{
+			"id":"3948d4bef294ca9a",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"350f567adad84d07",
+			"fromSide":"right",
+			"toNode":"9f93f158bf085330",
+			"toSide":"left"
+		},
+		{
+			"id":"694a91d69219f9bc",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"9f93f158bf085330",
+			"fromSide":"right",
+			"toNode":"005b4893cccdefcd",
+			"toSide":"left"
+		},
+		{
+			"id":"a832da54a4b26a78",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"005b4893cccdefcd",
+			"fromSide":"right",
+			"toNode":"daca4da422249ce4",
+			"toSide":"left"
+		},
+		{
+			"id":"7bdfd04c2dcd0726",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"daca4da422249ce4",
+			"fromSide":"right",
+			"toNode":"8f06177f2dbbe7bc",
+			"toSide":"left"
+		},
+		{
+			"id":"c34442d9650a5ac5",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"8f06177f2dbbe7bc",
+			"fromSide":"right",
+			"toNode":"6a3d09b89827b95d",
 			"toSide":"left"
 		}
 	],

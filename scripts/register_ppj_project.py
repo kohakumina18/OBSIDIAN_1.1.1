@@ -18,7 +18,7 @@ import tempfile
 from datetime import date, datetime
 from pathlib import Path
 
-from sync_ppj_project_boards import load_local_tasks
+from sync_ppj_project_boards import compact_warnings, load_local_tasks
 from upgrade_ppj_project_workspaces import (
     COMMAND_CENTER,
     GLOBAL_CANVAS,
@@ -157,7 +157,7 @@ def add_canvas_card(canvas_text: str, project: Project) -> str:
         {
             "id": node_id + "-board",
             "type": "text",
-            "text": f"Project Board: [[03_Projects/{project.folder_name}/Project_Executive_Board]]",
+            "text": f"Project Board: [[03_Projects/{project.folder_name}/Project_Executive_Board.canvas|Project Executive Board]]",
             "x": x,
             "y": 124,
             "width": 340,
@@ -220,7 +220,7 @@ confidence: "Needs Confirmation"
 ## Workspace
 
 - [[{code}/00_Project_Home|Project Workspace]]
-- [[{code}/Project_Executive_Board|Project Executive Board]]
+- [[{code}/Project_Executive_Board.canvas|Project Executive Board]]
 <!-- PPJ_PROJECT_KNOWLEDGE_END -->
 """
 
@@ -473,13 +473,13 @@ def main() -> int:
         registry_content,
         "<!-- PPJ_PROJECT_WORKSPACE_REGISTRY_START -->",
         "<!-- PPJ_PROJECT_WORKSPACE_REGISTRY_END -->",
-        registry_workspace_block(all_projects),
+        registry_workspace_block(all_projects, read_text(REGISTRY_PATH)),
     )
     command_content = replace_managed_block(
         read_text(COMMAND_CENTER),
         "<!-- PPJ_PROJECT_WORKSPACES_START -->",
         "<!-- PPJ_PROJECT_WORKSPACES_END -->",
-        command_center_workspace_block(all_projects),
+        command_center_workspace_block(all_projects, read_text(COMMAND_CENTER)),
     )
     ledger_row = (
         f"| {datetime.now().strftime('%Y-%m-%d %H:%M:%S')} | {clean_cell(project.code)} | project_registration | "
@@ -514,7 +514,7 @@ def main() -> int:
         return 1
     print(f"Project registered: {project.code}")
     print(f"Backup: {backup_root.relative_to(VAULT_ROOT)}")
-    for warning in unique(discovery_warnings):
+    for warning in compact_warnings(unique(discovery_warnings)):
         print(f"Warning: {warning}")
     return 0
 

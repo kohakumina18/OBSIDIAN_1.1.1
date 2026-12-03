@@ -208,7 +208,7 @@
 		},
 		{"id":"62cb8f2d9b1746ea","type":"file","file":"WS2_Master_Rule_Catalogue_v4.0_DRAFT_2026-11-30.md","x":11520,"y":0,"width":1060,"height":24962,"color":"4"},
 		{"id":"90c0c38d472dcbf7","type":"file","file":"Pasted image 20261201144228.png","x":12880,"y":160,"width":140,"height":400},
-		{"id":"9c4e848283699d86","type":"file","file":"Pasted image 20261201144037.png","x":13440,"y":160,"width":400,"height":124},
+		{"id":"9c4e848283699d86","type":"file","file":"Pasted image 20261201144037.png","x":13440,"y":160,"width":398,"height":124},
 		{
 			"id":"1dd68f1a46a6ac14",
 			"type":"text",
@@ -240,7 +240,9 @@
 			"width":260,
 			"height":260
 		},
-		{"id":"61298fb776404a1e","type":"file","file":"Pasted image 20261201150546.png","x":14200,"y":40,"width":760,"height":469}
+		{"id":"61298fb776404a1e","type":"file","file":"Pasted image 20261201150546.png","x":14200,"y":40,"width":760,"height":469},
+		{"id":"c2c1df145edfdb77","type":"file","file":"WS2_Master_Rule_Catalogue_v4.1_DRAFT_2026-12-02.md","x":15820,"y":-280,"width":1040,"height":33273,"color":"2"},
+		{"id":"93ab8279c3524148","type":"file","file":"leadership_dashboard_objectives.md","x":17220,"y":10800,"width":840,"height":500}
 	],
 	"edges":[
 		{

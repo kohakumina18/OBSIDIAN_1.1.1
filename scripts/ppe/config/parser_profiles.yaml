@@ -1,0 +1,41 @@
+# PPE source parser profiles. A profile maps identifier patterns found in the FIRST
+# column of Markdown table rows (or in headings) to canonical record types.
+# `context` (optional regex) must match the section path + table headers; context-specific
+# entries win over generic ones. This resolves IDs such as D01 = decision in one source
+# but question group D in another. Add a profile/entry for new source styles; never hard-code.
+default:
+  record_types:
+    # context-specific (checked first)
+    # order matters: the first matching entry wins (decision before the letter-group question rule)
+    - {type: decision,  pattern: '^D\d{1,3}$',         context: '(?i)decision|quyết định'}
+    - {type: risk,      pattern: '^R\d{1,3}$',         context: '(?i)\brisk|rủi ro'}
+    - {type: blocker,   pattern: '^B\d{1,3}$',         context: '(?i)blocker'}
+    - {type: request_line, pattern: '^R\d{2}$',        context: '(?i)request|order'}
+    - {type: question,  pattern: '^[A-Z]\d{2}$',       context: '(?i)câu hỏi|question|questionnaire|khảo sát'}
+    # generic
+    - {type: functional_requirement,     pattern: '^FR-?\d{1,3}$'}
+    - {type: non_functional_requirement, pattern: '^NFR-?\d{1,3}$'}
+    - {type: business_rule,              pattern: '^BR-?\d{1,3}$'}
+    - {type: test_case,                  pattern: '^(TC|UAT)-?\d{1,3}$'}
+    - {type: question,                   pattern: '^Q-?\d{1,3}$'}
+    - {type: decision,                   pattern: '^DEC-?\d{1,3}$'}
+    - {type: risk,                       pattern: '^RISK-?\d{1,3}$'}
+    - {type: use_case,                   pattern: '^UC-?\d{1,3}$'}
+    - {type: assumption,                 pattern: '^(ASM|ASSUMPTION)-?\d{1,3}$'}
+    - {type: dependency,                 pattern: '^DEP-?\d{1,3}$'}
+    - {type: source_reference,           pattern: '^SRC-?\d{1,3}$'}
+    - {type: source_rule,                pattern: '^AD-N\d{1,3}$'}
+    - {type: backlog_item,               pattern: '^P0-\d{1,3}$'}
+  # Headings like "### UC-01 — Import ..." become records too.
+  heading_records: ['^(UC-?\d{1,3})\s*[—:-]\s*(.+)$']
+  # Tables WITHOUT an ID column under these headings get sequential synthesized IDs
+  # (origin DERIVED, never presented as source IDs).
+  unnumbered_tables:
+    - {heading: '(?i)risk register|rủi ro', type: risk, prefix: 'RISK-SRC-'}
+  # Column header aliases -> canonical field names
+  columns:
+    title: ['requirement', 'rule', 'scenario', 'question', 'câu hỏi', 'decision / gap', 'decision', 'risk', 'name', 'title', 'blocker', 'dependency', 'use case', 'nguồn', 'source', 'yêu cầu', 'quy tắc']
+    priority: ['priority', 'ưu tiên']
+    status: ['status', 'evidence / status', 'trạng thái', 'mức độ xác minh']
+    owner: ['owner', 'proposed owner', 'respondent']
+    expected: ['expected result', 'acceptance intent', 'proposed acceptance', 'expected outcome', 'kết quả mong đợi']

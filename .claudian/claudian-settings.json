@@ -208,7 +208,7 @@
   "settingsProvider": "claude",
   "lastSelectedChatModel": {
     "providerId": "codex",
-    "model": "openai-codex/gpt-5.6-luna"
+    "model": "openai-codex/gpt-5.6-sol"
   },
   "inlineEditModel": null,
   "savedProviderModel": {
@@ -216,7 +216,7 @@
   },
   "savedProviderEffort": {
     "claude": "medium",
-    "codex": "high"
+    "codex": "medium"
   },
   "savedProviderServiceTier": {},
   "savedProviderPermissionMode": {

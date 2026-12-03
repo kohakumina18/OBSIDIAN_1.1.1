@@ -1363,10 +1363,10 @@ def workspace_navigation() -> str:
 
 ### Project Board
 
-- [[Project_Executive_Board]]
-- [[Tasks]]
-- [[Meetings]]
-- [[Evidence]]"""
+- [[Project_Executive_Board.canvas|Project Executive Board]]
+- Task notes: `Tasks/`
+- Meeting notes: `Meetings/` (when used)
+- Evidence: `Evidence/`"""
 
 
 def render_project_home(project: Project) -> str:
@@ -1462,6 +1462,25 @@ Command Center:
 
 
 def render_document(project: Project, relative_path: str) -> str:
+    """Render a workspace document; links to documents this lifecycle does not create become plain text.
+
+    PPE fix: templates referenced e.g. [[../04_Data/Data_Spec]] even when the lifecycle class
+    (Backlog, On Hold, ...) does not activate that document, leaving broken links.
+    """
+    text = _render_document_raw(project, relative_path)
+    active = {a.replace(chr(92), '/') for a in active_documents(project)} | {'00_Project_Home.md'}
+
+    def fix(m: re.Match) -> str:
+        target = m.group(1)
+        doc = target[3:] + '.md'
+        if doc in active:
+            return m.group(0)
+        return '`' + target[3:] + '` (not created at this lifecycle)'
+
+    return re.sub(r'\[\[(\.\./[^\]|#]+)(?:[#|][^\]]*)?\]\]', fix, text)
+
+
+def _render_document_raw(project: Project, relative_path: str) -> str:
     if relative_path == "00_Project_Home.md":
         return render_project_home(project)
     status = documentation_status(project, relative_path)
@@ -2516,10 +2535,10 @@ Workspace:
 [[{project.folder_name}/00_Project_Home]]
 
 Executive Board:
-[[{project.folder_name}/Project_Executive_Board]]
+[[{project.folder_name}/Project_Executive_Board.canvas|Project Executive Board]]
 
 Tasks:
-[[{project.folder_name}/Tasks]]
+`03_Projects/{project.folder_name}/Tasks/`
 
 Governance:
 [[{project.folder_name}/10_Governance/Decision_Log]]
@@ -2544,7 +2563,34 @@ def update_root_note_content(project: Project, original: str) -> tuple[str, bool
     return updated, updated != original, ""
 
 
-def command_center_workspace_block(projects: list[Project]) -> str:
+def keep_previous_sync_dates(block: str, previous: str) -> str:
+    """PPE fix: keep a row's last-sync date when nothing else in the row changed.
+
+    The workspace blocks used to stamp TODAY on every project, so registering one
+    project re-dated all others. A row whose cells (except the final date cell)
+    equal the previous row for the same first cell keeps its previous date.
+    """
+    if not previous:
+        return block
+    old = {}
+    for line in previous.splitlines():
+        if line.startswith("| ") and line.rstrip().endswith("|"):
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            if len(cells) > 2:
+                old[(len(cells), cells[0])] = cells
+    out = []
+    for line in block.splitlines():
+        if line.startswith("| ") and line.rstrip().endswith("|"):
+            cells = [c.strip() for c in line.strip().strip("|").split("|")]
+            prev = old.get((len(cells), cells[0])) if cells else None
+            if prev and len(prev) == len(cells) and prev[:-1] == cells[:-1] and prev[-1] != cells[-1]:
+                head = line.rstrip()[:-1].rstrip()
+                line = head[: head.rfind("|") + 1] + f" {prev[-1]} |"
+        out.append(line)
+    return "\n".join(out)
+
+
+def command_center_workspace_block(projects: list[Project], previous: str = "") -> str:
     rows = []
     for project in projects:
         open_tasks = sum(task.status != "done" for task in project.tasks)
@@ -2554,7 +2600,7 @@ def command_center_workspace_block(projects: list[Project]) -> str:
             f"[[{project.folder_name}/00_Project_Home|Workspace]] | "
             f"[[{project.folder_name}/Project_Executive_Board|Board]] | {open_tasks} | {blocked_tasks} | {TODAY} |"
         )
-    return "\n".join(
+    return keep_previous_sync_dates("\n".join(
         [
             "## Project Workspaces",
             "",
@@ -2562,10 +2608,10 @@ def command_center_workspace_block(projects: list[Project]) -> str:
             "| --- | --- | --- | --- | ---: | ---: | --- |",
             *rows,
         ]
-    )
+    ), previous)
 
 
-def registry_workspace_block(projects: list[Project]) -> str:
+def registry_workspace_block(projects: list[Project], previous: str = "") -> str:
     rows = []
     for project in projects:
         open_tasks = sum(task.status != "done" for task in project.tasks)
@@ -2575,7 +2621,7 @@ def registry_workspace_block(projects: list[Project]) -> str:
             f"03_Projects/{project.folder_name}/Project_Executive_Board.canvas | Workspace Created | "
             f"{open_tasks} | {blocked_tasks} | {TODAY} |"
         )
-    return "\n".join(
+    return keep_previous_sync_dates("\n".join(
         [
             "## Project Workspace Registry Overlay",
             "",
@@ -2583,7 +2629,7 @@ def registry_workspace_block(projects: list[Project]) -> str:
             "| --- | --- | --- | --- | --- | ---: | ---: | --- |",
             *rows,
         ]
-    )
+    ), previous)
 
 
 def agents_workspace_protocol() -> str:
@@ -2691,7 +2737,7 @@ def update_global_canvas(projects: list[Project]) -> tuple[str, int]:
             {
                 "id": link_id,
                 "type": "text",
-                "text": f"Project Board: [[03_Projects/{project.folder_name}/Project_Executive_Board]]",
+                "text": f"Project Board: [[03_Projects/{project.folder_name}/Project_Executive_Board.canvas|Project Executive Board]]",
                 "x": int(node.get("x", 0)),
                 "y": int(node.get("y", 0)) + int(node.get("height", 120)) + 4,
                 "width": int(node.get("width", 340)),
@@ -3066,7 +3112,7 @@ def apply_upgrade(plan: dict[str, object], update_existing: bool, force: bool) -
         read_text(REGISTRY_PATH),
         "<!-- PPJ_PROJECT_WORKSPACE_REGISTRY_START -->",
         "<!-- PPJ_PROJECT_WORKSPACE_REGISTRY_END -->",
-        registry_workspace_block(plan["projects"]),
+        registry_workspace_block(plan["projects"], read_text(REGISTRY_PATH)),
     )
     write_text(REGISTRY_PATH, registry_updated)
     result["registry_updated"] = True
@@ -3075,7 +3121,7 @@ def apply_upgrade(plan: dict[str, object], update_existing: bool, force: bool) -
         read_text(COMMAND_CENTER),
         "<!-- PPJ_PROJECT_WORKSPACES_START -->",
         "<!-- PPJ_PROJECT_WORKSPACES_END -->",
-        command_center_workspace_block(plan["projects"]),
+        command_center_workspace_block(plan["projects"], read_text(COMMAND_CENTER)),
     )
     write_text(COMMAND_CENTER, command_updated)
     result["command_center_updated"] = True
