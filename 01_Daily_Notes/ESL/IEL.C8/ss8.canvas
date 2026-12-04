@@ -12459,6 +12459,19 @@
 					{"x":1605.2988,"y":129.158}
 				],
 				"createdAt":1796392677027
+			},
+			{
+				"id":"stroke-mx92w21o-2jxaeo",
+				"color":"#ff9e5a",
+				"width":1.340348531933599,
+				"hardness":100,
+				"opacity":85,
+				"handwriting":{"enabled":false,"thinning":0.5,"streamline":0.5,"smoothing":0.5,"taperStart":5.361394127734396,"taperEnd":5.361394127734396},
+				"points":[
+					{"x":1609.2042,"y":-34.8097},
+					{"x":1609.2142,"y":-34.7997}
+				],
+				"createdAt":1796394477660
 			}
 		],
 		"colorHistory":["#ff9e5a","#ccff5a"]
