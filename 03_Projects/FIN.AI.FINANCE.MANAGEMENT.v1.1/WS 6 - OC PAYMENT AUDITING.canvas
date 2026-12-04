@@ -292,19 +292,30 @@
 			"type":"text",
 			"text":"OC -> RMPO",
 			"styleAttributes":{},
-			"x":27840,
-			"y":2740,
-			"width":260,
-			"height":60
+			"x":27900,
+			"y":2780,
+			"width":140,
+			"height":60,
+			"color":"1"
+		},
+		{
+			"id":"e7e22c54951fa99b",
+			"type":"text",
+			"text":"1. \n",
+			"styleAttributes":{},
+			"x":28000,
+			"y":3000,
+			"width":320,
+			"height":660
 		},
 		{
 			"id":"24e67d9ecdb4bbb7",
 			"type":"text",
 			"text":"1. MER GUI PKL\n2. \n",
 			"styleAttributes":{},
-			"x":27520,
-			"y":2800,
-			"width":220,
+			"x":27640,
+			"y":3000,
+			"width":280,
 			"height":400
 		}
 	],
@@ -527,7 +538,16 @@
 			"fromNode":"24e67d9ecdb4bbb7",
 			"fromSide":"top",
 			"toNode":"17951c112bab4052",
-			"toSide":"left"
+			"toSide":"bottom"
+		},
+		{
+			"id":"5432ca402e8cf9be",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"e7e22c54951fa99b",
+			"fromSide":"top",
+			"toNode":"17951c112bab4052",
+			"toSide":"bottom"
 		}
 	],
 	"metadata":{
