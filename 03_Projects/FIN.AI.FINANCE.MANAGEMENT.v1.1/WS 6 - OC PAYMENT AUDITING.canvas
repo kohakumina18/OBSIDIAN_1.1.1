@@ -265,6 +265,47 @@
 			"width":1120,
 			"height":35926,
 			"color":"4"
+		},
+		{
+			"id":"345b12e20d5d6e22",
+			"type":"text",
+			"text":"",
+			"styleAttributes":{},
+			"x":27940,
+			"y":2620,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"1eaa96591e7e1654",
+			"type":"text",
+			"text":"PRODUCTION ORDER -> SEARCH ",
+			"styleAttributes":{},
+			"x":27580,
+			"y":2540,
+			"width":260,
+			"height":60,
+			"color":"5"
+		},
+		{
+			"id":"17951c112bab4052",
+			"type":"text",
+			"text":"OC -> RMPO",
+			"styleAttributes":{},
+			"x":27840,
+			"y":2740,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"24e67d9ecdb4bbb7",
+			"type":"text",
+			"text":"1. MER GUI PKL\n2. \n",
+			"styleAttributes":{},
+			"x":27520,
+			"y":2800,
+			"width":220,
+			"height":400
 		}
 	],
 	"edges":[
@@ -468,6 +509,25 @@
 			"fromSide":"top",
 			"toNode":"b19b165f51da94cb",
 			"toSide":"top"
+		},
+		{
+			"id":"73ad1ca367fd25c6",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"1eaa96591e7e1654",
+			"fromSide":"right",
+			"toNode":"345b12e20d5d6e22",
+			"toSide":"left",
+			"color":"5"
+		},
+		{
+			"id":"0302ce2efc94e9c2",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"24e67d9ecdb4bbb7",
+			"fromSide":"top",
+			"toNode":"17951c112bab4052",
+			"toSide":"left"
 		}
 	],
 	"metadata":{
