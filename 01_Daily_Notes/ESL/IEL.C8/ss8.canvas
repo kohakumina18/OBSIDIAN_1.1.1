@@ -76,7 +76,9 @@
 			"width":420,
 			"height":80
 		},
-		{"id":"1e286c286ef78517","type":"file","file":"Pasted image 20261204202458.png","x":1660,"y":-2,"width":400,"height":325}
+		{"id":"1e286c286ef78517","type":"file","file":"Pasted image 20261204202458.png","x":1660,"y":-2,"width":400,"height":325},
+		{"id":"fc97875c0f7aa740","type":"file","file":"IELTS_C08_Maps_Sentence_Building_Teacher_Key.docx","x":2960,"y":80,"width":400,"height":400},
+		{"id":"a7a1018b5f9d41b3","type":"link","url":"https://mini-ielts.com/1136/listening/how-sports-benefits-your-body-and-your-brain","x":2220,"y":480,"width":740,"height":1300}
 	],
 	"edges":[
 		{
