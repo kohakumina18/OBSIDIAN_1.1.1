@@ -656,13 +656,13 @@
 			"color":"4"
 		},
 		{
-			"id":"abc5854aa497f678",
+			"id":"04072028e8a92c0c",
 			"type":"text",
-			"text":"BSC - TRÊN TOPION\n- ",
+			"text":"- AI? who? who ưh",
 			"styleAttributes":{},
-			"x":380,
-			"y":62880,
-			"width":260,
+			"x":440,
+			"y":62110,
+			"width":360,
 			"height":60
 		},
 		{
@@ -670,8 +670,18 @@
 			"type":"text",
 			"text":"QUY TRÌNH : SẼ CẦN FIT IN W PPJ POLICIES",
 			"styleAttributes":{},
-			"x":1300,
-			"y":62760,
+			"x":-40,
+			"y":62170,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"abc5854aa497f678",
+			"type":"text",
+			"text":"BSC - TRÊN TOPION\n- ",
+			"styleAttributes":{},
+			"x":-960,
+			"y":62290,
 			"width":260,
 			"height":60
 		},
@@ -680,22 +690,22 @@
 			"type":"text",
 			"text":"AI: VÀO ĐỌC DỮ LIỆU VÀ THÔNG TIN \n-> GENERATE RA BÁO CÁO",
 			"styleAttributes":{},
-			"x":780,
-			"y":63020,
+			"x":-560,
+			"y":62430,
 			"width":320,
 			"height":120
 		},
+		{"id":"6749767a27b7c646","type":"file","file":"Pasted image 20261203150630.png","x":800,"y":62370,"width":400,"height":323},
 		{
-			"id":"04072028e8a92c0c",
+			"id":"4281c102f76fbd2f",
 			"type":"text",
-			"text":"- AI? who? who ưh",
+			"text":"02.12.2026\n\n- ~~FOLLOW UP GDI~~\n- ~~FOLLOW UP MATERIAL ALLOC~~\n- ~~FOLLOW UP EXPENSE INVOICE~~\n- ~~FOLLOW UP GRN-SI~~\n- FOLLOW UP WS2 FIN AI \n\t- ACCUMULATE ALL 2026 OC DETAILS \n- FOLLOW UP WASH AGENT\n\t- EXTENSION AD DON FOR COPYING\n- FOLLOW UP ERP DET PHU THO\n\t- update on details and name \n- ~~FOLLOW UP LABEL-MANU~~\n- FOLLOW UP AISC.UIT\n- \n\t\n",
 			"styleAttributes":{},
-			"x":1780,
-			"y":62700,
-			"width":360,
-			"height":60
-		},
-		{"id":"6749767a27b7c646","type":"file","file":"Pasted image 20261203150630.png","x":2140,"y":62960,"width":400,"height":323}
+			"x":2760,
+			"y":62820,
+			"width":420,
+			"height":560
+		}
 	],
 	"edges":[
 		{
@@ -1230,6 +1240,15 @@
 			"fromNode":"04072028e8a92c0c",
 			"fromSide":"bottom",
 			"toNode":"6749767a27b7c646",
+			"toSide":"top"
+		},
+		{
+			"id":"2b1ede3690556501",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"d0ce3e8d8cd4266c",
+			"fromSide":"bottom",
+			"toNode":"4281c102f76fbd2f",
 			"toSide":"top"
 		}
 	],
