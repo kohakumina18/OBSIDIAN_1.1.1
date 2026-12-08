@@ -706,6 +706,50 @@
 			"width":540,
 			"height":640,
 			"color":"4"
+		},
+		{
+			"id":"0c841e5246d575bc",
+			"type":"text",
+			"text":"USER PHAI TAI FILE DA TRINH KY -> LUU VAO ",
+			"styleAttributes":{},
+			"x":4240,
+			"y":62800,
+			"width":380,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"c53004959db8ef91",
+			"type":"text",
+			"text":"TAI KHOAN TRIEN KHAI E=OFFICE",
+			"styleAttributes":{},
+			"x":4490,
+			"y":62620,
+			"width":260,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"2ad754bf5ae8c6b5",
+			"type":"text",
+			"text":"QUY TRINH TRINH KYCHUYEN CONG TAC\n- TIET KIME LAI 1 TO - MERGE TO CHU TRUONG CONG TAC - VA DN TAMJ UNGWS ",
+			"styleAttributes":{},
+			"x":3640,
+			"y":62830,
+			"width":200,
+			"height":270,
+			"color":"4"
+		},
+		{
+			"id":"0495232b4e5aeefe",
+			"type":"text",
+			"text":"VAANS DE",
+			"styleAttributes":{},
+			"x":4000,
+			"y":62800,
+			"width":140,
+			"height":60,
+			"color":"4"
 		}
 	],
 	"edges":[
@@ -1251,6 +1295,36 @@
 			"fromSide":"bottom",
 			"toNode":"4281c102f76fbd2f",
 			"toSide":"top"
+		},
+		{
+			"id":"6cf7e04be7e83450",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"0495232b4e5aeefe",
+			"fromSide":"right",
+			"toNode":"0c841e5246d575bc",
+			"toSide":"left",
+			"color":"4"
+		},
+		{
+			"id":"3637075285d14be5",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"2ad754bf5ae8c6b5",
+			"fromSide":"right",
+			"toNode":"0495232b4e5aeefe",
+			"toSide":"left",
+			"color":"4"
+		},
+		{
+			"id":"37365df6384a4bdb",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"c53004959db8ef91",
+			"fromSide":"bottom",
+			"toNode":"0c841e5246d575bc",
+			"toSide":"top",
+			"color":"4"
 		}
 	],
 	"metadata":{
