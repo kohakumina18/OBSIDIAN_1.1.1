@@ -1006,6 +1006,10 @@ For PPJ project operations use `scripts/ppj_engine.py` (engine code: `scripts/pp
 
 Do not reproduce deterministic work by hand (registry rows, canvas cards, snapshot rows, requirement tables). Do not edit text inside `<!-- PPE:BEGIN ... -->` blocks. Card position remains the source of `delivery_stream` / `delivery_stage` (section 5). Engine runtime data lives in `/.ppe/` (git-ignored); per-project PPE files live in `<workspace>/.ppe/` (tracked). All rules above remain in force.
 
+## PPJ Knowledge Base
+
+For ERP UI, operational database, warehouse, and downstream lineage, open [the PPJ Knowledge Base guide](06_AI_Automation/PPJ_KB/PPJ_KB_AGENT_GUIDE.md) on demand. Use PPE for project identity and open the original note or Canvas evidence before making a definitive claim.
+
 ## PPJ Portfolio Planning (roadmap, staffing, consolidated timeline) - routing for all agents
 
 Planning lives in `03_Projects/_Planning/` and is driven by `python scripts/ppj_engine.py plan ...` (code: `scripts/ppe/planning.py`, `scripts/ppe/plan_cmd.py`; tests: `scripts/ppe/tests/test_planning.py`).
