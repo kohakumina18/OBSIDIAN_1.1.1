@@ -158,6 +158,8 @@ def build_parser() -> argparse.ArgumentParser:
     te = sub.add_parser("telemetry", parents=[out], help="measured token usage from Claude Code transcripts")
     te.add_argument("--session"); te.add_argument("--split", help="user-message markers separated by |")
     te.set_defaults(fn=cmd_telemetry)
+    from .plan_cmd import register as register_plan
+    register_plan(sub, out)
     return ap
 
 

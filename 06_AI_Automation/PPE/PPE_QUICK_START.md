@@ -75,3 +75,15 @@ python -m unittest discover -s scripts/ppe/tests -t scripts         # 25 tests, 
 Compatibility wrappers: `scripts/onboard_ppj_project.py`, `update_ppj_project.py`, `validate_ppj_project.py`, `query_ppj_project.py`.
 
 Related: [[PPE_ENGINE_OVERVIEW]] · [[PPE_SPEC]]
+
+## Planning (roadmap, staffing, timeline)
+
+```powershell
+python scripts/ppj_engine.py plan check --year 2027
+python scripts/ppj_engine.py plan add --year 2027 --project <CODE> --group G2 --priority P1
+python scripts/ppj_engine.py plan schedule --item R27-03 --quarter Q1 --text "AI assistant" --start 2027-01-06 --end 2027-03-20
+python scripts/ppj_engine.py plan assign --item R27-03 --person "Nguyễn Vũ Anh Khoa" --alloc 50 --role BA
+python scripts/ppj_engine.py plan show --person "Nguyễn Vũ Anh Khoa"
+```
+
+Start page: [[PPJ_PLANNING_HOME]]. Details: AGENTS.md section "PPJ Portfolio Planning".

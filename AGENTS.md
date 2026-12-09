@@ -1005,3 +1005,12 @@ For PPJ project operations use `scripts/ppj_engine.py` (engine code: `scripts/pp
 6. Report actual changes, warnings and unresolved TBD inputs only.
 
 Do not reproduce deterministic work by hand (registry rows, canvas cards, snapshot rows, requirement tables). Do not edit text inside `<!-- PPE:BEGIN ... -->` blocks. Card position remains the source of `delivery_stream` / `delivery_stage` (section 5). Engine runtime data lives in `/.ppe/` (git-ignored); per-project PPE files live in `<workspace>/.ppe/` (tracked). All rules above remain in force.
+
+## PPJ Portfolio Planning (roadmap, staffing, consolidated timeline) - routing for all agents
+
+Planning lives in `03_Projects/_Planning/` and is driven by `python scripts/ppj_engine.py plan ...` (code: `scripts/ppe/planning.py`, `scripts/ppe/plan_cmd.py`; tests: `scripts/ppe/tests/test_planning.py`).
+
+- Sources (edit in Obsidian Properties or through `plan` commands): `PPJ_TEAM_ROSTER.md` (`people`: `Name | Group | capacity%`), `<year>/PLAN_<year>.md` (groups, governance), `<year>/Items/R27-NN <name>.md` (one note per roadmap item: priority, status, `projects` links, `q1..q4` text + `qN_start/qN_end` dates, `staff`: `Name | alloc% or ? | role | from | to`, `milestones`: `YYYY-MM-DD | title`).
+- Generated, never hand-edit: `PPJ_PLANNING_HOME.md`, `<year>/Views/00_ROADMAP_*`, `01_TIMELINE_*` (Mermaid Gantt), `02_RESOURCE_*` (person x month load, overload), `PPJ_Roadmap_<year>.html`, `03_Projects/_Canvas/PPJ_Roadmap_<year>.canvas`. The canvas watcher re-renders them about 2 s after a source note or the snapshot changes (`--no-planning` turns it off); every `plan` mutation also re-renders.
+- Load a roadmap: `plan import --html <Roadmap V2.x>.html --year Y [--apply]`; browser edits: `plan import --backup-json <backup>.json --year Y --apply`. Load a project: `plan add --project <CODE> --group Gn`. Staff: `plan assign --item R27-03 --person "<name>" --alloc 50 --role BA`. Dates: `plan schedule --item R27-03 --quarter Q2 --start ... --end ...`. Check: `plan check`.
+- Do not assign people, dates or allocation % that the owner has not given. Project links added by inference stay `project_mapping: proposed` until the owner confirms (`plan link --confirm`). Planning never changes delivery stage or registry data; those stay with PPE `update` events and card geometry.

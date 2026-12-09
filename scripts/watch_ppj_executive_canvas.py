@@ -13,6 +13,12 @@ script, or because a git pull brought a newer snapshot - build_ppj_ecosystem_can
 change and never on a failed structural check, so every device converging on the
 same snapshot produces the identical file and git sees no conflict.
 Pass --no-ecosystem to turn this off.
+
+Also in --apply mode it keeps the portfolio planning views current (roadmap, timeline,
+resource load, PPJ_Roadmap_<year>.canvas, HTML dashboard): whenever a planning source note
+under 03_Projects/_Planning (roster, PLAN_<year>.md, Items/*.md) or the snapshot changes,
+`ppj_engine.py plan render` runs after the same debounce. Rendering is deterministic and
+writes only on change. Pass --no-planning to turn this off.
 """
 
 from __future__ import annotations
@@ -36,6 +42,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--once", action="store_true", help="Process current Canvas once and exit")
     parser.add_argument("--no-ecosystem", action="store_true",
                         help="Do not regenerate the ecosystem Canvas when the snapshot changes (--apply only)")
+    parser.add_argument("--no-planning", action="store_true",
+                        help="Do not re-render the planning views when planning notes change (--apply only)")
     parser.add_argument("--verbose", action="store_true")
     return parser.parse_args()
 
@@ -49,6 +57,25 @@ def sync_ecosystem() -> int:
         return 0
     result = subprocess.run([sys.executable, str(ECOSYSTEM_BUILDER), "--write", "--quiet"], cwd=lib.ROOT, check=False)
     return result.returncode
+
+
+PPE_ENGINE = Path(__file__).with_name("ppj_engine.py")
+
+
+def planning_signature() -> tuple:
+    try:
+        from ppe.planning import source_signature
+        return source_signature()
+    except Exception:  # planning module missing or broken: never stop the canvas watcher
+        return ()
+
+
+def sync_planning() -> int:
+    """Re-render planning views. Writes only changed files; a failure leaves the previous views in place."""
+    if not PPE_ENGINE.exists() or not planning_signature():
+        return 0
+    return subprocess.run([sys.executable, str(PPE_ENGINE), "plan", "render", "--quiet"], cwd=lib.ROOT,
+                          check=False, stdout=subprocess.DEVNULL).returncode
 
 
 def snapshot_mtime() -> int | None:
@@ -78,16 +105,24 @@ def main() -> int:
         print("--poll must be > 0 and --debounce must be >= 0", file=sys.stderr)
         return 2
     ecosystem = args.apply and not args.no_ecosystem
+    planning = args.apply and not args.no_planning
     if args.once:
         code = run_sync(args.apply, args.verbose)
         if ecosystem:
             sync_ecosystem()
+        if planning:
+            sync_planning()
         return code
     print(f"Watching {lib.CANVAS_PATH}")
     print(f"Mode: {'APPLY after clean dry-run' if args.apply else 'DRY RUN'}")
     if ecosystem:
         print(f"Also keeping the ecosystem Canvas in step with {lib.SNAPSHOT_JSON.name}")
         sync_ecosystem()          # catch up on anything that changed while the watcher was not running
+    if planning:
+        print("Also keeping the planning views in step with 03_Projects/_Planning")
+        sync_planning()
+    planning_seen = planning_signature() if planning else ()
+    planning_pending_since: float | None = None
     last_seen = lib.CANVAS_PATH.stat().st_mtime_ns
     snapshot_seen = snapshot_mtime()
     pending_since: float | None = None
@@ -103,6 +138,14 @@ def main() -> int:
                 if snapshot_pending_since is not None and time.monotonic() - snapshot_pending_since >= args.debounce:
                     sync_ecosystem()
                     snapshot_pending_since = None
+            if planning:
+                current_planning = planning_signature()
+                if current_planning != planning_seen:
+                    planning_seen = current_planning
+                    planning_pending_since = time.monotonic()
+                if planning_pending_since is not None and time.monotonic() - planning_pending_since >= args.debounce:
+                    sync_planning()
+                    planning_pending_since = None
             try:
                 current = lib.CANVAS_PATH.stat().st_mtime_ns
             except FileNotFoundError:

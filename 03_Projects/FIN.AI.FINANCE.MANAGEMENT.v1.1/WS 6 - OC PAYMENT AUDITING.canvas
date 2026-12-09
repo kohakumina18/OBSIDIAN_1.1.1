@@ -317,6 +317,58 @@
 			"y":3000,
 			"width":280,
 			"height":400
+		},
+		{
+			"id":"5d4b55915abca938",
+			"type":"text",
+			"text":"BD - SALESGROUP",
+			"styleAttributes":{},
+			"x":29280,
+			"y":2320,
+			"width":260,
+			"height":60
+		},
+		{
+			"id":"8805ce0870b042d6",
+			"type":"text",
+			"text":"USER - MER",
+			"styleAttributes":{},
+			"x":29040,
+			"y":2420,
+			"width":140,
+			"height":60,
+			"color":"4"
+		},
+		{
+			"id":"0535d9c54711d65b",
+			"type":"text",
+			"text":"FREESTOCK ",
+			"styleAttributes":{},
+			"x":28840,
+			"y":2600,
+			"width":160,
+			"height":60
+		},
+		{"id":"1e15de8ff2168fb8","type":"file","file":"Pasted image 20261209150553.png","x":29320,"y":2560,"width":400,"height":232},
+		{
+			"id":"ff23e0c4ac417a59",
+			"type":"text",
+			"text":"WFX",
+			"styleAttributes":{},
+			"x":30580,
+			"y":2220,
+			"width":100,
+			"height":60
+		},
+		{
+			"id":"166211904177d82f",
+			"type":"text",
+			"text":"ADMIN - MASTER - SITE MASTER - ",
+			"styleAttributes":{},
+			"x":30840,
+			"y":2060,
+			"width":780,
+			"height":120
 		}
 	],
 	"edges":[
@@ -548,6 +600,35 @@
 			"fromSide":"top",
 			"toNode":"17951c112bab4052",
 			"toSide":"bottom"
+		},
+		{
+			"id":"5ab5e1b6329a60a5",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"8805ce0870b042d6",
+			"fromSide":"bottom",
+			"toNode":"0535d9c54711d65b",
+			"toSide":"top",
+			"color":"4"
+		},
+		{
+			"id":"c664afe7e0a09348",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"8805ce0870b042d6",
+			"fromSide":"right",
+			"toNode":"5d4b55915abca938",
+			"toSide":"left",
+			"color":"4"
+		},
+		{
+			"id":"7e696c1fe9d45111",
+			"styleAttributes":{},
+			"toFloating":false,
+			"fromNode":"5d4b55915abca938",
+			"fromSide":"bottom",
+			"toNode":"1e15de8ff2168fb8",
+			"toSide":"top"
 		}
 	],
 	"metadata":{
