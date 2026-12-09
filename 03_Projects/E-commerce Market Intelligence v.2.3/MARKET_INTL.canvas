@@ -21,7 +21,17 @@
 			"height":1860,
 			"color":"4"
 		},
-		{"id":"60cb563910510107","type":"link","url":"https://www.pantone.com","x":1640,"y":-600,"width":1440,"height":720}
+		{"id":"60cb563910510107","type":"link","url":"https://www.pantone.com","x":1640,"y":-600,"width":1440,"height":720},
+		{
+			"id":"ef17a478ca9bc5f6",
+			"type":"text",
+			"text":"",
+			"styleAttributes":{},
+			"x":2260,
+			"y":1480,
+			"width":260,
+			"height":60
+		}
 	],
 	"edges":[
 		{
