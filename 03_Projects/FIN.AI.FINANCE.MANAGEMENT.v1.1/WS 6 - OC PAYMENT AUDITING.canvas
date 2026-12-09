@@ -355,19 +355,30 @@
 			"type":"text",
 			"text":"WFX",
 			"styleAttributes":{},
-			"x":30580,
-			"y":2220,
+			"x":31020,
+			"y":2140,
 			"width":100,
 			"height":60
+		},
+		{
+			"id":"7f0cb3fa482336e4",
+			"type":"text",
+			"text":"production monitoring - dựa vào \"cutting start / hoặc các công đoạn \"date \n----> mapping với mức độ urgent các OC đang cần để sx \n-> đưa ra suggest mỗi ngày ",
+			"styleAttributes":{},
+			"x":31190,
+			"y":2140,
+			"width":440,
+			"height":160,
+			"color":"2"
 		},
 		{
 			"id":"166211904177d82f",
 			"type":"text",
 			"text":"ADMIN - MASTER - SITE MASTER - ",
 			"styleAttributes":{},
-			"x":30840,
-			"y":2060,
-			"width":780,
+			"x":31070,
+			"y":1980,
+			"width":340,
 			"height":120
 		}
 	],
