@@ -1,0 +1,186 @@
+{
+ "B'laca Coffee": [],
+ "Blaca Coffee Bảo Lộc": [],
+ "Bida Gin": [],
+ "Bún Bò Góc Huế": [],
+ "Bún Bò Gốc Huế": [],
+ "Bún Đậu Rơm": [],
+ "Cafe Hemmm": [],
+ "Hemmm": [],
+ "Cafe Mai An": [
+  {
+   "display_name": "Cafe Mai, Phố Lê Quý Đôn, Tỉnh Hưng Yên, 06118, Việt Nam",
+   "lat": "20.4457554",
+   "lon": "106.3454957",
+   "class": "amenity",
+   "type": "cafe",
+   "osm_type": "node",
+   "osm_id": 6433835486
+  },
+  {
+   "display_name": "CF-Ngọc Mai - -Dt741 -Ấp An Bình-An Bình-huyện phú giáo, Đường tỉnh 741, Khu phố 1, Phường Đồng Phú, Xã Phú Giáo, Thành phố Hồ Chí Minh, Thành phố Đồng Nai, 67217, Việt Nam",
+   "lat": "11.3729314",
+   "lon": "106.8308000",
+   "class": "amenity",
+   "type": "cafe",
+   "osm_type": "node",
+   "osm_id": 7564541493
+  }
+ ],
+ "Mai An cafe Hồ Chí Minh": [
+  {
+   "display_name": "CF-Ngọc Mai - -Dt741 -Ấp An Bình-An Bình-huyện phú giáo, Đường tỉnh 741, Khu phố 1, Phường Đồng Phú, Xã Phú Giáo, Thành phố Hồ Chí Minh, Thành phố Đồng Nai, 67217, Việt Nam",
+   "lat": "11.3729314",
+   "lon": "106.8308000",
+   "class": "amenity",
+   "type": "cafe",
+   "osm_type": "node",
+   "osm_id": 7564541493
+  }
+ ],
+ "Cheese Pasta": [],
+ "Chiêu Cafe Sách": [],
+ "CIU Coffee": [],
+ "CIU Coffee & Tea": [],
+ "Cường Ốc": [
+  {
+   "display_name": "Ốc Cương Chul, Đường Quang Trung, Tổ dân phố số 1, Phường Quế Võ, Quế Võ, Thành phố Bắc Ninh, Việt Nam",
+   "lat": "21.1503210",
+   "lon": "106.1508719",
+   "class": "amenity",
+   "type": "restaurant",
+   "osm_type": "node",
+   "osm_id": 13479399987
+  },
+  {
+   "display_name": "Ốc 89 Hải Sản Ngon, Đường Lý Nhân Tông, Ninh Xá 3, Tổ dân phố Ninh Xá, Phường Võ Cường, Kinh Bắc, Thành phố Bắc Ninh, Việt Nam",
+   "lat": "21.1712048",
+   "lon": "106.0588160",
+   "class": "amenity",
+   "type": "restaurant",
+   "osm_type": "node",
+   "osm_id": 14058006491
+  },
+  {
+   "display_name": "Công ty Cổ phần Địa ốc SGO, Đường Bình Than, Khả Lễ, Phường Võ Cường, Kinh Bắc, Thành phố Bắc Ninh, Việt Nam",
+   "lat": "21.1632252",
+   "lon": "106.0574728",
+   "class": "office",
+   "type": "yes",
+   "osm_type": "node",
+   "osm_id": 14275547834
+  },
+  {
+   "display_name": "Công Ty Cổ Phần Tập Đoàn Địa Ốc Thế Kỷ-TK GROUP, Đường N1, Khu đô thị Him Lam Green Park, Tổ dân phố số 9, Phường Võ Cường, Kinh Bắc, Thành phố Bắc Ninh, Việt Nam",
+   "lat": "21.1699682",
+   "lon": "106.0902850",
+   "class": "office",
+   "type": "yes",
+   "osm_type": "node",
+   "osm_id": 12819975562
+  },
+  {
+   "display_name": "QA-Ốc Đêm 3 Hổ 999-Nguyễn du-kp. phú Lộc-p. Phú Đức- tx. Bình Long-Bình Phước, Nguyễn Du, Khu phố Phú Đức, Bình Long, Phường Bình Long, Thành phố Đồng Nai, 67862, Việt Nam",
+   "lat": "11.6479761",
+   "lon": "106.6100502",
+   "class": "amenity",
+   "type": "restaurant",
+   "osm_type": "node",
+   "osm_id": 7270955886
+  }
+ ],
+ "Dê Tươi Giang Đức": [],
+ "Giang Đức": [
+  {
+   "display_name": "Trung tâm Giáo dục nghề nghiệp - Giáo dục thường xuyên Gia Lương, Đường Hàn Thuyên, Giàng, Phường Lương Tài, Lương Tài, Thành phố Bắc Ninh, Việt Nam",
+   "lat": "21.0284731",
+   "lon": "106.2211505",
+   "class": "amenity",
+   "type": "school",
+   "osm_type": "way",
+   "osm_id": 1550953281
+  },
+  {
+   "display_name": "Núi Thương Giang, Đức Phổ, Tỉnh Quảng Ngãi, Việt Nam",
+   "lat": "14.8256483",
+   "lon": "108.9240231",
+   "class": "natural",
+   "type": "peak",
+   "osm_type": "node",
+   "osm_id": 12108323497
+  },
+  {
+   "display_name": "Phường Bình Đức, Long Xuyên, Tỉnh An Giang, 90112, Việt Nam",
+   "lat": "10.3931306",
+   "lon": "105.4206794",
+   "class": "boundary",
+   "type": "administrative",
+   "osm_type": "relation",
+   "osm_id": 13566786
+  },
+  {
+   "display_name": "Xã Mỹ Đức, Tỉnh An Giang, 90610, Việt Nam",
+   "lat": "10.6552758",
+   "lon": "105.1543249",
+   "class": "boundary",
+   "type": "administrative",
+   "osm_type": "relation",
+   "osm_id": 13645374
+  },
+  {
+   "display_name": "Nam Giang, Xã Đức Bình, Tỉnh Đắk Lắk, Việt Nam",
+   "lat": "12.9771671",
+   "lon": "109.0251688",
+   "class": "place",
+   "type": "village",
+   "osm_type": "node",
+   "osm_id": 12993831889
+  }
+ ],
+ "Feel Coffee": [
+  {
+   "display_name": "Feel Coffee & Tea Express, Đường số 1, Khu phố 9, Khu phố Tân Hòa, Phường Đông Hòa, Thành phố Hồ Chí Minh, 71309, Việt Nam",
+   "lat": "10.8691462",
+   "lon": "106.7876786",
+   "class": "amenity",
+   "type": "cafe",
+   "osm_type": "node",
+   "osm_id": 11811327342
+  }
+ ],
+ "Feel Coffee & Tea Express": [
+  {
+   "display_name": "Feel Coffee & Tea Express, Đường số 1, Khu phố 9, Khu phố Tân Hòa, Phường Đông Hòa, Thành phố Hồ Chí Minh, 71309, Việt Nam",
+   "lat": "10.8691462",
+   "lon": "106.7876786",
+   "class": "amenity",
+   "type": "cafe",
+   "osm_type": "node",
+   "osm_id": 11811327342
+  }
+ ],
+ "Foolish Dreamers": [],
+ "Galbi House": [],
+ "Hana BBQ": [],
+ "Bao Bao": [
+  {
+   "display_name": "Bao Bao, Đường Phan Thúc Duyện, Tổ dân phố An Cư 4, Phường Ngũ Hành Sơn, Thành phố Đà Nẵng, 50510, Việt Nam",
+   "lat": "16.0517931",
+   "lon": "108.2418794",
+   "class": "amenity",
+   "type": "restaurant",
+   "osm_type": "node",
+   "osm_id": 14336378701
+  },
+  {
+   "display_name": "Bảo Bảo, Quốc lộ 54, Xã Tập Sơn, Tỉnh Vĩnh Long, Việt Nam",
+   "lat": "9.7591692",
+   "lon": "106.3088919",
+   "class": "amenity",
+   "type": "cafe",
+   "osm_type": "node",
+   "osm_id": 5769878653
+  }
+ ],
+ "Bảo Bảo 35k": []
+}
