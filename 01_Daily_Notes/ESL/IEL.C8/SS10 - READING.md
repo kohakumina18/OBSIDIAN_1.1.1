@@ -1,5 +1,5 @@
 **READING LAB  /  TEST 01**
-
+![[Pasted image 20261211205453.png]]
 # Cambridge 18 Reading Practice
 
 Academic Reading • 3 passages • 40 questions • 60 phút
